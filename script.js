@@ -94,6 +94,11 @@ const QUIZZES = {
     "After Work Ninof": {
         file: "quizzes/quiz-questions19.json",
         year: 2026
+    },
+
+    "Kom op tegen kanker quiz (ottoy)": {
+        file: "quizzes/quiz-questions20.json",
+        year: 2026
     }
 };
 

@@ -9291,6 +9291,336 @@
   "image": "https://historiek.net/wp-content/uploads-phistor1/2020/04/dd-2020.04.18-3.jpg",
   "round": "R1",
   "Thema": "Geschiedenis"
+},
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{
+  "type": "open",
+  "question": "Welke goudgele vrucht met een harde, wrange structuur wordt vaak verwerkt tot gelei of confituur?",
+  "correct": "Kweepeer",
+  "image": "https://www.kweepeer.nl/afbeeldingen/kweepeer.jpg",
+  "round": "R1",
+  "Thema": "Gastronomie"
+},
+{
+  "type": "open",
+  "question": "Welke Vlaamse barokschilder uit de 17e eeuw staat bekend om zijn monumentale schilderijen en dynamische composities?",
+  "correct": "Peter Paul Rubens",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Peter_Paul_Rubens_-_Self-portrait_-_RH.S.180_-_Rubenshuis_%28after_restoration%29.jpg/250px-Peter_Paul_Rubens_-_Self-portrait_-_RH.S.180_-_Rubenshuis_%28after_restoration%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "round": "R1",
+  "Thema": "Kunst"
+},
+{
+  "type": "open",
+  "question": "Welke Belgische politica was jarenlang actief voor de Vlaamse socialisten en was de partner van Wilfried Martens?",
+  "correct": "Miet Smet",
+  "image": "https://www.senate.be/www/?MItabObj=persoon&MIcolObj=foto&MInamObj=persoonid&MIvalObj=212&MItypeObj=image/gif",
+  "round": "R1",
+  "Thema": "Politiek"
+},
+{
+  "type": "open",
+  "question": "Welke Pixar-animatiefilm uit 2022 volgt de dertienjarige Mei Lee, die in een rode panda verandert wanneer ze sterke emoties ervaart?",
+  "correct": "Turning Red",
+  "image": "https://www.hollywoodreporter.com/wp-content/uploads/2022/03/Turning-Red-Red-Panda-Still-Disney-Publicity-H-2022.jpg",
+  "round": "R1",
+  "Thema": "Shows & Films"
+},
+{
+  "type": "open",
+  "question": "Welk merk van toiletpapier is bekend om zijn zachte papier en bloemlogo?",
+  "correct": "Lotus",
+  "image": "foto/wcpapier.png",
+  "round": "R1",
+  "Thema": "Cultuur"
+},
+{
+  "type": "open",
+  "question": "Hoe heet de verstrooide professor uit de stripreeks Kuifje?",
+  "correct": "Zonnebloem",
+  "image": "https://cdn001.tintin.com/public/tintin/img/quiz/7/tournesol.png",
+  "round": "R1",
+  "Thema": "Boeken & Strips"
+},
+{
+  "type": "open",
+  "question": "Welk schilderij van Rembrandt uit 1632 toont een Amsterdamse chirurg die een anatomische demonstratie uitvoert voor een groep toehoorders?",
+  "correct": "De anatomische les van Dr. Nicolaes Tulp",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg/1280px-Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg?utm_source=nl.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+  "round": "R1",
+  "Thema": "Kunst"
+},
+{
+  "type": "open",
+  "question": "Welke Amerikaanse dramaserie volgt drie hartsvriendinnen die samen door liefde, familieproblemen en veranderingen in een klein stadje in South Carolina navigeren?",
+  "correct": "Sweet Magnolias",
+  "image": "https://people.com/thmb/AkEhf2oh7jfzdTpjxjp1OvoXRts=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(744x330:746x332)/joanna-garcia-sweet-magnolias-053124-1-8ef752bfe98c41ee87ebc92f6b082424.jpg",
+  "round": "R1",
+  "Thema": "Shows & Films"
+},
+{
+  "type": "open",
+  "question": "Welke geweldloze revolutie in Georgië leidde in 2003 tot het aftreden van president Edoeard Sjevardnadze?",
+  "correct": "Rozenrevolutie",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/OP30.JPG/330px-OP30.JPG?utm_source=nl.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "round": "R1",
+  "Thema": "Geschiedenis"
+},
+{
+  "type": "open",
+  "question": "Welk medisch instrument bestaat uit een reeks ovale modellen en wordt gebruikt om het volume van de testikels te schatten?",
+  "correct": "Orchidometer",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Orchidometr.png?utm_source=nl.wikipedia.org&utm_campaign=index&utm_content=original",
+  "round": "R1",
+  "Thema": "Wetenschappen"
+},
+{
+"type": "open",
+"question": "Welk psychologisch verschijnsel beschrijft de ontwikkeling van sympathie of verbondenheid van een gijzelnemer tegenover zijn slachtoffers?",
+"correct": "Lima-syndroom",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA4Dp7fZjpN614pyrxdxo6IVPRxtmAynamsGyfTcnmowl1f0oBYdWX4wuF&s=10",
+"round": "R1",
+"Thema": "Wetenschappen"
+},
+{
+  "type": "open",
+  "question": "Welke film uit 1997 met Brad Pitt vertelt het verhaal van een Oostenrijkse bergbeklimmer die tijdens de Tweede Wereldoorlog in Tibet terechtkomt?",
+  "correct": "Seven Years in Tibet",
+  "image": "https://moviesalamark.com/wp-content/uploads/2020/09/15ae3b9d6286f1b2a489ea4f3f4abaed_700x259.jpg",
+  "round": "R1",
+  "Thema": "Shows & Films"
+},
+{
+  "type": "open",
+  "question": "Wat is de artiestennaam van de Nederlandse singer-songwriter Sanne Hans?",
+  "correct": "Miss Montreal",
+  "image": "https://missmontreal.nl/wp-content/uploads/2024/08/Sanne-03-scaled.jpg",
+  "round": "R1",
+  "Thema": "Muziek"
+},
+{
+  "type": "open",
+  "question": "Hoe heet de bekende Londense politieorganisatie die verantwoordelijk is voor de misdaadbestrijding in de Britse hoofdstad en ook bekend is als de inspiratie voor een bordspel?",
+  "correct": "Scotland Yard",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/New_Scotland_Yard%2C_Broadway.jpg/250px-New_Scotland_Yard%2C_Broadway.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "round": "R1",
+  "Thema": "Cultuur"
+},
+{
+  "type": "open",
+  "question": "Welk fietsmerk is bekend om zijn klassieke stadsfietsen en draagt dezelfde naam als een beroemde Engelse stad?",
+  "correct": "Oxford",
+  "image": "https://assets.oxfordbikes.be/product-images/2026/10/5449357e040a491a9132ccc653834b5a_800.webp",
+  "round": "R1",
+  "Thema": "Cultuur"
+},
+{
+  "type": "open",
+  "question": "Welk keukengerei gebruik je om kleine, ronde bolletjes uit meloen of ander zacht fruit te scheppen?",
+  "correct": "Parisienne",
+  "image": "https://www.hwlarsen.com/image/65745469-8e65-49a6-a849-60175a3bfcd8/101510_1.jpg/small",
+  "round": "R1",
+  "Thema": "Gastronomie"
+},
+{
+  "type": "open",
+  "question": "Hoe heet de wollen jas met capuchon en kenmerkende langwerpige houten of hoornen sluitingen die oorspronkelijk door Britse zeelieden werd gedragen?",
+  "correct": "Duffelcoat",
+  "image": "https://www.careofcarl.be/bilder/artiklar/zoom/29488411r_1.jpg?m=1755602935",
+  "round": "R1",
+  "Thema": "Cultuur"
+},
+{
+  "type": "open",
+  "question": "Welk Brits merk werd bekend met miniatuurauto's van gegoten metaal die populair waren als speelgoed?",
+  "correct": "Dinky Toys",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStEobgH0dLXrAHViNtlhvUFeysZMNQdvAK81Zrjd0iSQ&s",
+  "round": "R1",
+  "Thema": "Cultuur"
+},
+{
+  "type": "open",
+  "question": "Welk lied van Rob de Nijs uit 1975 beschrijft een opvallende vrouw die vaak in een café te vinden is?",
+  "correct": "Malle Babbe",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Frans_Hals_021.jpg?utm_source=nl.wikipedia.org&utm_campaign=index&utm_content=original",
+  "round": "R1",
+  "Thema": "Muziek"
+},
+{
+  "type": "open",
+  "question": "Welke Oostenrijkse wielrenner won in 2023 de koninginnenrit naar Courchevel in de Ronde van Frankrijk?",
+  "correct": "Felix Gall",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Felix_Gall_2025.jpg?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original",
+  "round": "R1",
+  "Thema": "Sport"
+},
+{
+  "type": "open",
+  "question": "Welke vroegchristelijke martelares, die als patrones van jonge meisjes wordt vereerd, wordt vaak afgebeeld met een lam?",
+  "correct": "Heilige Agnes",
+  "image": "https://agneskerk.nl/wp-content/uploads/2025/11/JOHANN-VON-SCHRAUDOLPH_HL-AGNES_CC-BY-SA_BSTGS_9815.jpg",
+  "round": "R1",
+  "Thema": "Cultuur"
+},
+{
+  "type": "open",
+  "question": "Welke Belgische taekwondoka won brons op de Olympische Spelen van Parijs in 2024 in de categorie tot 67 kilogram bij de vrouwen?",
+  "correct": "Sarah Chaâri",
+  "image": "https://images.vrt.be/width1280/2024/08/09/7407dc9c-5696-11ef-9ca7-02b7b76bf47f.jpg",
+  "round": "R1",
+  "Thema": "Sport"
+},
+{
+  "type": "open",
+  "question": "Welke Belgische politicus van de MR is sinds februari 2025 vicepremier en minister van Werk, Economie en Landbouw?",
+  "correct": "David Clarinval",
+  "image": "https://clarinval.belgium.be/sites/default/files/minister/Davic_clarinval_belgium.jpg",
+  "round": "R1",
+  "Thema": "Politiek"
+},
+{
+  "type": "open",
+  "question": "Hoe heet het dierenpark in Olmen, België, dat bekendstaat om zijn grote katachtigen en exotische dieren?",
+  "correct": "Pakawi Park",
+  "image": "foto/Pakawi_park.png",
+  "round": "R1",
+  "Thema": "Natuur"
+},
+{
+  "type": "open",
+  "question": "Welke Belgische seksuoloog en relatietherapeut is bekend als expert in de media rond seksualiteit en relaties?",
+  "correct": "Wim Slabbinck",
+  "image": "https://www.standaarduitgeverij.be/wp-content/uploads/2016/12/Wim-Slabbinck-c-Annelies-Vanhove-e1517414454499.jpg",
+  "round": "R1",
+  "Thema": "Cultuur"
+},
+{
+  "type": "open",
+  "question": "Welk Duits-Frans popduo uit de jaren 80 raakte verwikkeld in een groot schandaal toen bekend werd dat de twee gezichten van de groep niet zelf zongen op hun platen?",
+  "correct": "Milli Vanilli",
+  "image": "https://static01.nyt.com/images/2023/10/24/multimedia/24milli-vanilli-review-wbkp/24milli-vanilli-review-wbkp-articleLarge.jpg?quality=75&auto=avif&disable=upscale",
+  "round": "R1",
+  "Thema": "Muziek"
+},
+{
+  "type": "open",
+  "question": "Welke Franse schrijfster brak internationaal door met de roman 'Tout le bleu du ciel'?",
+  "correct": "Mélissa Da Costa",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYyttdAPvoolrt2bteOnVCXiFvjt33oPW25g9QIqLCIM8IAUw-gPcvYhjk&s=10",
+  "round": "R1",
+  "Thema": "Boeken & Strips"
+},
+{
+  "type": "open",
+  "question": "Welke Nederlandse schilder uit de late middeleeuwen is bekend om zijn fantastische, vaak bizarre voorstellingen, waaronder de triptiek 'De tuin der lusten'?",
+  "correct": "Jheronimus Bosch",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Attributed_to_Michiel_Coxie_001.jpg?utm_source=nl.wikipedia.org&utm_campaign=index&utm_content=original",
+  "round": "R1",
+  "Thema": "Kunst"
+},
+{
+  "type": "open",
+  "question": "Hoe heet de Britse komische serie met Ricky Gervais over een groep straatkatten?",
+  "correct": "Alley Cats",
+  "image": "https://static.independent.co.uk/2026/08/05/13/00/RG_HoldingGus_005.jpeg?crop=2222.7,2222.7,x555.7,y403.2&width=1200&height=1200",
+  "round": "R1",
+  "Thema": "Shows & Films"
+},
+{
+  "type": "open",
+  "question": "Welk nummer van de Frank Boeijen Groep uit 1985 vertelt het verhaal van een prostituee en verwijst naar een park in Nijmegen?",
+  "correct": "Kronenburg Park",
+  "image": "https://achterhoek.nl/storage/beeldbank/images/fbfee3b182c837b5fd22baa58ae41c52203350d6_large.jpg",
+  "round": "R1",
+  "Thema": "Muziek"
+},
+{
+  "type": "open",
+  "question": "Welke West-Vlaamse waterloop wordt in de Vlaamse waterbeheerplannen geclassificeerd als een zoete polderwaterloop?",
+  "correct": "Blankaart",
+  "image": "https://cms.westtoer.be/sites/default/files/images/26213089-972b-4452-8fe3-492059960470.jpeg",
+  "round": "R1",
+  "Thema": "Geografie"
+},
+{
+  "type": "open",
+  "question": "Welke Belgische snookerspeler bereikte in 2023 de finale van de Shoot Out, waarin hij verloor van Chris Wakelin?",
+  "correct": "Julien Leclercq",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrHoH3Pd8wmE4VR-TrQvSO6sO3vwPgx0x23fYKh1x6hQ&s=10",
+  "round": "R1",
+  "Thema": "Sport"
+},
+{
+  "type": "open",
+  "question": "Welke aandoening veroorzaakt hielpijn bij kinderen en jongeren tijdens de groeispurt door irritatie van de groeischijf in het hielbeen?",
+  "correct": "Ziekte van Sever",
+  "image": "https://www.olvg.nl/media/zsinvgur/ziekte-van-sever.png?width=352&height=198&format=png&quality=60&v=1d8f5091a5ef090&hmac=28a1b8f61322e4d3b0af198c6017b9abf774b0c6b998ef0ae5d510819475ff49",
+  "round": "R1",
+  "Thema": "Wetenschappen"
 }
   ]
 }
