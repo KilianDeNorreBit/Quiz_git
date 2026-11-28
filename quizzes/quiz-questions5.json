@@ -2,14 +2,6 @@
   "questions": [
 {
   "type": "open",
-  "question": "Hoe heet de natuurlijke inzinking tussen de heupbeenderen en dijen, ook bekend als ‘hip dips’?",
-  "correct": "vioolheupen",
-  "image": "https://assets.clevelandclinic.org/transform/949b713f-42e8-4914-9f44-8bcf33a221c8/hip-dip-200496071-001",
-  "round": "R1",
-  "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
   "question": "Welke Amerikaanse staat heeft een vlag met dertien rode en gele stralen die een zonsondergang voorstellen boven een blauwe onderhelft met een koperen ster in het midden?",
   "correct": "Arizona",
   "image": "https://images.vrt.be/vrtnws_share/2024/06/12/7353591e-28d2-11ef-92ff-02b7b76bf47f.jpg",
@@ -92,17 +84,9 @@
   "type": "open",
   "question": "Welke merknaam wordt vaak geassocieerd met dun papier dat gebruikt wordt om sigaretten mee te rollen?",
   "correct": "Rizla",
-  "image": "https://www.medipro.nl/wp-content/uploads/2022/11/afbeelding-filtersigaretten-goede-maat.jpg",
+  "image": "foto/rizla.jpg",
   "round": "R2",
   "Thema": "Gastronomie"
-},
-{
-  "type": "open",
-  "question": "Welke Braziliaanse voetballer staat bekend om zijn dribbels, doelpunten en speelt(e) bij clubs als Barcelona en Paris Saint-Germain?",
-  "correct": "Neymar",
-  "image": "https://images.vrt.be/width960/2025/12/08/fb2d5b62-fbc1-4c91-9515-1d2cd061fdd3.jpg",
-  "round": "R2",
-  "Thema": "Sport"
 },
 {
   "type": "open",
@@ -164,7 +148,7 @@
   "type": "open",
   "question": "Welk optisch instrument creëert steeds veranderende symmetrische patronen door het weerkaatsen van licht in gekleurde objecten?",
   "correct": "Kaleidoscoop",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/View_of_a_kaleidoscope.JPG/1200px-View_of_a_kaleidoscope.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/View_of_a_kaleidoscope.JPG/250px-View_of_a_kaleidoscope.JPG?utm_source=nl.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
   "round": "R3",
   "Thema": "Wetenschappen"
 },
@@ -175,14 +159,6 @@
   "image": "https://histories.be/wp-content/uploads/2021/07/Luk-Pierke-scaled.jpg",
   "round": "R3",
   "Thema": "Boeken & Strips"
-},
-{
-  "type": "open",
-  "question": "Welke plaats in België staat bekend om een schooldomein dat dezelfde naam draagt als deze stad in Frankrijk?",
-  "correct": "Argenteuil",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Ch%C3%A2teau_d%27Argenteuil.JPG/1200px-Ch%C3%A2teau_d%27Argenteuil.JPG",
-  "round": "R3",
-  "Thema": "Cultuur"
 },
 {
   "type": "open",
@@ -314,22 +290,6 @@
 },
 {
   "type": "open",
-  "question": "Welke wiskundige stelling stelt dat in een rechthoekige driehoek het kwadraat van de hypotenusa gelijk is aan de som van de kwadraten van de twee rechthoekszijden?",
-  "correct": "Stelling van Pythagoras",
-  "image": "https://www.examenoverzicht.nl/media/wysiwyg/Stelling_van_Pythagoras_rechthoekige_driehoek.png",
-  "round": "R4",
-  "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
-  "question": "Welke chocoladebolletjes bestaan uit een luchtige malted melk core omhuld met melkchocolade?",
-  "correct": "Maltesers",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Maltesers.jpg/1200px-Maltesers.jpg",
-  "round": "R5",
-  "Thema": "Gastronomie"
-},
-{
-  "type": "open",
   "question": "Welke albumreeks van Taylor Swift, uitgebracht vanaf 2020, verzamelt verschillende muzikale stijlen en verhalen uit haar carrière?",
   "correct": "Eras",
   "image": "https://news.harvard.edu/wp-content/uploads/2023/07/202307x_swift_1407_AP23198726852529.jpg",
@@ -340,7 +300,7 @@
   "type": "open",
   "question": "Welke Duitse term beschrijft een dag met helderblauwe lucht en zonnig weer?",
   "correct": "Kaiserwetter",
-  "image": "https://bergwijzer.nl/sites/default/files/styles/detailpag/public/ski-1793790_960_720.jpg?itok=vjo76OoV",
+  "image": "https://cdn.weeronline.nl/Ky5Tc2ExQVeGDz4xy7sgA/ab48c5970ad9d64e76b2c5705a4834db/AdobeStock_133931465.jpg?w=1456&h=820&fm=jpg&q=80&fit=",
   "round": "R5",
   "Thema": "Cultuur"
 },
@@ -359,14 +319,6 @@
   "image": "https://brusselshealthnetwork.be/wp-content/uploads/2021/07/VACCIN-COVID19-shutterstock_1809780472-scaled.jpg",
   "round": "R5",
   "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
-  "question": "Welk Australisch buideldier staat bekend om zijn korte poten, stevige lichaam en graafgedrag?",
-  "correct": "Wombat",
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrnvslMVZG_RVnKTmcD0y3XGVCOE5fsrmlSg&s",
-  "round": "R5",
-  "Thema": "Natuur"
 },
 {
   "type": "open",
@@ -406,7 +358,7 @@
   "correct": "Dodemansknop",
   "image": "https://lh3.googleusercontent.com/proxy/1VzTBDh1d7NNqkTFRC0t140Qoxl44O1zRxXHY-8OcSHS8IUVEAsgdnJiwuUqIkMbyPc0CS3C4BRN",
   "round": "R6",
-  "Thema": "Technologie & Industrie"
+  "Thema": "IT & Games"
 },
 {
   "type": "open",
@@ -471,14 +423,6 @@
   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZINCdYzhsbb25Bj5X28xpUT5UyK4wB7nF8w&s",
   "round": "R6",
   "Thema": "Natuur"
-},
-{
-  "type": "open",
-  "question": "Welke codenaam gebruikten de nazi's tijdens de Tweede Wereldoorlog voor het heimelijk opsporen en laten verdwijnen van tegenstanders en verzetsleden?",
-  "correct": "Nacht und Nebel",
-  "image": "https://www.bpb.de/cache/images/4/183294_teaser_widh_800.jpg?854E3",
-  "round": "R6",
-  "Thema": "Geschiedenis"
 },
 {
   "type": "open",

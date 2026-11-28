@@ -148,7 +148,7 @@
 "type": "open",
 "question": "Welke bloemen werden het symbool van de Portugese revolutie van 1974?",
 "correct": "anjers",
-"image": "https://www.tuinplanten-denkreupel.be/images/catalog/zomerbloeiers-selecta/anjer-Dianthus_Pink-Kisses.jpg",
+"image": "https://www.discover-portugal.com/wp-content/uploads/2025/03/Anjerrevolutie-3-768x1024.jpg",
 "round": "R1",
 "Thema": "Geschiedenis"
 },
@@ -175,14 +175,6 @@
 "image": "https://www.smaakt.bio/wp-content/uploads/sites/4/2020/02/linzensoep-dahl-vegan.png",
 "round": "R1",
 "Thema": "Gastronomie"
-},
-{
-"type": "open",
-"question": "Welke Oostenrijkse wielrenner stond bekend om zijn prestaties in bergachtige etappes van de Tour de France?",
-"correct": "Felix Gall",
-"image": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSiJOh5xBeTumGh1JqvanfjBSsH6bgHidFqRT5NQiLMbMsV87LskPG14VhLLuHXA8qLW_ZcDBAH1Glt0lw",
-"round": "R1",
-"Thema": "Sport"
 },
 {
 "type": "open",
@@ -410,14 +402,6 @@
 },
 {
 "type": "open",
-"question": "Hoe heet de larve van kevers, vaak witachtig en C-vormig, die bekendstaat als schadelijk voor grasvelden en plantenwortels?",
-"correct": "Engerling",
-"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgHcJ7TkX9srCVqH3YeYxMkV6771zXvsdMdQ&s",
-"round": "R1",
-"Thema": "Natuur"
-},
-{
-"type": "open",
 "question": "Welke Belgische historicus en auteur is bekend om zijn boeken over Napoleon en Europese geschiedenis?",
 "correct": "Johan Op de Beeck",
 "image": "https://prod-img.nieuwsblad.be/public/nieuws/icnxef-d7180ad6-cb78-484f-b173-6b2961eb534a.jpg/alternates/THREE_TWO_1620/d7180ad6-cb78-484f-b173-6b2961eb534a.jpg",
@@ -444,7 +428,7 @@
 "type": "open",
 "question": "Hoe heet de kleurrijke tuinplant met oranje of gele bloemen die vaak gebruikt wordt om ongedierte in de moestuin te weren?",
 "correct": "Afrikaantje",
-"image": "https://www.tuinplanten-denkreupel.be/images/catalog/a-schutt/afrikaantje-Tagetes-x-patula-Texana-FlameS.jpg",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9ShpJ-Gu7Dq7OQ-l7NP18eofSx1h4cSPA9MfALIgs-d2Ez4o1BHjjWEY2&s=10",
 "round": "R1",
 "Thema": "Natuur"
 },

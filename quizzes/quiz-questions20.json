@@ -178,14 +178,6 @@
 },
 {
   "type": "open",
-  "question": "Welke Belgische politicus van de MR is sinds februari 2025 vicepremier en minister van Werk, Economie en Landbouw?",
-  "correct": "David Clarinval",
-  "image": "https://clarinval.belgium.be/sites/default/files/minister/Davic_clarinval_belgium.jpg",
-  "round": "R1",
-  "Thema": "Politiek"
-},
-{
-  "type": "open",
   "question": "Hoe heet het dierenpark in Olmen, België, dat bekendstaat om zijn grote katachtigen en exotische dieren?",
   "correct": "Pakawi Park",
   "image": "foto/Pakawi_park.png",
@@ -215,14 +207,6 @@
   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYyttdAPvoolrt2bteOnVCXiFvjt33oPW25g9QIqLCIM8IAUw-gPcvYhjk&s=10",
   "round": "R1",
   "Thema": "Boeken & Strips"
-},
-{
-  "type": "open",
-  "question": "Welke Nederlandse schilder uit de late middeleeuwen is bekend om zijn fantastische, vaak bizarre voorstellingen, waaronder de triptiek 'De tuin der lusten'?",
-  "correct": "Jheronimus Bosch",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Attributed_to_Michiel_Coxie_001.jpg?utm_source=nl.wikipedia.org&utm_campaign=index&utm_content=original",
-  "round": "R1",
-  "Thema": "Kunst"
 },
 {
   "type": "open",

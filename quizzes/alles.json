@@ -14,7 +14,7 @@
       "question": "Hoe heet deze witte praline van Leonidas?",
       "answers": ["Manon", "Praliné Royale", "Gianduja", "Marron Glacé"],
       "correct": "Manon",
-      "image": "https://www.leonidas.com/sites/default/files/styles/ballotin/public/2022-04/profil_ballotin_manon_blanc_cafe_300g.png?itok=wJpKDQmx",
+      "image": "https://www.leonidas.com/wp-content/uploads/2026/07/Screenshot-2026-07-01-181805.jpg",
       "round": "ABC",
       "Thema": "Gastronomie"
     },
@@ -71,7 +71,7 @@
       "type": "open",
       "question": "Welke vlag zien we hier?",
       "correct": ["Albanië","Albanie"],
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Flag_of_Albania.svg/640px-Flag_of_Albania.svg.png",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Flag_of_Albania.svg/250px-Flag_of_Albania.svg.png?utm_source=nl.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "round": "ABC",
       "Thema": "Geografie"
     },
@@ -134,14 +134,6 @@
     },
     {
       "type": "open",
-      "question": "Hoe wordt het genoemd in darts als een pijl exact in de achterkant van een andere pijl terechtkomt?",
-      "correct": "Robin Hood",
-      "image": "https://www.gbnews.com/media-library/image.jpg?id=50969348&width=980",
-      "round": "ABC",
-      "Thema": "Sport"
-    },
-    {
-      "type": "open",
       "question": "Welke Franse componist schreef het beroemde Can-Can muziekstuk uit 'Orphée aux enfers'?",
       "correct": ["Jacques Offenbach", "Offenbach"],
       "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Jacques_Offenbach_by_F%C3%A9lix_Nadar_%28restored%29.jpg",
@@ -168,7 +160,7 @@
       "type": "open",
       "question": "Welke vlag zie je hier?",
       "correct": "Qatar",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_Qatar_%283-2%29.svg/2560px-Flag_of_Qatar_%283-2%29.svg.png",
+      "image": "https://img.magnific.com/premium-photo/qatar-nationale-stof-vlag-textiel-achtergrond-symbool-van-wereld-aziatische-land_113767-1798.jpg",
       "round": "ABC",
       "Thema": "Geografie"
     },
@@ -324,27 +316,11 @@
 },
 {
   "type": "open",
-  "question": "Wat is de naam van het beroemde nationale park in de Verenigde Staten dat bekendstaat om zijn geisers en kleurrijke warmwaterbronnen?",
-  "correct": ["Yellowstone"],
-  "image": "https://amerika.be/wp-content/uploads/2019/10/yellowstone-national-park.jpg",
-  "round": "Kleur",
-  "Thema": "Geografie"
-},
-{
-  "type": "open",
   "question": "Hoe heet de bestsellerroman van E.L. James die een trilogie vormde en later werd verfilmd, bekend om zijn erotische thema's?",
   "correct": ["50 Shades of Grey", "Fifty Shades of Grey"],
   "image": "https://dl6pgk4f88hky.cloudfront.net/2021/06/462847454_0-scaled.jpg",
   "round": "Kleur",
   "Thema": "Shows & Films"
-},
-{
-  "type": "open",
-  "question": "Welke communistische beweging stond onder leiding van Pol Pot en was verantwoordelijk voor het regime in Cambodja in de jaren 1970?",
-  "correct": ["Khmer Rouge", "De Rode Khmer","Rode Khmer"],
-  "image": "https://images-bonnier.imgix.net/files/his/production/2019/09/09043549/pol-pot2-yxte8d7akgdccl5ptz3n5w.jpg?auto=format,compress&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=1.5:1&w=922&q=80&fit=crop",
-  "round": "R2 - Kleur",
-  "Thema": "Geschiedenis"
 },
 {
   "type": "open",
@@ -484,7 +460,7 @@
   "type": "open",
   "question": "Welke plant met grote, schermvormige witte bloemen en holle stengels staat bekend om zijn giftigheid?",
   "correct": ["berenklauw"],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/HeracleumSphondylium2.jpg/1200px-HeracleumSphondylium2.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM1b0d8YlFlva8324Cm1tqRBWQtME8HKM018lRl9i0lg&s=10",
   "round": "R4 - Dieren",
   "Thema": "Natuur"
 },
@@ -547,14 +523,6 @@
   "image": "https://cloudfront-eu-central-1.images.arcpublishing.com/williamreed/NHJOK32XVFK7LHTRVFJA6K72SU.jpg",
   "round": "R5",
   "Thema": "Gastronomie"
-},
-{
-  "type": "open",
-  "question": "Welke theoretische natuurkundige benadering probeert de elementaire deeltjes en krachten in het universum te verklaren als trillende eendimensionale objecten?",
-  "correct": ["String Theory","snaartheorie","stringtheorie"],
-  "image": "https://www.advancedsciencenews.com/wp-content/uploads/2022/08/Grid-portal-on-a-black-background.jpg",
-  "round": "R5",
-  "Thema": "Wetenschappen"
 },
 {
   "type": "open",
@@ -641,14 +609,6 @@
 },
 {
   "type": "open",
-  "question": "Welke organel in eukaryote cellen staat bekend als de 'energiecentrale' omdat het ATP produceert via cellulaire ademhaling?",
-  "correct": ["mitochondria", "mitochondrion"],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Animal_mitochondrion_diagram_en.svg/1200px-Animal_mitochondrion_diagram_en.svg.png",
-  "round": "R6 - Noten",
-  "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
   "question": "Welke autonome eilandengroep in de Noord-Atlantische Oceaan behoort tot het Koninkrijk Denemarken en staat bekend om zijn ruige landschap en rijke cultuur?",
   "correct": ["Faroer Eilanden", "Faroe Islands"],
   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAxHBK3HSu4v4zK9inz2qcsh-ndikAhyuzmA&s",
@@ -659,7 +619,7 @@
   "type": "open",
   "question": "Welke rol speelt Tom Hardy in de televisieserie 'Peaky Blinders'?",
   "correct": ["Alfie Solomons", "Solomons"],
-  "image": "https://ahandtailoredsuit.com/cdn/shop/articles/559596372162_12a4abc3-67e4-445e-b733-683e0eca2b5b.jpg?v=1735589652&width=1920",
+  "image": "https://preview.redd.it/popular-or-unpopular-opinion-of-alfie-soloman-v0-49jb1bm3fvbc1.jpeg?auto=webp&s=98b48bf473382b7123e3b75a47f45c3226c10c60",
   "round": "R6 - Noten",
   "Thema": "Shows & Films"
 },
@@ -717,14 +677,6 @@
 },
 {
   "type": "open",
-  "question": "Welke Deense natuurkundige is beroemd om zijn model van het atoom en zijn bijdragen aan de kwantummechanica?",
-  "correct": ["Niels Bohr", "Bohr"],
-  "image": "https://hetatoommodel.weebly.com/uploads/9/1/0/2/91026758/atoom-bohr_orig.jpg",
-  "round": "R7",
-  "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
   "question": "Wie is de presentator van het Vlaamse televisieprogramma 'Terzake', bekend om zijn diepgaande interviews en maatschappelijke thema's?",
   "correct": ["Eric Goens","Goens"],
   "image": "https://image.humo.be/256174256/feature-crop/1200/675/afbeelding",
@@ -746,14 +698,6 @@
   "image": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/11/65/51/95.jpg",
   "round": "R7",
   "Thema": "Geografie"
-},
-{
-  "type": "open",
-  "question": "Welke Belgische kunstenaar, bekend om zijn expressieve en symbolistische schilderijen met maskers en carnavalscènes ('De intrige' op de afbeelding), wordt beschouwd als een pionier van het moderne expressionisme?",
-  "correct": ["James Ensor", "Ensor"],
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqAnlq45Q9hl3XtGtzdOrCiSOWeX6Dp0uNIQ&s",
-  "round": "R7",
-  "Thema": "Kunst"
 },
 {
   "type": "open",
@@ -808,14 +752,6 @@
 },
 {
   "type": "open",
-  "question": "Welke catchphrase riep het personage Jasmijn vaak wanneer ze het studentenhuis binnenkwam in het Vlaamse tv-programma W817?",
-  "correct": ["Iep", "Iep!"],
-  "image": "https://images3.persgroep.net/rcs/-trOALXmIBYP78fAw_pvuDJFo6E/diocontent/241906891/_fitwidth/1400?appId=038a353bad43ac27fd436dc5419c256b&quality=0.8",
-  "round": "R8",
-  "Thema": "Shows & Films"
-},
-{
-  "type": "open",
   "question": "Welke Vlaamse radiopresentator en DJ is vooral bekend van zijn werk bij Studio Brussel?",
   "correct": ["Raf Coppens","Coppens"],
   "image": "https://www.nuus.be/wp-content/uploads/2020/01/5af94231-raf-coppens-stand-up-2-770x465.jpg",
@@ -842,7 +778,7 @@
   "type": "open",
   "question": "Welke Amerikaanse staat in het Midwesten staat bekend om zijn uitgestrekte landbouwgebieden en speelt een belangrijke rol in de eerste voorverkiezingen tijdens presidentscampagnes?",
   "correct": ["Iowa"],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Map_of_USA_IA.svg/1200px-Map_of_USA_IA.svg.png",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlH8pMsJwkaNM2FtJh5zyUPkne8BzXe8AvzY32UB0KCQ&s=10",
   "round": "R8",
   "Thema": "Geografie"
 },
@@ -935,7 +871,7 @@
   "type": "open",
   "question": "Hoe heet het mythische wezen uit de Griekse mythologie dat half mens en half stier is en in het labyrint op Kreta leefde?",
   "correct": ["Minotaurus", "Minotaur"],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Tondo_Minotaur_London_E4_MAN.jpg/1200px-Tondo_Minotaur_London_E4_MAN.jpg",
+  "image": "https://villaterracreta.com/wp-content/uploads/2025/05/Minotaur-half-man-half-bull.jpg",
   "round": "R1 - Dieren",
   "Thema": "Cultuur"
 },
@@ -951,7 +887,7 @@
   "type": "open",
   "question": "Hoe heet de goddelijke prins en incarnatie van Vishnoe in het hindoeïsme, bekend van het epos Ramayana?",
   "correct": ["Rama"],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lord_Rama_with_arrows.jpg/1200px-Lord_Rama_with_arrows.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIn-VClMAIRmTn5eulaDX5ydHm33EFGgK87DuWIqYs5YcHYY5AOSOxwfNN&s=10",
   "round": "R1 - Dieren",
   "Thema": "Cultuur"
 },
@@ -963,17 +899,6 @@
   "round": "R1 - Dieren",
   "Thema": "Muziek"
 },
-
-
-
-{
-  "type": "open",
-  "question": "Hoe heet de kwaadaardige marionettenspeler en circusdirecteur in het verhaal van Pinokkio?",
-  "correct": ["Stromboli"],
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS40-kghewa44snYdt3m8FaQm0CguMsadBXA&s",
-  "round": "R2",
-  "Thema": "Shows & Films"
-},
 {
   "type": "open",
   "question": "Hoe heet de fictieve maan die het decor vormt voor de film 'Avatar' van James Cameron?",
@@ -981,14 +906,6 @@
   "image": "https://www.slashfilm.com/img/gallery/the-real-forest-that-inspired-avatars-pandora/l-intro-1645034454.jpg",
   "round": "R2",
   "Thema": "Shows & Films"
-},
-{
-  "type": "open",
-  "question": "Wat was de naam van de applicatie die het meest gebruikt werd tijdens het optreden van Angèle?",
-  "correct": ["Shazam"],
-  "image": "https://i.scdn.co/image/ab6761610000e5eb2aefdc0f42eef75a60b341dd",
-  "round": "R2",
-  "Thema": "IT & Games"
 },
 {
   "type": "open",
@@ -1005,15 +922,7 @@
   "image": "https://blog.dixonvalve.com/hs-fs/hubfs/Blog/2018/What%20is%20Fracking/frac%20drilling%20diagram.jpg?width=612&height=612&name=frac%20drilling%20diagram.jpg",
   "round": "R2",
   "Thema": "Natuur"
-},    
-{
-  "type": "open",
-  "question": "Wie werd in 2023 de jongste speler ooit die debuteerde én scoorde voor het Spaanse nationale elftal?",
-  "correct": ["Lamine Yamal", "Yamal"],
-  "image": "https://www.aljazeera.com/wp-content/uploads/2025/04/GettyImages-2212791115-1746042016.jpg?resize=770%2C513&quality=80",
-  "round": "R2",
-  "Thema": "Sport"
-},
+}, 
 {
   "type": "open",
   "question": "Waarvoor staat de afkorting 'NPC' in videogames, waarmee een personage wordt bedoeld dat niet door een speler bestuurd wordt?",
@@ -1522,7 +1431,7 @@
 "type": "open",
 "question": "Welke Belgische snack, vaak geserveerd in frietkoten en fastfoodrestaurants, bestaat uit een kroketachtige snack op basis van vlees en wordt soms 'Bicky Friq' genoemd?",
 "correct": ["Bicky Friq"],
-"image": "https://glfoods.com/files/_thumbnail/223/c71155a94e67_nieuw_bicky_friq_met_tray.jpg",
+"image": "https://bicky.be/wp-content/uploads/friq_exploded_web_2.jpg",
 "round": "R10",
 "Thema": "Gastronomie"
 },
@@ -1609,22 +1518,6 @@
   "image": "https://api.npokennis.nl/thumbs/i/24000/mod_media_image/24904.w354.9a86c27.5c6e1db.jpg",
   "round": "R1 - ACTUA",
   "Thema": "Geschiedenis"
-},
-{
-  "type": "open",
-  "question": "Op welke datum vond de ontmoeting plaats tussen Trump en Poetin in Alaska in 2025? (xx/xx)",
-  "correct": "15/08",
-  "image": "https://d3i6fh83elv35t.cloudfront.net/static/2025/08/2025-08-15T191522Z_1014426497_RC2R7GAQBDXL_RTRMADP_3_UKRAINE-CRISIS-SUMMIT-e1755287081611-1024x651.jpg",
-  "round": "R1 - ACTUA",
-  "Thema": "Politiek"
-},
-{
-  "type": "open",
-  "question": "Welke kleine gele bes, vaak gebruikt in jam en sappen, staat bekend om zijn hoge vitamine C-gehalte?",
-  "correct": "Goudbes",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Physalis_peruviana.jpg/330px-Physalis_peruviana.jpg",
-  "round": "R2 - Gallerij",
-  "Thema": "Gastronomie"
 },
 {
   "type": "open",
@@ -1750,7 +1643,7 @@
   "type": "open",
   "question": "Welke stripfiguur, bekend uit Vlaamse strips, staat bekend om zijn brutale en ondeugende avonturen?",
   "correct": "Barabos",
-  "image": "https://upload.wikimedia.org/wikipedia/en/3/35/Professor_Barabas.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGhH8ZuzUkhp2_nZPWQDuODVMMUqOwtcaJWXWS5hIOO2-8un7ZY30uWCj_&s=10",
   "round": "R5 - Alfabet",
   "Thema": "Boeken & Strips"
 },
@@ -1801,14 +1694,6 @@
   "image": "https://images.vrt.be/orig/2023/11/29/6ba2ab94-8ebd-11ee-b483-02b7b76bf47f.jpg",
   "round": "R5 - Alfabet",
   "Thema": "Cultuur"
-},
-{
-  "type": "open",
-  "question": "Welk werkwoord betekent iets vervelend of hinderlijk vinden of veroorzaken?",
-  "correct": "Irriteren",
-  "image": "https://relatie-praktijk.nl/wp-content/uploads/2022/02/irriteren-aan-je-partner-oplossen.jpg",
-  "round": "R5 - Alfabet",
-  "Thema": "Taal"
 },
 {
   "type": "open",
@@ -1897,14 +1782,6 @@
   "image": "https://img.static-rmg.be/a/food/image/q75/w640/h400/1077644/soep-naessens.jpg",
   "round": "R5 - Alfabet",
   "Thema": "Natuur"
-},
-{
-  "type": "open",
-  "question": "Hoe heet Kerstmis in het Duits?",
-  "correct": "Weihnachten",
-  "image": "https://www.ferienknaller.de/magazin/wp-content/uploads/2024/09/Weihnachten-weltweit-Island.jpg",
-  "round": "R5 - Alfabet",
-  "Thema": "Taal"
 },
 {
   "type": "open",
@@ -2045,14 +1922,6 @@
 },
 {
   "type": "open",
-  "question": "Welke Belgische speculoos wordt vaak bij koffie geserveerd?",
-  "correct": "Biskoff",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Biscuit_de_speculoos_1.jpg/1200px-Biscuit_de_speculoos_1.jpg",
-  "round": "R1",
-  "Thema": "Gastronomie"
-},
-{
-  "type": "open",
   "question": "Welke bijnaam wordt gegeven aan het Belgische vrouwenteam in de bobslee?",
   "correct": "Belgian Bullets",
   "image": "https://image.demorgen.be/212882965/width/2480/belgian-bullets-bobsleeproject-dat-in-2007-levenslicht-zag",
@@ -2135,7 +2004,7 @@
   "type": "open",
   "question": "Welke bekende sprookjesfiguur ruilt zijn hulp tegen iets persoonlijks, zoals een eerstgeborene, in de verhalen van de gebroeders Grimm?",
   "correct": "Repelsteeltje",
-  "image": "https://latrottinette.be/wp-content/uploads/2021/06/Repelsteeltje_460_400.png",
+  "image": "https://www.wonderlijkewcweb.org/attracties/sprookjesbos/fotos/widefoto_repelsteeltje.jpg",
   "round": "R3",
   "Thema": "Boeken & Strips"
 },
@@ -2194,14 +2063,6 @@
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Trichlormethine.svg",
   "round": "R4",
   "Thema": "Geschiedenis"
-},
-{
-  "type": "open",
-  "question": "Welke vitamine is belangrijk om scheurbuik te voorkomen?",
-  "correct": "Vitamine C",
-  "image": "https://irp.cdn-website.com/32e6cfac/dms3rep/multi/Melissa-moerman-Alle-vitamines.png",
-  "round": "R4",
-  "Thema": "Wetenschappen"
 },
 {
   "type": "open",
@@ -2290,22 +2151,6 @@
   "image": "https://d7hftxdivxxvm.cloudfront.net/?quality=80&resize_to=width&src=https%3A%2F%2Fartsy-media-uploads.s3.amazonaws.com%2Fb7j2Rs67douaV7n1QPS8Pg%252FLot%2B9C%252C%2BHockney%252C%2BPortrait%2Bof%2Ban%2BArtist%2B%2528Pool%2Bwith%2BTwo%2BFigures%2529.jpg&width=910",
   "round": "R6",
   "Thema": "Kunst"
-},
-{
-  "type": "open",
-  "question": "Welke chemische verbinding, bekend als NaCl, wordt dagelijks gebruikt in de keuken?",
-  "correct": "Keukenzout",
-  "image": "https://i.ytimg.com/vi/L2vT5NqRbrk/maxresdefault.jpg",
-  "round": "R6",
-  "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
-  "question": "Welke Egyptische farao staat centraal in het gedicht 'Ozymandias' van Percy Bysshe Shelley, waarbij zijn naam wordt weergegeven in de Griekse vorm?",
-  "correct": "Ramses",
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlbAMK7Q3IejMDxtb0t2LFCiF7kUxqeHs7GA&s",
-  "round": "R6",
-  "Thema": "Geschiedenis"
 },
 {
   "type": "open",
@@ -2437,14 +2282,6 @@
 },
 {
   "type": "open",
-  "question": "Welke Amerikaanse singer-songwriter is bekend om introspectieve popnummers en heeft een opkomende carrière sinds 2020?",
-  "correct": "Chappell Roan",
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP_9QHVFA2e05ppn0uuoLfMkYrBHWpurZqtA&s",
-  "round": "R9",
-  "Thema": "Muziek"
-},
-{
-  "type": "open",
   "question": "Welke zeevogel staat bekend om zijn grote vleugels en ziet u hier op deze foto?",
   "correct": "Jan van Gent",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Northern_Gannet_2006_2.jpg",
@@ -2503,17 +2340,9 @@
   "type": "open",
   "question": "Welke rode wijn wordt gemaakt van een druivensoort die bekendstaat om zijn delicate smaak en wordt veel gebruikt in Bourgogne?",
   "correct": "Pinot Noir",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Pinot_noir_-_Bourgogne_%28Santenay%29.JPG/1200px-Pinot_noir_-_Bourgogne_%28Santenay%29.JPG",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTijkAt0MBAqCf0P1XVVu95i9ZfDRTpwMPnhlyDJn5coQ&s=10",
   "round": "R10",
   "Thema": "Gastronomie"
-},
-{
-  "type": "open",
-  "question": "Wat is de correcte schrijfwijze van het woord dat een mengeling van onaangename of chaotische geluiden beschrijft (Kak?fonie)?",
-  "correct": "Kakofonie",
-  "image": "https://thumbs.dreamstime.com/b/de-mens-stopte-zijn-oren-met-vingers-108754988.jpg",
-  "round": "R10",
-  "Thema": "Taal"
 },
 {
   "type": "open",
@@ -2539,14 +2368,6 @@
   "round": "R10",
   "Thema": "Cultuur"
 },
-{
-  "type": "open",
-  "question": "Wat betekent de afkorting 'Kladiladi'?",
-  "correct": "Klap die laptop dicht",
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-0sJP-jOvedIO6p9S0KI3wQNcW6mb_eDX7g&s",
-  "round": "R10",
-  "Thema": "Taal"
-},
 
 
 
@@ -2584,14 +2405,7 @@
 
 
 
-{
-  "type": "open",
-  "question": "Hoe heet de natuurlijke inzinking tussen de heupbeenderen en dijen, ook bekend als ‘hip dips’?",
-  "correct": "vioolheupen",
-  "image": "https://assets.clevelandclinic.org/transform/949b713f-42e8-4914-9f44-8bcf33a221c8/hip-dip-200496071-001",
-  "round": "R1",
-  "Thema": "Wetenschappen"
-},
+
 {
   "type": "open",
   "question": "Welke Amerikaanse staat heeft een vlag met dertien rode en gele stralen die een zonsondergang voorstellen boven een blauwe onderhelft met een koperen ster in het midden?",
@@ -2676,17 +2490,9 @@
   "type": "open",
   "question": "Welke merknaam wordt vaak geassocieerd met dun papier dat gebruikt wordt om sigaretten mee te rollen?",
   "correct": "Rizla",
-  "image": "https://www.medipro.nl/wp-content/uploads/2022/11/afbeelding-filtersigaretten-goede-maat.jpg",
+  "image": "foto/rizla.jpg",
   "round": "R2",
   "Thema": "Gastronomie"
-},
-{
-  "type": "open",
-  "question": "Welke Braziliaanse voetballer staat bekend om zijn dribbels, doelpunten en speelt(e) bij clubs als Barcelona en Paris Saint-Germain?",
-  "correct": "Neymar",
-  "image": "https://images.vrt.be/width960/2025/12/08/fb2d5b62-fbc1-4c91-9515-1d2cd061fdd3.jpg",
-  "round": "R2",
-  "Thema": "Sport"
 },
 {
   "type": "open",
@@ -2748,7 +2554,7 @@
   "type": "open",
   "question": "Welk optisch instrument creëert steeds veranderende symmetrische patronen door het weerkaatsen van licht in gekleurde objecten?",
   "correct": "Kaleidoscoop",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/View_of_a_kaleidoscope.JPG/1200px-View_of_a_kaleidoscope.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/View_of_a_kaleidoscope.JPG/250px-View_of_a_kaleidoscope.JPG?utm_source=nl.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
   "round": "R3",
   "Thema": "Wetenschappen"
 },
@@ -2759,14 +2565,6 @@
   "image": "https://histories.be/wp-content/uploads/2021/07/Luk-Pierke-scaled.jpg",
   "round": "R3",
   "Thema": "Boeken & Strips"
-},
-{
-  "type": "open",
-  "question": "Welke plaats in België staat bekend om een schooldomein dat dezelfde naam draagt als deze stad in Frankrijk?",
-  "correct": "Argenteuil",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Ch%C3%A2teau_d%27Argenteuil.JPG/1200px-Ch%C3%A2teau_d%27Argenteuil.JPG",
-  "round": "R3",
-  "Thema": "Cultuur"
 },
 {
   "type": "open",
@@ -2898,22 +2696,6 @@
 },
 {
   "type": "open",
-  "question": "Welke wiskundige stelling stelt dat in een rechthoekige driehoek het kwadraat van de hypotenusa gelijk is aan de som van de kwadraten van de twee rechthoekszijden?",
-  "correct": "Stelling van Pythagoras",
-  "image": "https://www.examenoverzicht.nl/media/wysiwyg/Stelling_van_Pythagoras_rechthoekige_driehoek.png",
-  "round": "R4",
-  "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
-  "question": "Welke chocoladebolletjes bestaan uit een luchtige malted melk core omhuld met melkchocolade?",
-  "correct": "Maltesers",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Maltesers.jpg/1200px-Maltesers.jpg",
-  "round": "R5",
-  "Thema": "Gastronomie"
-},
-{
-  "type": "open",
   "question": "Welke albumreeks van Taylor Swift, uitgebracht vanaf 2020, verzamelt verschillende muzikale stijlen en verhalen uit haar carrière?",
   "correct": "Eras",
   "image": "https://news.harvard.edu/wp-content/uploads/2023/07/202307x_swift_1407_AP23198726852529.jpg",
@@ -2924,7 +2706,7 @@
   "type": "open",
   "question": "Welke Duitse term beschrijft een dag met helderblauwe lucht en zonnig weer?",
   "correct": "Kaiserwetter",
-  "image": "https://bergwijzer.nl/sites/default/files/styles/detailpag/public/ski-1793790_960_720.jpg?itok=vjo76OoV",
+  "image": "https://cdn.weeronline.nl/Ky5Tc2ExQVeGDz4xy7sgA/ab48c5970ad9d64e76b2c5705a4834db/AdobeStock_133931465.jpg?w=1456&h=820&fm=jpg&q=80&fit=",
   "round": "R5",
   "Thema": "Cultuur"
 },
@@ -2943,14 +2725,6 @@
   "image": "https://brusselshealthnetwork.be/wp-content/uploads/2021/07/VACCIN-COVID19-shutterstock_1809780472-scaled.jpg",
   "round": "R5",
   "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
-  "question": "Welk Australisch buideldier staat bekend om zijn korte poten, stevige lichaam en graafgedrag?",
-  "correct": "Wombat",
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrnvslMVZG_RVnKTmcD0y3XGVCOE5fsrmlSg&s",
-  "round": "R5",
-  "Thema": "Natuur"
 },
 {
   "type": "open",
@@ -3055,14 +2829,6 @@
   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZINCdYzhsbb25Bj5X28xpUT5UyK4wB7nF8w&s",
   "round": "R6",
   "Thema": "Natuur"
-},
-{
-  "type": "open",
-  "question": "Welke codenaam gebruikten de nazi's tijdens de Tweede Wereldoorlog voor het heimelijk opsporen en laten verdwijnen van tegenstanders en verzetsleden?",
-  "correct": "Nacht und Nebel",
-  "image": "https://www.bpb.de/cache/images/4/183294_teaser_widh_800.jpg?854E3",
-  "round": "R6",
-  "Thema": "Geschiedenis"
 },
 {
   "type": "open",
@@ -3179,22 +2945,6 @@
 },
 {
   "type": "open",
-  "question": "Welk dier wordt in het Aalsterse dialect ‘pemel dier’ genoemd?",
-  "correct": "vlinder",
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5Oy8q9ulHLI8BQeLAb5b4fUNYMV0TXvZELg&s",
-  "round": "R1",
-  "Thema": "Taal"
-},
-{
-  "type": "open",
-  "question": "Hoe heet de film van regisseur Sean Baker die in 2023 de hoofdprijs won op het Filmfestival van Cannes?",
-  "correct": "Anora",
-  "image": "https://theatervrijburcht.nl/wp-content/uploads/2024/07/Anora.jpg",
-  "round": "R1",
-  "Thema": "Shows & Films"
-},
-{
-  "type": "open",
   "question": "Hoe heet het verdrag dat 106 jaar geleden werd ondertekend en officieel een einde maakte aan de Eerste Wereldoorlog?",
   "correct": "Verdrag van Versailles",
   "image": "https://historiek.net/wp-content/uploads-phistor1/2015/11/Ondertekening-wapenstilstand-Eerste-Wereldoorlog-1918.jpg",
@@ -3229,7 +2979,7 @@
   "type": "open",
   "question": "Hoe heet het gerecht dat bestaat uit kleine stukjes gekookte groenten en/of fruit, vaak geserveerd als salade of bijgerecht?",
   "correct": "macédoine",
-  "image": "https://api.guydemarle.com/rails/active_storage/representations/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMzJwQWc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--386d6985966cb82d2db375f8a12b64936fd9d8e0/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCam9VWTI5dFltbHVaVjl2Y0hScGIyNXpld2c2QzNKbGMybDZaVWtpRFRZd01IZzJNREJlQmpvR1JWUTZER2R5WVhacGRIbEpJZ3REWlc1MFpYSUdPd2RVT2dsamNtOXdTU0lRTmpBd2VEWXdNQ3N3S3pBR093ZFUiLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--929a1958a8630156464b089800ca739f1b4570de/9020C36A-8A3D-412D-B317-7776DED731FA.jpeg",
+  "image": "https://harmoniecuisine.com/wp-content/uploads/2023/07/article-24.jpg",
   "round": "R1",
   "Thema": "Gastronomie"
 },
@@ -3403,17 +3153,9 @@
 },
 {
   "type": "open",
-  "question": "Hoe heet het medische instrument dat gynaecologen gebruiken om het vaginaal kanaal te openen tijdens een onderzoek?",
-  "correct": "eendenbek",
-  "image": "https://djl1kaawo20l3.cloudfront.net/c/w/h/pRB7Kp.webp",
-  "round": "R1",
-  "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
   "question": "Welke grote, holle en geribbelde pastasoort uit Italië wordt vaak gebruikt in ovenschotels en met dikke sauzen?",
   "correct": "Rigatoni",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Rigatoni.jpg/1200px-Rigatoni.jpg",
+  "image": "https://honestcooking.com/wp-content/uploads/2026/03/balsamic-rigatoni.jpg",
   "round": "R1",
   "Thema": "Gastronomie"
 },
@@ -3427,22 +3169,6 @@
 },
 {
   "type": "open",
-  "question": "Welke merknaam stond bekend om de productie van metalen speelgoedauto's en modelvoertuigen, populair vanaf de jaren 1930?",
-  "correct": "Dinky Toys",
-  "image": "https://www.dinkytoysinkoop.nl/web/wp-content/uploads/2021/12/IMG_3766.jpeg",
-  "round": "R1",
-  "Thema": "Cultuur"
-},
-{
-  "type": "open",
-  "question": "Welke eilandstaat in de Stille Oceaan ligt ten oosten van Australië en heeft Port Vila als hoofdstad?",
-  "correct": "Vanuatu",
-  "image": "https://www.be.kayak.com/rimg/dimg/85/4b/7706fa93-city-47390-16911fe40e6.jpg?width=1600&height=1200&xhint=2398&yhint=1724&crop=true",
-  "round": "R1",
-  "Thema": "Geografie"
-},
-{
-  "type": "open",
   "question": "Ongeveer hoeveel spieren heeft een volwassen menselijk lichaam gemiddeld?",
   "correct": "600",
   "image": "https://bluerecovery.nl/wp-content/uploads/2024/12/aantal-spieren-menselijk-lichaam-e1735133028928.webp",
@@ -3453,7 +3179,7 @@
   "type": "open",
   "question": "Hoeveel keer wordt een fles champagne tijdens het dégorgement-proces traditioneel geroteerd om het depot te verzamelen (Muselet op de foto)?",
   "correct": "6",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Muselet_capsule_wire-cap.jpg/1200px-Muselet_capsule_wire-cap.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2RbMMnWEtt1h6cvIdXQ-kKz09uLNOHiy_0-x7GLNP-GcfQm1ypuu4hN41&s=10",
   "round": "R1",
   "Thema": "Gastronomie"
 },
@@ -3715,23 +3441,7 @@
 "type": "open",
 "question": "Welke gevechtsvliegtuiggeneratie werd ontwikkeld als opvolger van de F-16?",
 "correct": "F-35",
-"image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/1200px-F-35A_flight_%28cropped%29.jpg",
-"round": "R3",
-"Thema": "IT & Games"
-},
-{
-"type": "open",
-"question": "Welk hormoon speelt een belangrijke rol bij de ontwikkeling van vrouwelijke geslachtskenmerken en de menstruatiecyclus?",
-"correct": "Oestrogeen",
-"image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Endocrien_systeem.png",
-"round": "R3",
-"Thema": "Wetenschappen"
-},
-{
-"type": "open",
-"question": "Welke cloudopslagdienst van Microsoft laat gebruikers bestanden online opslaan en synchroniseren tussen apparaten?",
-"correct": "OneDrive",
-"image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Microsoft_OneDrive_Icon_%282025_-_present%29.svg/1200px-Microsoft_OneDrive_Icon_%282025_-_present%29.svg.png",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/1280px-F-35A_flight_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
 "round": "R3",
 "Thema": "IT & Games"
 },
@@ -3939,7 +3649,7 @@
   "type": "open",
   "question": "Welke Europese kunst- en interieurstijl uit de 18e eeuw wordt gekenmerkt door sierlijke, decoratieve vormen en pastelkleuren?",
   "correct": "Rococo",
-  "image": "https://mymodernmet.com/wp/wp-content/uploads/2018/04/rococo-art-1.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY8E6pPWzO8QpaIJ5jdKDJMWtKaJ3OUrmPJldogdpJuA&s=10",
   "round": "R5",
   "Thema": "Kunst"
 },
@@ -3995,7 +3705,7 @@
   "type": "open",
   "question": "Welke historische drukkerij en museum in Antwerpen staat bekend om haar invloedrijke rol in de boekdrukkunst in de 16e eeuw?",
   "correct": "Plantin-Moretus",
-  "image": "https://museumplantinmoretus.be/sites/plantinmoretus/files/styles/hero_banner_front_page/public/2024-03/ans_brys_20170523_D9O7116.jpg?itok=J-DBZBqQ",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_CFJBVJYP9pjj9-wKCryDtH_VwUhMpfBh3vuZxjLnYQ&s=10",
   "round": "R6",
   "Thema": "Geschiedenis"
 },
@@ -4014,14 +3724,6 @@
   "image": "https://media.aws.iaaf.org/media/LargeL/928e01b0-6ff5-4fa8-9251-0bf121daeebc.png?v=-1714992545",
   "round": "R6",
   "Thema": "Sport"
-},
-{
-  "type": "open",
-  "question": "Welke hertog van Bourgondië, die regeerde in de 15e eeuw, stond bekend om zijn rijke hofhouding en politieke invloed in de Lage Landen?",
-  "correct": "Filip de Goede",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Philip_the_good.jpg/960px-Philip_the_good.jpg",
-  "round": "R6",
-  "Thema": "Geschiedenis"
 },
 {
   "type": "open",
@@ -4051,7 +3753,7 @@
   "type": "open",
   "question": "Wat is de achternaam van de vrouw die in 2003 de titel Miss België won?",
   "correct": "Taton",
-  "image": "https://beneluxtheater.be/wp-content/uploads/2012/01/51b76b1be4b0de6db97bf9b1-978x489.jpg",
+  "image": "https://prod-img.standaard.be/public/nieuws/21fnsg-julie-taton./alternates/THREE_TWO_1620/Julie%20Taton.",
   "round": "R6",
   "Thema": "Cultuur"
 },
@@ -4211,7 +3913,7 @@
 "type": "open",
 "question": "Welke Amerikaanse kunstenaar wordt gezien als een belangrijke vertegenwoordiger van het abstract expressionisme, vooral bekend om zijn druppel- en spatschilderijen?",
 "correct": "Jackson Pollock",
-"image": "https://ideelart.com/cdn/shop/articles/1019_1541761819WqUd9_1_89633d8c-f5a6-477a-bea1-561206e318fe-5926926.jpg?v=1761849915&width=2048",
+"image": "https://storage.googleapis.com/thehundreds/media/2017/06/convergence-1.jpg",
 "round": "R9",
 "Thema": "Kunst"
 },
@@ -4471,7 +4173,7 @@
   "type": "open",
   "question": "Welke kleine, donkere kersensoort wordt vaak gebruikt in desserts en confituur?",
   "correct": "Morello",
-  "image": "https://www.tuinadvies.be/img/tuinadvies/uploads/1611838613-992685.jpg",
+  "image": "https://image.vtwonen.be/226397071/width/2048/zure-kers",
   "round": "R2",
   "Thema": "Gastronomie"
 },
@@ -4487,7 +4189,7 @@
   "type": "open",
   "question": "Welke Belgische middenvelder was een belangrijke speler voor Club Brugge en het nationale elftal in de jaren 60 en 70, bekend om zijn techniek en leiderschap?",
   "correct": "Wilfried Van Moer",
-  "image": "https://www.skbeveren.be/wp-content/uploads/2021/08/1-001-1.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjFP9g7YrPSlQUCStrt2WXDCxt0Atk6wV5Bv_aWpwtPQ&s=10",
   "round": "R2",
   "Thema": "Sport"
 },
@@ -4525,14 +4227,6 @@
 },
 {
   "type": "open",
-  "question": "Welk klein insect wordt vaak genoemd als het meest dodelijke dier ter wereld door de ziektes die het verspreidt, zoals malaria?",
-  "correct": "Mug",
-  "image": "https://www.vrijsselland.nl/wp-content/themes/yootheme/cache/75/giftige-stoffen-7557071d.jpeg",
-  "round": "R3",
-  "Thema": "Natuur"
-},
-{
-  "type": "open",
   "question": "Hoe heet het moderne percussie-instrument met een metalen koepelvorm dat een zachte, melodieuze klank produceert en vaak wordt gebruikt in meditatie- en straatmuziek?",
   "correct": "Handpan",
   "image": "https://i.ytimg.com/vi/Uj-kHy5b5mo/maxresdefault.jpg",
@@ -4567,7 +4261,7 @@
   "type": "open",
   "question": "Hoe heet het metalen draadkapje dat op een fles champagne of mousserende wijn zit om de kurk op zijn plaats te houden?",
   "correct": "Muselet",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Muselet_capsule_wire-cap.jpg/1200px-Muselet_capsule_wire-cap.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2RbMMnWEtt1h6cvIdXQ-kKz09uLNOHiy_0-x7GLNP-GcfQm1ypuu4hN41&s=10",
   "round": "R3",
   "Thema": "Gastronomie"
 },
@@ -4943,7 +4637,7 @@
   "type": "open",
   "question": "Welke beroemde gevangenis in de staat New York, VS, staat bekend om zijn strenge regime en iconische naam?",
   "correct": "Sing Sing",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Sing_Sing.jpg/1200px-Sing_Sing.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPxYgBL49BCGF7RQl3afzr56aVHz2oH6qqT45Qy0UDJw&s=10",
   "round": "R10",
   "Thema": "Geschiedenis"
 },
@@ -5129,7 +4823,7 @@
   "type": "open",
   "question": "Hoe heet de Duitse ingenieur en oprichter van een automerk die ook verantwoordelijk was voor de ontwikkeling van de originele Volkswagen Kever?",
   "correct": "Porsche",
-  "image": "https://www.gallery-aaldering.com/wp-content/uploads/2025/11/volkswagen-beetle-oval-window-beetle-1955.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Vw_kaefer_ovali_v_sst.jpg/250px-Vw_kaefer_ovali_v_sst.jpg?utm_source=nl.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
   "round": "R1",
   "Thema": "IT & Games"
 },
@@ -5271,14 +4965,6 @@
 },
 {
   "type": "open",
-  "question": "Welk symbool in het periodiek systeem staat voor het chemisch element kalium?",
-  "correct": "K",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Colour_18-col_PT_with_labels.png",
-  "round": "R1",
-  "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
   "question": "Welke film van Alfonso Cuarón won meerdere Oscars, waaronder Beste Regisseur en Beste Buitenlandse Film, en speelt zich af in Mexico-Stad in de jaren 70?",
   "correct": "Roma",
   "image": "https://static01.nyt.com/images/2018/11/21/arts/21roma-1/21roma-1-videoSixteenByNineJumbo1600.jpg",
@@ -5375,14 +5061,6 @@
 },
 {
   "type": "open",
-  "question": "Hoe heet het elektrische personenvoertuig van het Chinese automerk XPeng dat een ruime zevenzitter‑minivan is en geavanceerde EV‑technologie biedt?",
-  "correct": "XPeng X9",
-  "image": "https://static.moniteurautomobile.be/imgcontrol/images_tmp/clients/moniteur/c680-d465/content/medias/images/news/42000/500/50/xpengx9-1.jpg",
-  "round": "R1",
-  "Thema": "IT & Games"
-},
-{
-  "type": "open",
   "question": "Hoe heet de Amerikaanse rockband uit Texas, bekend om hun lange baarden, bluesrock en hits als 'Sharp Dressed Man' en 'La Grange'?",
   "correct": "ZZ Top",
   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPRdRUEtkTYNPaWC5EcFKdZksOWbi0-y1K3Q&s",
@@ -5417,7 +5095,7 @@
   "type": "open",
   "question": "Welke Oostenrijkse kunstenaar en architect stond bekend om zijn kleurrijke, organische gebouwen en zijn afkeer van rechte lijnen?",
   "correct": "Friedensreich Hundertwasser",
-  "image": "https://www.classic-hotelwien.at/fileadmin/_processed_/e/8/csm_hundertwasserhaus_58cda62735.jpg",
+  "image": "https://cdn.sanity.io/images/nz2yk7ti/production/8cb479d6ca55928dbc18b8c07faa3758c28907df-2994x2174.jpg",
   "round": "R1",
   "Thema": "Kunst"
 },
@@ -5455,14 +5133,6 @@
 },
 {
   "type": "open",
-  "question": "Welke Deens-Ierse natuurkundige ontwikkelde een model voor het atoom dat energiebanen van elektronen beschrijft?",
-  "correct": "Niels Bohr",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Niels_Bohr_Date_Unverified_LOC.jpg/250px-Niels_Bohr_Date_Unverified_LOC.jpg",
-  "round": "R1",
-  "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
   "question": "Welke Amerikaanse tennisster brak door als tiener en staat bekend om haar snelle stijl en indrukwekkende prestaties op Grand Slam-toernooien?",
   "correct": "Coco Gauff",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Gauff_WMQ19_%2824%29.jpg/250px-Gauff_WMQ19_%2824%29.jpg",
@@ -5484,14 +5154,6 @@
   "image": "https://images.njam.tv/full/c/c6da01/media/1565009279-5d48257f54696-203cf94e32728ab2ed9c3a1ce1a37c3c**jpg.webp",
   "round": "R1",
   "Thema": "Gastronomie"
-},
-{
-  "type": "open",
-  "question": "Welke Spaanse kunstenaar staat bekend om zijn surrealistische schilderijen, gebruik van felle kleuren en droomachtige, vaak abstracte vormen?",
-  "correct": "Joan Miró",
-  "image": "https://www.singulart.com/blog/wp-content/uploads/2023/11/Paintings-by-Joan-Miro-1140x684.jpg",
-  "round": "R1",
-  "Thema": "Kunst"
 },
 {
   "type": "open",
@@ -5631,14 +5293,6 @@
 },
 {
   "type": "open",
-  "question": "Welke Nederlandse kunstenaar was een belangrijke vertegenwoordiger van de Cobra-beweging?",
-  "correct": "Karel Appel",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Karel_Appel_%281982%29.jpg",
-  "round": "R1",
-  "Thema": "Kunst"
-},
-{
-  "type": "open",
   "question": "Hoe noem je een stijlfiguur waarbij hetzelfde begrip onnodig wordt herhaald met woorden die dezelfde betekenis hebben?",
   "correct": "pleonasme",
   "image": "https://www.braint.nl/taalgids/images/pleonasme.jpg",
@@ -5775,14 +5429,6 @@
 },
 {
   "type": "open",
-  "question": "Welke uitdrukking gebruik je wanneer iemand hetzelfde terugkrijgt wat hij of zij een ander heeft aangedaan?",
-  "correct": "Koekje van eigen deeg",
-  "image": "https://www.vrouwenpower.nl/wp-content/uploads/2021/11/koekje.jpg",
-  "round": "R1",
-  "Thema": "Taal"
-},
-{
-  "type": "open",
   "question": "Welke Russische componist en pianist staat bekend om zijn emotionele pianoconcerten en symfonieën, waaronder het Tweede Pianoconcert?",
   "correct": "Rachmaninov",
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Sergei_Rachmaninoff_cph.3a40575.jpg",
@@ -5833,7 +5479,7 @@
   "type": "open",
   "question": "Welke mysterieuze en excentrieke familiegenoot in de Disneyfilm 'Encanto' heeft de gave om de toekomst te zien?",
   "correct": "Bruno",
-  "image": "https://upload.wikimedia.org/wikipedia/en/thumb/0/02/Bruno_Madrigal.png/240px-Bruno_Madrigal.png",
+  "image": "https://static.wikia.nocookie.net/disney/images/3/33/Profile_-_Bruno_Madrigal.png/revision/latest?cb=20230109053845",
   "round": "R1",
   "Thema": "Shows & Films"
 },
@@ -6087,14 +5733,6 @@
 },
 {
 "type": "open",
-"question": "Welke Engelse darter, bijgenaamd 'The Iceman', won meerdere grote titels in de PDC, waaronder de World Matchplay en World Grand Prix?",
-"correct": "Gerwyn Price",
-"image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fit/watermark:Kieran%20Cleeves%2FPDC/width:3840/height:2560/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnieuws.com/images/2025-11/gerwyn-price-3-6915028c41531.JPG@webp",
-"round": "R1",
-"Thema": "Sport"
-},
-{
-"type": "open",
 "question": "Welke Belgische architect, bekend om zijn Art Nouveau-stijl, ontwierp onder andere het beroemde Hôtel Tassel in Brussel?",
 "correct": "Victor Horta",
 "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Victor_Horta_%28cropped%29.jpg",
@@ -6193,7 +5831,7 @@
 "type": "open",
 "question": "Welke term uit de biologie beschrijft het vermogen van een organisme om interne omstandigheden, zoals temperatuur en pH, constant te houden ondanks veranderingen in de omgeving?",
 "correct": "Homeostase",
-"image": "https://ecdn.menselijklichaam.nl/storage/Homeostase-300x219.jpg?strip=all&fit=300%2C219",
+"image": "https://jojoschool-cdn.azureedge.net/uploads/798689d0-ad8f-4d09-8cbf-373d2b15d1bb-1920x1010.png",
 "round": "R1",
 "Thema": "Wetenschappen"
 },
@@ -6462,14 +6100,6 @@
 },
 {
 "type": "open",
-"question": "Welke eenheid in de natuurkunde wordt gebruikt om elektrische weerstand te meten, vernoemd naar de Duitse natuurkundige Georg Simon?",
-"correct": "ohm",
-"image": "https://media.s-bol.com/BvMM9q8Lomvk/gNQJz3/1200x1200.jpg",
-"round": "R1",
-"Thema": "Wetenschappen"
-},
-{
-"type": "open",
 "question": "Welke term verwijst naar een vastgestelde hoeveelheid of percentage, bijvoorbeeld van mensen, producten of stemmen, dat moet worden toegewezen of gehaald?",
 "correct": "quota",
 "image": "https://cdn.prod.website-files.com/68d15699b1e46604cd1fe6a6/68d2502086b63aaff64fa821_quota.jpeg",
@@ -6499,14 +6129,6 @@
 "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo9DRzP6niq7IK88PD5uqO1GpgkrPp772G-g&s",
 "round": "R1",
 "Thema": "Gastronomie"
-},
-{
-"type": "open",
-"question": "Welke term verwijst naar de lange, stijve haren op de snuit van katten en sommige andere dieren, die helpen bij het voelen en navigeren in hun omgeving?",
-"correct": "whiskers",
-"image": "https://i0.wp.com/mrfrs.org/wp-content/uploads/2020/10/whisker.jpg?fit=481%2C480&ssl=1",
-"round": "R1",
-"Thema": "Natuur"
 },
 {
 "type": "open",
@@ -6568,7 +6190,7 @@
 "type": "open",
 "question": "Welke Zwitserse kaas, bekend om zijn grote gaten en milde smaak, wordt vaak gebruikt in sandwiches en fondue?",
 "correct": "emmentaler",
-"image": "https://www.floraume.be/content/images/thumbs/0056017_emmentaler_550.jpeg",
+"image": "https://aware-cheese.com/wp-content/uploads/2022/09/emmentaler.png",
 "round": "R1",
 "Thema": "Gastronomie"
 },
@@ -6662,14 +6284,6 @@
 },
 {
 "type": "open",
-"question": "Welke Schotse ingenieur uit de 18e eeuw wordt vaak gecrediteerd voor belangrijke verbeteringen aan de stoommachine en gaf zijn naam aan een eenheid van vermogen?",
-"correct": "James Watt",
-"image": "https://cdn.britannica.com/17/5017-050-745B18D7/James-Watt-oil-painting-H-Howard-National.jpg?w=400&h=300&c=crop",
-"round": "R1",
-"Thema": "Wetenschappen"
-},
-{
-"type": "open",
 "question": "Welke Australische stad werd gekozen als gaststad voor de Olympische Zomerspelen van 2032?",
 "correct": "Brisbane",
 "image": "https://content.r9cdn.net/rimg/dimg/97/d4/1dc3de6e-city-27249-163f5014ee8.jpg?crop=true&width=1020&height=498",
@@ -6736,7 +6350,7 @@
 "type": "open",
 "question": "Hoe heet het medisch vraaggesprek waarbij een arts informatie verzamelt over de voorgeschiedenis en klachten van een patiënt?",
 "correct": "Anamnese",
-"image": "https://indiveo.nl/wp-content/uploads/2022/10/GkEJMgATPmS3JJ7DKi7vNS7wnTeGtKubfEiShDoe.png",
+"image": "https://live.blog.euroforum.nl/wp-content/uploads/sites/30/2024/05/Anamnese.jpg",
 "round": "R1",
 "Thema": "Wetenschappen"
 },
@@ -7163,7 +6777,7 @@
 "type": "open",
 "question": "Welke bloemen werden het symbool van de Portugese revolutie van 1974?",
 "correct": "anjers",
-"image": "https://www.tuinplanten-denkreupel.be/images/catalog/zomerbloeiers-selecta/anjer-Dianthus_Pink-Kisses.jpg",
+"image": "https://www.discover-portugal.com/wp-content/uploads/2025/03/Anjerrevolutie-3-768x1024.jpg",
 "round": "R1",
 "Thema": "Geschiedenis"
 },
@@ -7190,14 +6804,6 @@
 "image": "https://www.smaakt.bio/wp-content/uploads/sites/4/2020/02/linzensoep-dahl-vegan.png",
 "round": "R1",
 "Thema": "Gastronomie"
-},
-{
-"type": "open",
-"question": "Welke Oostenrijkse wielrenner stond bekend om zijn prestaties in bergachtige etappes van de Tour de France?",
-"correct": "Felix Gall",
-"image": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSiJOh5xBeTumGh1JqvanfjBSsH6bgHidFqRT5NQiLMbMsV87LskPG14VhLLuHXA8qLW_ZcDBAH1Glt0lw",
-"round": "R1",
-"Thema": "Sport"
 },
 {
 "type": "open",
@@ -7425,14 +7031,6 @@
 },
 {
 "type": "open",
-"question": "Hoe heet de larve van kevers, vaak witachtig en C-vormig, die bekendstaat als schadelijk voor grasvelden en plantenwortels?",
-"correct": "Engerling",
-"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgHcJ7TkX9srCVqH3YeYxMkV6771zXvsdMdQ&s",
-"round": "R1",
-"Thema": "Natuur"
-},
-{
-"type": "open",
 "question": "Welke Belgische historicus en auteur is bekend om zijn boeken over Napoleon en Europese geschiedenis?",
 "correct": "Johan Op de Beeck",
 "image": "https://prod-img.nieuwsblad.be/public/nieuws/icnxef-d7180ad6-cb78-484f-b173-6b2961eb534a.jpg/alternates/THREE_TWO_1620/d7180ad6-cb78-484f-b173-6b2961eb534a.jpg",
@@ -7459,7 +7057,7 @@
 "type": "open",
 "question": "Hoe heet de kleurrijke tuinplant met oranje of gele bloemen die vaak gebruikt wordt om ongedierte in de moestuin te weren?",
 "correct": "Afrikaantje",
-"image": "https://www.tuinplanten-denkreupel.be/images/catalog/a-schutt/afrikaantje-Tagetes-x-patula-Texana-FlameS.jpg",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9ShpJ-Gu7Dq7OQ-l7NP18eofSx1h4cSPA9MfALIgs-d2Ez4o1BHjjWEY2&s=10",
 "round": "R1",
 "Thema": "Natuur"
 },
@@ -7532,7 +7130,7 @@
   "type": "open",
   "question": "Welke Venezolaanse politicus volgde Hugo Chávez op en werd in 2013 president van Venezuela na diens overlijden?",
   "correct": "Nicolás Maduro",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Nicolas_Maduro_on_December_31%2C_2025_%28cropped2%29.jpg/960px-Nicolas_Maduro_on_December_31%2C_2025_%28cropped2%29.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Nicol%C3%A1s_Maduro_in_2023_%28cropped%29.jpg/330px-Nicol%C3%A1s_Maduro_in_2023_%28cropped%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
   "round": "R1",
   "Thema": "Politiek"
 },
@@ -7548,7 +7146,7 @@
   "type": "open",
   "question": "Welke film uit 1992 leverde Al Pacino zijn eerste Oscar voor Beste Acteur op voor zijn rol als een blinde, gepensioneerde kolonel?",
   "correct": "Scent of a Woman",
-  "image": "https://tertangala.net/wp-content/uploads/2025/03/MV5BY2E1NWFlNzItOGY4MS00MTJhLWEzZDctM2NhNzVkZTU2Mjc0XkEyXkFqcGc@._V1_.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8wJco6h45rVMwrjrlq-j92j1GYPZzBo9CvJDradig6u7asGq7TgkS1ys&s=10",
   "round": "R1",
   "Thema": "Shows & Films"
 },
@@ -7636,7 +7234,7 @@
   "type": "open",
   "question": "Welke soort leer, herkenbaar aan zijn zachte, fluweelachtige oppervlak dat ontstaat door het schuren van de bovenste laag van de huid, wordt vaak gebruikt voor schoenen en meubels?",
   "correct": "Nubuck",
-  "image": "https://deleergroothandel.nl/wp-content/uploads/2024/03/nubuck.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREnhT4F9lV2CTKqzEBGUblmuEZbe6H2CGP4ZDGUyyu3uurgJuaZ45ANMcV&s=10",
   "round": "R1",
   "Thema": "Gastronomie"
 },
@@ -7860,7 +7458,7 @@
 "type": "open",
 "question": "Welke giftige stof, aanwezig in bessen van de nachtschadeplant belladonna, kan het zenuwstelsel aantasten en wordt ook medisch gebruikt in kleine doses?",
 "correct": "Atropine",
-"image": "https://www.van-dingenen-over-planten.nl/img/108.%20Bes%20van%20wolfkers.jpg",
+"image": "https://collectionexplorer.org/cordia/Admin/AppImage/Atropa%20bella-donna_1%20%28844%29_7.JPG",
 "round": "R1",
 "Thema": "Wetenschappen"
 },
@@ -7876,7 +7474,7 @@
 "type": "open",
 "question": "Hoe heet de Franse krant die vooral bekendstaat om haar uitgebreide sportverslaggeving, met de nadruk op voetbal en wielrennen?",
 "correct": "L'Équipe",
-"image": "https://yt3.googleusercontent.com/ytc/AIdro_l26CqLwjVMwrn8H4IqpPax8qGSVsyW2bHF6tMlTrowZJSt=s900-c-k-c0x00ffffff-no-rj",
+"image": "foto/equipe.png",
 "round": "R1",
 "Thema": "Sport"
 },
@@ -7945,14 +7543,6 @@
   "image": "https://lh3.googleusercontent.com/proxy/mQPsTnQycaBCEv2CIecz0EUwayh3OL-n9lyYXKBk9pQrrJW9aukbaf5Da6HQo6UU_diBtsXjqzdt7y9_klS-RwywHMJ9kKJB",
   "round": "R1",
   "Thema": "Geografie"
-},
-{
-  "type": "open",
-  "question": "Hoe heet de grote rugspier die verantwoordelijk is voor het naar achter en naar beneden bewegen van de arm?",
-  "correct": "Musculus latissimus dorsi",
-  "image": "https://static.wixstatic.com/media/9d0db6_97d9289f39544eaa91d10f356db3c46d~mv2.png/v1/fill/w_568,h_524,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d0db6_97d9289f39544eaa91d10f356db3c46d~mv2.png",
-  "round": "R1",
-  "Thema": "Wetenschappen"
 },
 {
   "type": "open",
@@ -8094,7 +7684,7 @@
   "type": "open",
   "question": "Welke brillenontwerper ontwierp het opvallende montuur dat vaak gedragen wordt door de Franse president Emmanuel Macron?",
   "correct": "Henry Julien",
-  "image": "https://ivisiontech.eu/wp-content/uploads/2026/01/macron.jpeg",
+  "image": "https://image.demorgen.be/268933578/width/2480/de-franse-president-met-zijn-zonnebril-van-maison-henry-julien",
   "round": "R1",
   "Thema": "Cultuur"
 },
@@ -8197,7 +7787,7 @@
 "type": "open",
 "question": "Hoe heet de wijk in Parijs, het staat bekend om zijn studentenwijk waar al in de 14e eeuw studenten uit alle delen van de wereld naartoe trokken ?",
 "correct": "Quartier Latin",
-"image": "https://citytripparijs.eu/wp-content/uploads/2017/03/quartier-latin-parijs.jpg",
+"image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/d0/ac/de/photo4jpg.jpg?w=1200&h=-1&s=1",
 "round": "R1",
 "Thema": "Geografie"
 },
@@ -8425,15 +8015,7 @@
 "type": "open",
 "question": "Welke Vlaamse primitief schilderde een beroemd zelfportret met een opvallende rode hoofdbedekking?",
 "correct": "Jan van Eyck",
-"image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Portrait_of_a_Man_by_Jan_van_Eyck.jpg/330px-Portrait_of_a_Man_by_Jan_van_Eyck.jpg",
-"round": "R1",
-"Thema": "Kunst"
-},
-{
-"type": "open",
-"question": "Welke Catalaanse kunstenaar staat bekend om zijn speelse, abstracte vormen en kleurrijke, surrealistische composities?",
-"correct": "Joan Miró",
-"image": "https://d1ee3oaj5b5ueh.cloudfront.net/thumbs/1440xAUTO_processed_article_2023_08_3f9855f3-762d-40e6-bb11-56a49185882a-banner-master.jpg",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2dfKxKz7EPV6ItpN4dITmrM9fgId5KzO3lt0CeHiv1w&s=10",
 "round": "R1",
 "Thema": "Kunst"
 },
@@ -8476,14 +8058,6 @@
 "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Battle_of_Vienna.SultanMurads_with_janissaries.jpg",
 "round": "R1",
 "Thema": "Geschiedenis"
-},
-{
-"type": "open",
-"question": "Hoe heet de medische screening bij pasgeborenen om erfelijke aandoeningen op te sporen?",
-"correct": "Hielprik",
-"image": "https://verloskundigenwaterlandoost.nl/wp-content/uploads/2023/08/6-2.jpg",
-"round": "R1",
-"Thema": "Wetenschappen"
 },
 {
 "type": "open",
@@ -9536,14 +9110,6 @@
 },
 {
   "type": "open",
-  "question": "Welke Belgische politicus van de MR is sinds februari 2025 vicepremier en minister van Werk, Economie en Landbouw?",
-  "correct": "David Clarinval",
-  "image": "https://clarinval.belgium.be/sites/default/files/minister/Davic_clarinval_belgium.jpg",
-  "round": "R1",
-  "Thema": "Politiek"
-},
-{
-  "type": "open",
   "question": "Hoe heet het dierenpark in Olmen, België, dat bekendstaat om zijn grote katachtigen en exotische dieren?",
   "correct": "Pakawi Park",
   "image": "foto/Pakawi_park.png",
@@ -9573,14 +9139,6 @@
   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYyttdAPvoolrt2bteOnVCXiFvjt33oPW25g9QIqLCIM8IAUw-gPcvYhjk&s=10",
   "round": "R1",
   "Thema": "Boeken & Strips"
-},
-{
-  "type": "open",
-  "question": "Welke Nederlandse schilder uit de late middeleeuwen is bekend om zijn fantastische, vaak bizarre voorstellingen, waaronder de triptiek 'De tuin der lusten'?",
-  "correct": "Jheronimus Bosch",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Attributed_to_Michiel_Coxie_001.jpg?utm_source=nl.wikipedia.org&utm_campaign=index&utm_content=original",
-  "round": "R1",
-  "Thema": "Kunst"
 },
 {
   "type": "open",

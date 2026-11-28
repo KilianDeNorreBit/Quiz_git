@@ -50,14 +50,6 @@
 },
 {
   "type": "open",
-  "question": "Welke Belgische speculoos wordt vaak bij koffie geserveerd?",
-  "correct": "Biskoff",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Biscuit_de_speculoos_1.jpg/1200px-Biscuit_de_speculoos_1.jpg",
-  "round": "R1",
-  "Thema": "Gastronomie"
-},
-{
-  "type": "open",
   "question": "Welke bijnaam wordt gegeven aan het Belgische vrouwenteam in de bobslee?",
   "correct": "Belgian Bullets",
   "image": "https://image.demorgen.be/212882965/width/2480/belgian-bullets-bobsleeproject-dat-in-2007-levenslicht-zag",
@@ -140,7 +132,7 @@
   "type": "open",
   "question": "Welke bekende sprookjesfiguur ruilt zijn hulp tegen iets persoonlijks, zoals een eerstgeborene, in de verhalen van de gebroeders Grimm?",
   "correct": "Repelsteeltje",
-  "image": "https://latrottinette.be/wp-content/uploads/2021/06/Repelsteeltje_460_400.png",
+  "image": "https://www.wonderlijkewcweb.org/attracties/sprookjesbos/fotos/widefoto_repelsteeltje.jpg",
   "round": "R3",
   "Thema": "Boeken & Strips"
 },
@@ -199,14 +191,6 @@
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Trichlormethine.svg",
   "round": "R4",
   "Thema": "Geschiedenis"
-},
-{
-  "type": "open",
-  "question": "Welke vitamine is belangrijk om scheurbuik te voorkomen?",
-  "correct": "Vitamine C",
-  "image": "https://irp.cdn-website.com/32e6cfac/dms3rep/multi/Melissa-moerman-Alle-vitamines.png",
-  "round": "R4",
-  "Thema": "Wetenschappen"
 },
 {
   "type": "open",
@@ -295,22 +279,6 @@
   "image": "https://d7hftxdivxxvm.cloudfront.net/?quality=80&resize_to=width&src=https%3A%2F%2Fartsy-media-uploads.s3.amazonaws.com%2Fb7j2Rs67douaV7n1QPS8Pg%252FLot%2B9C%252C%2BHockney%252C%2BPortrait%2Bof%2Ban%2BArtist%2B%2528Pool%2Bwith%2BTwo%2BFigures%2529.jpg&width=910",
   "round": "R6",
   "Thema": "Kunst"
-},
-{
-  "type": "open",
-  "question": "Welke chemische verbinding, bekend als NaCl, wordt dagelijks gebruikt in de keuken?",
-  "correct": "Keukenzout",
-  "image": "https://i.ytimg.com/vi/L2vT5NqRbrk/maxresdefault.jpg",
-  "round": "R6",
-  "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
-  "question": "Welke Egyptische farao staat centraal in het gedicht 'Ozymandias' van Percy Bysshe Shelley, waarbij zijn naam wordt weergegeven in de Griekse vorm?",
-  "correct": "Ramses",
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlbAMK7Q3IejMDxtb0t2LFCiF7kUxqeHs7GA&s",
-  "round": "R6",
-  "Thema": "Geschiedenis"
 },
 {
   "type": "open",
@@ -442,14 +410,6 @@
 },
 {
   "type": "open",
-  "question": "Welke Amerikaanse singer-songwriter is bekend om introspectieve popnummers en heeft een opkomende carrière sinds 2020?",
-  "correct": "Chappell Roan",
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP_9QHVFA2e05ppn0uuoLfMkYrBHWpurZqtA&s",
-  "round": "R9",
-  "Thema": "Muziek"
-},
-{
-  "type": "open",
   "question": "Welke zeevogel staat bekend om zijn grote vleugels en ziet u hier op deze foto?",
   "correct": "Jan van Gent",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Northern_Gannet_2006_2.jpg",
@@ -508,17 +468,9 @@
   "type": "open",
   "question": "Welke rode wijn wordt gemaakt van een druivensoort die bekendstaat om zijn delicate smaak en wordt veel gebruikt in Bourgogne?",
   "correct": "Pinot Noir",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Pinot_noir_-_Bourgogne_%28Santenay%29.JPG/1200px-Pinot_noir_-_Bourgogne_%28Santenay%29.JPG",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTijkAt0MBAqCf0P1XVVu95i9ZfDRTpwMPnhlyDJn5coQ&s=10",
   "round": "R10",
   "Thema": "Gastronomie"
-},
-{
-  "type": "open",
-  "question": "Wat is de correcte schrijfwijze van het woord dat een mengeling van onaangename of chaotische geluiden beschrijft (Kak?fonie)?",
-  "correct": "Kakofonie",
-  "image": "https://thumbs.dreamstime.com/b/de-mens-stopte-zijn-oren-met-vingers-108754988.jpg",
-  "round": "R10",
-  "Thema": "Taal"
 },
 {
   "type": "open",
@@ -543,14 +495,6 @@
   "image": "https://www.moje-auto.pl/blog/wp-content/uploads/2024/05/czerwone-auto-zabytkowe.jpg",
   "round": "R10",
   "Thema": "Cultuur"
-},
-{
-  "type": "open",
-  "question": "Wat betekent de afkorting 'Kladiladi'?",
-  "correct": "Klap die laptop dicht",
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-0sJP-jOvedIO6p9S0KI3wQNcW6mb_eDX7g&s",
-  "round": "R10",
-  "Thema": "Taal"
 }
 
 

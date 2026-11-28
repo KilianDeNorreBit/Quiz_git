@@ -14,7 +14,7 @@
       "question": "Hoe heet deze witte praline van Leonidas?",
       "answers": ["Manon", "Praliné Royale", "Gianduja", "Marron Glacé"],
       "correct": "Manon",
-      "image": "https://www.leonidas.com/sites/default/files/styles/ballotin/public/2022-04/profil_ballotin_manon_blanc_cafe_300g.png?itok=wJpKDQmx",
+      "image": "https://www.leonidas.com/wp-content/uploads/2026/07/Screenshot-2026-07-01-181805.jpg",
       "round": "ABC",
       "Thema": "Gastronomie"
     },
@@ -71,7 +71,7 @@
       "type": "open",
       "question": "Welke vlag zien we hier?",
       "correct": ["Albanië","Albanie"],
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Flag_of_Albania.svg/640px-Flag_of_Albania.svg.png",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Flag_of_Albania.svg/250px-Flag_of_Albania.svg.png?utm_source=nl.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "round": "ABC",
       "Thema": "Geografie"
     },
@@ -134,14 +134,6 @@
     },
     {
       "type": "open",
-      "question": "Hoe wordt het genoemd in darts als een pijl exact in de achterkant van een andere pijl terechtkomt?",
-      "correct": "Robin Hood",
-      "image": "https://www.gbnews.com/media-library/image.jpg?id=50969348&width=980",
-      "round": "ABC",
-      "Thema": "Sport"
-    },
-    {
-      "type": "open",
       "question": "Welke Franse componist schreef het beroemde Can-Can muziekstuk uit 'Orphée aux enfers'?",
       "correct": ["Jacques Offenbach", "Offenbach"],
       "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Jacques_Offenbach_by_F%C3%A9lix_Nadar_%28restored%29.jpg",
@@ -155,15 +147,7 @@
       "image": "https://images.kunstveiling.be/tmp-755f0b47a591e97619d67f10dff42b49-kamagurka_s1500.jpeg",
       "round": "ABC",
       "Thema": "Cultuur"
-    },
-    {
-      "type": "open",
-      "question": "Wie werd in 2023 de jongste speler ooit die debuteerde én scoorde voor het Spaanse nationale elftal?",
-      "correct": ["Lamine Yamal", "Yamal"],
-      "image": "https://www.aljazeera.com/wp-content/uploads/2025/04/GettyImages-2212791115-1746042016.jpg?resize=770%2C513&quality=80",
-      "round": "ABC",
-      "Thema": "Sport"
-    },
+    }, 
     {
       "type": "open",
       "question": "Vul aan: Als de vos de passie preekt, ...",
@@ -176,7 +160,7 @@
       "type": "open",
       "question": "Welke vlag zie je hier?",
       "correct": "Qatar",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_Qatar_%283-2%29.svg/2560px-Flag_of_Qatar_%283-2%29.svg.png",
+      "image": "https://img.magnific.com/premium-photo/qatar-nationale-stof-vlag-textiel-achtergrond-symbool-van-wereld-aziatische-land_113767-1798.jpg",
       "round": "ABC",
       "Thema": "Geografie"
     },
@@ -332,27 +316,11 @@
 },
 {
   "type": "open",
-  "question": "Wat is de naam van het beroemde nationale park in de Verenigde Staten dat bekendstaat om zijn geisers en kleurrijke warmwaterbronnen?",
-  "correct": ["Yellowstone"],
-  "image": "https://amerika.be/wp-content/uploads/2019/10/yellowstone-national-park.jpg",
-  "round": "Kleur",
-  "Thema": "Geografie"
-},
-{
-  "type": "open",
   "question": "Hoe heet de bestsellerroman van E.L. James die een trilogie vormde en later werd verfilmd, bekend om zijn erotische thema's?",
   "correct": ["50 Shades of Grey", "Fifty Shades of Grey"],
   "image": "https://dl6pgk4f88hky.cloudfront.net/2021/06/462847454_0-scaled.jpg",
   "round": "Kleur",
   "Thema": "Shows & Films"
-},
-{
-  "type": "open",
-  "question": "Welke communistische beweging stond onder leiding van Pol Pot en was verantwoordelijk voor het regime in Cambodja in de jaren 1970?",
-  "correct": ["Khmer Rouge", "De Rode Khmer","Rode Khmer"],
-  "image": "https://images-bonnier.imgix.net/files/his/production/2019/09/09043549/pol-pot2-yxte8d7akgdccl5ptz3n5w.jpg?auto=format,compress&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=1.5:1&w=922&q=80&fit=crop",
-  "round": "R2 - Kleur",
-  "Thema": "Geschiedenis"
 },
 {
   "type": "open",
@@ -492,7 +460,7 @@
   "type": "open",
   "question": "Welke plant met grote, schermvormige witte bloemen en holle stengels staat bekend om zijn giftigheid?",
   "correct": ["berenklauw"],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/HeracleumSphondylium2.jpg/1200px-HeracleumSphondylium2.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM1b0d8YlFlva8324Cm1tqRBWQtME8HKM018lRl9i0lg&s=10",
   "round": "R4 - Dieren",
   "Thema": "Natuur"
 },
@@ -555,14 +523,6 @@
   "image": "https://cloudfront-eu-central-1.images.arcpublishing.com/williamreed/NHJOK32XVFK7LHTRVFJA6K72SU.jpg",
   "round": "R5",
   "Thema": "Gastronomie"
-},
-{
-  "type": "open",
-  "question": "Welke theoretische natuurkundige benadering probeert de elementaire deeltjes en krachten in het universum te verklaren als trillende eendimensionale objecten?",
-  "correct": ["String Theory","snaartheorie","stringtheorie"],
-  "image": "https://www.advancedsciencenews.com/wp-content/uploads/2022/08/Grid-portal-on-a-black-background.jpg",
-  "round": "R5",
-  "Thema": "Wetenschappen"
 },
 {
   "type": "open",
@@ -649,14 +609,6 @@
 },
 {
   "type": "open",
-  "question": "Welke organel in eukaryote cellen staat bekend als de 'energiecentrale' omdat het ATP produceert via cellulaire ademhaling?",
-  "correct": ["mitochondria", "mitochondrion"],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Animal_mitochondrion_diagram_en.svg/1200px-Animal_mitochondrion_diagram_en.svg.png",
-  "round": "R6 - Noten",
-  "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
   "question": "Welke autonome eilandengroep in de Noord-Atlantische Oceaan behoort tot het Koninkrijk Denemarken en staat bekend om zijn ruige landschap en rijke cultuur?",
   "correct": ["Faroer Eilanden", "Faroe Islands"],
   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAxHBK3HSu4v4zK9inz2qcsh-ndikAhyuzmA&s",
@@ -667,7 +619,7 @@
   "type": "open",
   "question": "Welke rol speelt Tom Hardy in de televisieserie 'Peaky Blinders'?",
   "correct": ["Alfie Solomons", "Solomons"],
-  "image": "https://ahandtailoredsuit.com/cdn/shop/articles/559596372162_12a4abc3-67e4-445e-b733-683e0eca2b5b.jpg?v=1735589652&width=1920",
+  "image": "https://preview.redd.it/popular-or-unpopular-opinion-of-alfie-soloman-v0-49jb1bm3fvbc1.jpeg?auto=webp&s=98b48bf473382b7123e3b75a47f45c3226c10c60",
   "round": "R6 - Noten",
   "Thema": "Shows & Films"
 },
@@ -725,14 +677,6 @@
 },
 {
   "type": "open",
-  "question": "Welke Deense natuurkundige is beroemd om zijn model van het atoom en zijn bijdragen aan de kwantummechanica?",
-  "correct": ["Niels Bohr", "Bohr"],
-  "image": "https://hetatoommodel.weebly.com/uploads/9/1/0/2/91026758/atoom-bohr_orig.jpg",
-  "round": "R7",
-  "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
   "question": "Wie is de presentator van het Vlaamse televisieprogramma 'Terzake', bekend om zijn diepgaande interviews en maatschappelijke thema's?",
   "correct": ["Eric Goens","Goens"],
   "image": "https://image.humo.be/256174256/feature-crop/1200/675/afbeelding",
@@ -754,14 +698,6 @@
   "image": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/11/65/51/95.jpg",
   "round": "R7",
   "Thema": "Geografie"
-},
-{
-  "type": "open",
-  "question": "Welke Belgische kunstenaar, bekend om zijn expressieve en symbolistische schilderijen met maskers en carnavalscènes ('De intrige' op de afbeelding), wordt beschouwd als een pionier van het moderne expressionisme?",
-  "correct": ["James Ensor", "Ensor"],
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqAnlq45Q9hl3XtGtzdOrCiSOWeX6Dp0uNIQ&s",
-  "round": "R7",
-  "Thema": "Kunst"
 },
 {
   "type": "open",
@@ -816,14 +752,6 @@
 },
 {
   "type": "open",
-  "question": "Welke catchphrase riep het personage Jasmijn vaak wanneer ze het studentenhuis binnenkwam in het Vlaamse tv-programma W817?",
-  "correct": ["Iep", "Iep!"],
-  "image": "https://images3.persgroep.net/rcs/-trOALXmIBYP78fAw_pvuDJFo6E/diocontent/241906891/_fitwidth/1400?appId=038a353bad43ac27fd436dc5419c256b&quality=0.8",
-  "round": "R8",
-  "Thema": "Shows & Films"
-},
-{
-  "type": "open",
   "question": "Welke Vlaamse radiopresentator en DJ is vooral bekend van zijn werk bij Studio Brussel?",
   "correct": ["Raf Coppens","Coppens"],
   "image": "https://www.nuus.be/wp-content/uploads/2020/01/5af94231-raf-coppens-stand-up-2-770x465.jpg",
@@ -850,7 +778,7 @@
   "type": "open",
   "question": "Welke Amerikaanse staat in het Midwesten staat bekend om zijn uitgestrekte landbouwgebieden en speelt een belangrijke rol in de eerste voorverkiezingen tijdens presidentscampagnes?",
   "correct": ["Iowa"],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Map_of_USA_IA.svg/1200px-Map_of_USA_IA.svg.png",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlH8pMsJwkaNM2FtJh5zyUPkne8BzXe8AvzY32UB0KCQ&s=10",
   "round": "R8",
   "Thema": "Geografie"
 },

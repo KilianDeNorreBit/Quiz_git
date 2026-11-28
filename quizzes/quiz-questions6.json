@@ -10,22 +10,6 @@
 },
 {
   "type": "open",
-  "question": "Welk dier wordt in het Aalsterse dialect ‘pemel dier’ genoemd?",
-  "correct": "vlinder",
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5Oy8q9ulHLI8BQeLAb5b4fUNYMV0TXvZELg&s",
-  "round": "R1",
-  "Thema": "Taal"
-},
-{
-  "type": "open",
-  "question": "Hoe heet de film van regisseur Sean Baker die in 2023 de hoofdprijs won op het Filmfestival van Cannes?",
-  "correct": "Anora",
-  "image": "https://theatervrijburcht.nl/wp-content/uploads/2024/07/Anora.jpg",
-  "round": "R1",
-  "Thema": "Shows & Films"
-},
-{
-  "type": "open",
   "question": "Hoe heet het verdrag dat 106 jaar geleden werd ondertekend en officieel een einde maakte aan de Eerste Wereldoorlog?",
   "correct": "Verdrag van Versailles",
   "image": "https://historiek.net/wp-content/uploads-phistor1/2015/11/Ondertekening-wapenstilstand-Eerste-Wereldoorlog-1918.jpg",
@@ -60,7 +44,7 @@
   "type": "open",
   "question": "Hoe heet het gerecht dat bestaat uit kleine stukjes gekookte groenten en/of fruit, vaak geserveerd als salade of bijgerecht?",
   "correct": "macédoine",
-  "image": "https://api.guydemarle.com/rails/active_storage/representations/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMzJwQWc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--386d6985966cb82d2db375f8a12b64936fd9d8e0/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCam9VWTI5dFltbHVaVjl2Y0hScGIyNXpld2c2QzNKbGMybDZaVWtpRFRZd01IZzJNREJlQmpvR1JWUTZER2R5WVhacGRIbEpJZ3REWlc1MFpYSUdPd2RVT2dsamNtOXdTU0lRTmpBd2VEWXdNQ3N3S3pBR093ZFUiLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--929a1958a8630156464b089800ca739f1b4570de/9020C36A-8A3D-412D-B317-7776DED731FA.jpeg",
+  "image": "https://harmoniecuisine.com/wp-content/uploads/2023/07/article-24.jpg",
   "round": "R1",
   "Thema": "Gastronomie"
 },
@@ -234,17 +218,9 @@
 },
 {
   "type": "open",
-  "question": "Hoe heet het medische instrument dat gynaecologen gebruiken om het vaginaal kanaal te openen tijdens een onderzoek?",
-  "correct": "eendenbek",
-  "image": "https://djl1kaawo20l3.cloudfront.net/c/w/h/pRB7Kp.webp",
-  "round": "R1",
-  "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
   "question": "Welke grote, holle en geribbelde pastasoort uit Italië wordt vaak gebruikt in ovenschotels en met dikke sauzen?",
   "correct": "Rigatoni",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Rigatoni.jpg/1200px-Rigatoni.jpg",
+  "image": "https://honestcooking.com/wp-content/uploads/2026/03/balsamic-rigatoni.jpg",
   "round": "R1",
   "Thema": "Gastronomie"
 },
@@ -258,22 +234,6 @@
 },
 {
   "type": "open",
-  "question": "Welke merknaam stond bekend om de productie van metalen speelgoedauto's en modelvoertuigen, populair vanaf de jaren 1930?",
-  "correct": "Dinky Toys",
-  "image": "https://www.dinkytoysinkoop.nl/web/wp-content/uploads/2021/12/IMG_3766.jpeg",
-  "round": "R1",
-  "Thema": "Cultuur"
-},
-{
-  "type": "open",
-  "question": "Welke eilandstaat in de Stille Oceaan ligt ten oosten van Australië en heeft Port Vila als hoofdstad?",
-  "correct": "Vanuatu",
-  "image": "https://www.be.kayak.com/rimg/dimg/85/4b/7706fa93-city-47390-16911fe40e6.jpg?width=1600&height=1200&xhint=2398&yhint=1724&crop=true",
-  "round": "R1",
-  "Thema": "Geografie"
-},
-{
-  "type": "open",
   "question": "Ongeveer hoeveel spieren heeft een volwassen menselijk lichaam gemiddeld?",
   "correct": "600",
   "image": "https://bluerecovery.nl/wp-content/uploads/2024/12/aantal-spieren-menselijk-lichaam-e1735133028928.webp",
@@ -284,7 +244,7 @@
   "type": "open",
   "question": "Hoeveel keer wordt een fles champagne tijdens het dégorgement-proces traditioneel geroteerd om het depot te verzamelen (Muselet op de foto)?",
   "correct": "6",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Muselet_capsule_wire-cap.jpg/1200px-Muselet_capsule_wire-cap.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2RbMMnWEtt1h6cvIdXQ-kKz09uLNOHiy_0-x7GLNP-GcfQm1ypuu4hN41&s=10",
   "round": "R1",
   "Thema": "Gastronomie"
 },
@@ -376,7 +336,6 @@
   "round": "R1",
   "Thema": "IT & Games"
 }
-
 
 
 

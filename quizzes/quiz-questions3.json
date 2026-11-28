@@ -26,22 +26,6 @@
 },
 {
   "type": "open",
-  "question": "Op welke datum vond de ontmoeting plaats tussen Trump en Poetin in Alaska in 2025? (xx/xx)",
-  "correct": "15/08",
-  "image": "https://d3i6fh83elv35t.cloudfront.net/static/2025/08/2025-08-15T191522Z_1014426497_RC2R7GAQBDXL_RTRMADP_3_UKRAINE-CRISIS-SUMMIT-e1755287081611-1024x651.jpg",
-  "round": "R1 - ACTUA",
-  "Thema": "Politiek"
-},
-{
-  "type": "open",
-  "question": "Welke kleine gele bes, vaak gebruikt in jam en sappen, staat bekend om zijn hoge vitamine C-gehalte?",
-  "correct": "Goudbes",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Physalis_peruviana.jpg/330px-Physalis_peruviana.jpg",
-  "round": "R2 - Gallerij",
-  "Thema": "Gastronomie"
-},
-{
-  "type": "open",
   "question": "Welke oranje vrucht, oorspronkelijk uit Oost-Azië, wordt vaak rauw gegeten of gedroogd en lijkt een beetje op een tomaat?",
   "correct": "Kaki",
   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBygZT-AZ-IV7hS_wIQ_9HhLvtxdzrw5NoAg&s",
@@ -62,7 +46,7 @@
   "correct": "Stekelbes",
   "image": "https://www.lekkervanbijons.be/sites/default/files/styles/og_image/public/images/stekelbessen.jpg?itok=3A6mRFx1",
   "round": "R2 - Gallerij",
-  "Thema": "Natuur & Eten"
+  "Thema": "Natuur"
 },
 {
   "type": "open",
@@ -164,7 +148,7 @@
   "type": "open",
   "question": "Welke stripfiguur, bekend uit Vlaamse strips, staat bekend om zijn brutale en ondeugende avonturen?",
   "correct": "Barabos",
-  "image": "https://upload.wikimedia.org/wikipedia/en/3/35/Professor_Barabas.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGhH8ZuzUkhp2_nZPWQDuODVMMUqOwtcaJWXWS5hIOO2-8un7ZY30uWCj_&s=10",
   "round": "R5 - Alfabet",
   "Thema": "Boeken & Strips"
 },
@@ -215,14 +199,6 @@
   "image": "https://images.vrt.be/orig/2023/11/29/6ba2ab94-8ebd-11ee-b483-02b7b76bf47f.jpg",
   "round": "R5 - Alfabet",
   "Thema": "Cultuur"
-},
-{
-  "type": "open",
-  "question": "Welk werkwoord betekent iets vervelend of hinderlijk vinden of veroorzaken?",
-  "correct": "Irriteren",
-  "image": "https://relatie-praktijk.nl/wp-content/uploads/2022/02/irriteren-aan-je-partner-oplossen.jpg",
-  "round": "R5 - Alfabet",
-  "Thema": "Taal"
 },
 {
   "type": "open",
@@ -311,14 +287,6 @@
   "image": "https://img.static-rmg.be/a/food/image/q75/w640/h400/1077644/soep-naessens.jpg",
   "round": "R5 - Alfabet",
   "Thema": "Natuur"
-},
-{
-  "type": "open",
-  "question": "Hoe heet Kerstmis in het Duits?",
-  "correct": "Weihnachten",
-  "image": "https://www.ferienknaller.de/magazin/wp-content/uploads/2024/09/Weihnachten-weltweit-Island.jpg",
-  "round": "R5 - Alfabet",
-  "Thema": "Taal"
 },
 {
   "type": "open",

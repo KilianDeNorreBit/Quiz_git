@@ -140,23 +140,7 @@
 "type": "open",
 "question": "Welke gevechtsvliegtuiggeneratie werd ontwikkeld als opvolger van de F-16?",
 "correct": "F-35",
-"image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/1200px-F-35A_flight_%28cropped%29.jpg",
-"round": "R3",
-"Thema": "IT & Games"
-},
-{
-"type": "open",
-"question": "Welk hormoon speelt een belangrijke rol bij de ontwikkeling van vrouwelijke geslachtskenmerken en de menstruatiecyclus?",
-"correct": "Oestrogeen",
-"image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Endocrien_systeem.png",
-"round": "R3",
-"Thema": "Wetenschappen"
-},
-{
-"type": "open",
-"question": "Welke cloudopslagdienst van Microsoft laat gebruikers bestanden online opslaan en synchroniseren tussen apparaten?",
-"correct": "OneDrive",
-"image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Microsoft_OneDrive_Icon_%282025_-_present%29.svg/1200px-Microsoft_OneDrive_Icon_%282025_-_present%29.svg.png",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/1280px-F-35A_flight_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
 "round": "R3",
 "Thema": "IT & Games"
 },
@@ -364,7 +348,7 @@
   "type": "open",
   "question": "Welke Europese kunst- en interieurstijl uit de 18e eeuw wordt gekenmerkt door sierlijke, decoratieve vormen en pastelkleuren?",
   "correct": "Rococo",
-  "image": "https://mymodernmet.com/wp/wp-content/uploads/2018/04/rococo-art-1.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY8E6pPWzO8QpaIJ5jdKDJMWtKaJ3OUrmPJldogdpJuA&s=10",
   "round": "R5",
   "Thema": "Kunst"
 },
@@ -420,7 +404,7 @@
   "type": "open",
   "question": "Welke historische drukkerij en museum in Antwerpen staat bekend om haar invloedrijke rol in de boekdrukkunst in de 16e eeuw?",
   "correct": "Plantin-Moretus",
-  "image": "https://museumplantinmoretus.be/sites/plantinmoretus/files/styles/hero_banner_front_page/public/2024-03/ans_brys_20170523_D9O7116.jpg?itok=J-DBZBqQ",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_CFJBVJYP9pjj9-wKCryDtH_VwUhMpfBh3vuZxjLnYQ&s=10",
   "round": "R6",
   "Thema": "Geschiedenis"
 },
@@ -439,14 +423,6 @@
   "image": "https://media.aws.iaaf.org/media/LargeL/928e01b0-6ff5-4fa8-9251-0bf121daeebc.png?v=-1714992545",
   "round": "R6",
   "Thema": "Sport"
-},
-{
-  "type": "open",
-  "question": "Welke hertog van Bourgondië, die regeerde in de 15e eeuw, stond bekend om zijn rijke hofhouding en politieke invloed in de Lage Landen?",
-  "correct": "Filip de Goede",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Philip_the_good.jpg/960px-Philip_the_good.jpg",
-  "round": "R6",
-  "Thema": "Geschiedenis"
 },
 {
   "type": "open",
@@ -476,7 +452,7 @@
   "type": "open",
   "question": "Wat is de achternaam van de vrouw die in 2003 de titel Miss België won?",
   "correct": "Taton",
-  "image": "https://beneluxtheater.be/wp-content/uploads/2012/01/51b76b1be4b0de6db97bf9b1-978x489.jpg",
+  "image": "https://prod-img.standaard.be/public/nieuws/21fnsg-julie-taton./alternates/THREE_TWO_1620/Julie%20Taton.",
   "round": "R6",
   "Thema": "Cultuur"
 },
@@ -636,7 +612,7 @@
 "type": "open",
 "question": "Welke Amerikaanse kunstenaar wordt gezien als een belangrijke vertegenwoordiger van het abstract expressionisme, vooral bekend om zijn druppel- en spatschilderijen?",
 "correct": "Jackson Pollock",
-"image": "https://ideelart.com/cdn/shop/articles/1019_1541761819WqUd9_1_89633d8c-f5a6-477a-bea1-561206e318fe-5926926.jpg?v=1761849915&width=2048",
+"image": "https://storage.googleapis.com/thehundreds/media/2017/06/convergence-1.jpg",
 "round": "R9",
 "Thema": "Kunst"
 },

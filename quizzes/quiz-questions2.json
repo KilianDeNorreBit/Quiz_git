@@ -44,7 +44,7 @@
   "type": "open",
   "question": "Hoe heet het mythische wezen uit de Griekse mythologie dat half mens en half stier is en in het labyrint op Kreta leefde?",
   "correct": ["Minotaurus", "Minotaur"],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Tondo_Minotaur_London_E4_MAN.jpg/1200px-Tondo_Minotaur_London_E4_MAN.jpg",
+  "image": "https://villaterracreta.com/wp-content/uploads/2025/05/Minotaur-half-man-half-bull.jpg",
   "round": "R1 - Dieren",
   "Thema": "Cultuur"
 },
@@ -60,7 +60,7 @@
   "type": "open",
   "question": "Hoe heet de goddelijke prins en incarnatie van Vishnoe in het hindoeïsme, bekend van het epos Ramayana?",
   "correct": ["Rama"],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lord_Rama_with_arrows.jpg/1200px-Lord_Rama_with_arrows.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIn-VClMAIRmTn5eulaDX5ydHm33EFGgK87DuWIqYs5YcHYY5AOSOxwfNN&s=10",
   "round": "R1 - Dieren",
   "Thema": "Cultuur"
 },
@@ -72,17 +72,6 @@
   "round": "R1 - Dieren",
   "Thema": "Muziek"
 },
-
-
-
-{
-  "type": "open",
-  "question": "Hoe heet de kwaadaardige marionettenspeler en circusdirecteur in het verhaal van Pinokkio?",
-  "correct": ["Stromboli"],
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS40-kghewa44snYdt3m8FaQm0CguMsadBXA&s",
-  "round": "R2",
-  "Thema": "Shows & Films"
-},
 {
   "type": "open",
   "question": "Hoe heet de fictieve maan die het decor vormt voor de film 'Avatar' van James Cameron?",
@@ -90,14 +79,6 @@
   "image": "https://www.slashfilm.com/img/gallery/the-real-forest-that-inspired-avatars-pandora/l-intro-1645034454.jpg",
   "round": "R2",
   "Thema": "Shows & Films"
-},
-{
-  "type": "open",
-  "question": "Wat was de naam van de applicatie die het meest gebruikt werd tijdens het optreden van Angèle?",
-  "correct": ["Shazam"],
-  "image": "https://i.scdn.co/image/ab6761610000e5eb2aefdc0f42eef75a60b341dd",
-  "round": "R2",
-  "Thema": "IT & Games"
 },
 {
   "type": "open",
@@ -114,15 +95,7 @@
   "image": "https://blog.dixonvalve.com/hs-fs/hubfs/Blog/2018/What%20is%20Fracking/frac%20drilling%20diagram.jpg?width=612&height=612&name=frac%20drilling%20diagram.jpg",
   "round": "R2",
   "Thema": "Natuur"
-},    
-{
-  "type": "open",
-  "question": "Wie werd in 2023 de jongste speler ooit die debuteerde én scoorde voor het Spaanse nationale elftal?",
-  "correct": ["Lamine Yamal", "Yamal"],
-  "image": "https://www.aljazeera.com/wp-content/uploads/2025/04/GettyImages-2212791115-1746042016.jpg?resize=770%2C513&quality=80",
-  "round": "R2",
-  "Thema": "Sport"
-},
+}, 
 {
   "type": "open",
   "question": "Waarvoor staat de afkorting 'NPC' in videogames, waarmee een personage wordt bedoeld dat niet door een speler bestuurd wordt?",
@@ -134,7 +107,7 @@
 {
   "type": "open",
   "question": "Wat is de officiele naam van de leiderstrui in de Giro d'Italia, de prestigieuze wielerwedstrijd?",
-  "correct": ["Maglia rosa","rosa"],
+  "correct": ["Maglia rosa"],
   "image": "https://imgs.search.brave.com/3XFtBOOcFiYNcLwgTPH0f_aEgyXhkX260THrc0hPEkg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/bW9zLmNtcy5mdXR1/cmVjZG4ubmV0L1dl/bUFwNlhGcnlkc3Br/b2dSaHVTSjYuanBn",
   "round": "R3 - Rode draad (Thuis)",
   "Thema": "Sport"
@@ -631,7 +604,7 @@
 "type": "open",
 "question": "Welke Belgische snack, vaak geserveerd in frietkoten en fastfoodrestaurants, bestaat uit een kroketachtige snack op basis van vlees en wordt soms 'Bicky Friq' genoemd?",
 "correct": ["Bicky Friq"],
-"image": "https://glfoods.com/files/_thumbnail/223/c71155a94e67_nieuw_bicky_friq_met_tray.jpg",
+"image": "https://bicky.be/wp-content/uploads/friq_exploded_web_2.jpg",
 "round": "R10",
 "Thema": "Gastronomie"
 },
@@ -645,7 +618,7 @@
 },
 {
 "type": "open",
-"question": "Welke Amerikaanse zangeres en actrice, bekend van Disney Channel en hits als 'Skin' en 'Sue Me?",
+"question": "Welke Amerikaanse zangeres en actrice, bekend van Disney Channel en hits als 'Skin' en 'Sue Me'?",
 "correct": ["Sabrina Carpenter"],
 "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqCWYOiqak-Tgg4mBnpZe-pHIf25MUlEJS1A&s",
 "round": "R10",

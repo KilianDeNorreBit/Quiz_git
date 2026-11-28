@@ -76,7 +76,7 @@
   "type": "open",
   "question": "Welke kleine, donkere kersensoort wordt vaak gebruikt in desserts en confituur?",
   "correct": "Morello",
-  "image": "https://www.tuinadvies.be/img/tuinadvies/uploads/1611838613-992685.jpg",
+  "image": "https://image.vtwonen.be/226397071/width/2048/zure-kers",
   "round": "R2",
   "Thema": "Gastronomie"
 },
@@ -92,7 +92,7 @@
   "type": "open",
   "question": "Welke Belgische middenvelder was een belangrijke speler voor Club Brugge en het nationale elftal in de jaren 60 en 70, bekend om zijn techniek en leiderschap?",
   "correct": "Wilfried Van Moer",
-  "image": "https://www.skbeveren.be/wp-content/uploads/2021/08/1-001-1.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjFP9g7YrPSlQUCStrt2WXDCxt0Atk6wV5Bv_aWpwtPQ&s=10",
   "round": "R2",
   "Thema": "Sport"
 },
@@ -130,14 +130,6 @@
 },
 {
   "type": "open",
-  "question": "Welk klein insect wordt vaak genoemd als het meest dodelijke dier ter wereld door de ziektes die het verspreidt, zoals malaria?",
-  "correct": "Mug",
-  "image": "https://www.vrijsselland.nl/wp-content/themes/yootheme/cache/75/giftige-stoffen-7557071d.jpeg",
-  "round": "R3",
-  "Thema": "Natuur"
-},
-{
-  "type": "open",
   "question": "Hoe heet het moderne percussie-instrument met een metalen koepelvorm dat een zachte, melodieuze klank produceert en vaak wordt gebruikt in meditatie- en straatmuziek?",
   "correct": "Handpan",
   "image": "https://i.ytimg.com/vi/Uj-kHy5b5mo/maxresdefault.jpg",
@@ -172,7 +164,7 @@
   "type": "open",
   "question": "Hoe heet het metalen draadkapje dat op een fles champagne of mousserende wijn zit om de kurk op zijn plaats te houden?",
   "correct": "Muselet",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Muselet_capsule_wire-cap.jpg/1200px-Muselet_capsule_wire-cap.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2RbMMnWEtt1h6cvIdXQ-kKz09uLNOHiy_0-x7GLNP-GcfQm1ypuu4hN41&s=10",
   "round": "R3",
   "Thema": "Gastronomie"
 },
@@ -548,7 +540,7 @@
   "type": "open",
   "question": "Welke beroemde gevangenis in de staat New York, VS, staat bekend om zijn strenge regime en iconische naam?",
   "correct": "Sing Sing",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Sing_Sing.jpg/1200px-Sing_Sing.jpg",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPxYgBL49BCGF7RQl3afzr56aVHz2oH6qqT45Qy0UDJw&s=10",
   "round": "R10",
   "Thema": "Geschiedenis"
 },
@@ -584,7 +576,6 @@
   "round": "R10",
   "Thema": "Muziek"
 }
-
 
   ]
 }

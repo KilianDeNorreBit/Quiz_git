@@ -139,14 +139,6 @@
 },
 {
 "type": "open",
-"question": "Welke eenheid in de natuurkunde wordt gebruikt om elektrische weerstand te meten, vernoemd naar de Duitse natuurkundige Georg Simon?",
-"correct": "ohm",
-"image": "https://media.s-bol.com/BvMM9q8Lomvk/gNQJz3/1200x1200.jpg",
-"round": "R1",
-"Thema": "Wetenschappen"
-},
-{
-"type": "open",
 "question": "Welke term verwijst naar een vastgestelde hoeveelheid of percentage, bijvoorbeeld van mensen, producten of stemmen, dat moet worden toegewezen of gehaald?",
 "correct": "quota",
 "image": "https://cdn.prod.website-files.com/68d15699b1e46604cd1fe6a6/68d2502086b63aaff64fa821_quota.jpeg",
@@ -179,14 +171,6 @@
 },
 {
 "type": "open",
-"question": "Welke term verwijst naar de lange, stijve haren op de snuit van katten en sommige andere dieren, die helpen bij het voelen en navigeren in hun omgeving?",
-"correct": "whiskers",
-"image": "https://i0.wp.com/mrfrs.org/wp-content/uploads/2020/10/whisker.jpg?fit=481%2C480&ssl=1",
-"round": "R1",
-"Thema": "Natuur"
-},
-{
-"type": "open",
 "question": "Welke term uit de jongerentaal wordt gebruikt om een vriend of kameraad aan te spreken, vergelijkbaar met 'mate' of 'dude'?",
 "correct": "yusu",
 "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJFutfVwiQiSBkDaftD1XQKFEFz2JzIkEJmg&s",
@@ -195,7 +179,7 @@
 },
 {
 "type": "open",
-"question": "Wat is de voormalige naam van D.R.C. ?",
+"question": "Welke voormalige president van Congo, die aan de macht was in de vroege jaren 1960 na de onafhankelijkheid, staat bekend om zijn korte maar turbulente bewind?",
 "correct": "Zaire",
 "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Flag_of_the_Republic_of_the_Congo_%28L%C3%A9opoldville%29_%281963%E2%80%931966%29.svg",
 "round": "R1",
@@ -245,7 +229,7 @@
 "type": "open",
 "question": "Welke Zwitserse kaas, bekend om zijn grote gaten en milde smaak, wordt vaak gebruikt in sandwiches en fondue?",
 "correct": "emmentaler",
-"image": "https://www.floraume.be/content/images/thumbs/0056017_emmentaler_550.jpeg",
+"image": "https://aware-cheese.com/wp-content/uploads/2022/09/emmentaler.png",
 "round": "R1",
 "Thema": "Gastronomie"
 },
@@ -331,19 +315,11 @@
 },
 {
 "type": "open",
-"question": "Hoe heet de James Bond-film uit 1974, met Roger Moore als 007?",
+"question": "Welke James Bond-film uit 1974, met Roger Moore als 007?",
 "correct": "The Man with the Golden Gun",
 "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfaTxoqVQ6ugnbtG-uDP3b6614ZcIbL5JtnQ&s",
 "round": "R1",
 "Thema": "Shows & Films"
-},
-{
-"type": "open",
-"question": "Welke Schotse ingenieur uit de 18e eeuw wordt vaak gecrediteerd voor belangrijke verbeteringen aan de stoommachine en gaf zijn naam aan een eenheid van vermogen?",
-"correct": "James Watt",
-"image": "https://cdn.britannica.com/17/5017-050-745B18D7/James-Watt-oil-painting-H-Howard-National.jpg?w=400&h=300&c=crop",
-"round": "R1",
-"Thema": "Wetenschappen"
 },
 {
 "type": "open",
@@ -413,7 +389,7 @@
 "type": "open",
 "question": "Hoe heet het medisch vraaggesprek waarbij een arts informatie verzamelt over de voorgeschiedenis en klachten van een patiënt?",
 "correct": "Anamnese",
-"image": "https://indiveo.nl/wp-content/uploads/2022/10/GkEJMgATPmS3JJ7DKi7vNS7wnTeGtKubfEiShDoe.png",
+"image": "https://live.blog.euroforum.nl/wp-content/uploads/sites/30/2024/05/Anamnese.jpg",
 "round": "R1",
 "Thema": "Wetenschappen"
 },

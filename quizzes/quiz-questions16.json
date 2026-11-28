@@ -12,15 +12,7 @@
 "type": "open",
 "question": "Welke Vlaamse primitief schilderde een beroemd zelfportret met een opvallende rode hoofdbedekking?",
 "correct": "Jan van Eyck",
-"image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Portrait_of_a_Man_by_Jan_van_Eyck.jpg/330px-Portrait_of_a_Man_by_Jan_van_Eyck.jpg",
-"round": "R1",
-"Thema": "Kunst"
-},
-{
-"type": "open",
-"question": "Welke Catalaanse kunstenaar staat bekend om zijn speelse, abstracte vormen en kleurrijke, surrealistische composities?",
-"correct": "Joan Miró",
-"image": "https://d1ee3oaj5b5ueh.cloudfront.net/thumbs/1440xAUTO_processed_article_2023_08_3f9855f3-762d-40e6-bb11-56a49185882a-banner-master.jpg",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2dfKxKz7EPV6ItpN4dITmrM9fgId5KzO3lt0CeHiv1w&s=10",
 "round": "R1",
 "Thema": "Kunst"
 },
@@ -63,14 +55,6 @@
 "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Battle_of_Vienna.SultanMurads_with_janissaries.jpg",
 "round": "R1",
 "Thema": "Geschiedenis"
-},
-{
-"type": "open",
-"question": "Hoe heet de medische screening bij pasgeborenen om erfelijke aandoeningen op te sporen?",
-"correct": "Hielprik",
-"image": "https://verloskundigenwaterlandoost.nl/wp-content/uploads/2023/08/6-2.jpg",
-"round": "R1",
-"Thema": "Wetenschappen"
 },
 {
 "type": "open",

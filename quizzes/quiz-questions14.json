@@ -10,14 +10,6 @@
 },
 {
   "type": "open",
-  "question": "Hoe heet de grote rugspier die verantwoordelijk is voor het naar achter en naar beneden bewegen van de arm?",
-  "correct": "Musculus latissimus dorsi",
-  "image": "https://static.wixstatic.com/media/9d0db6_97d9289f39544eaa91d10f356db3c46d~mv2.png/v1/fill/w_568,h_524,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9d0db6_97d9289f39544eaa91d10f356db3c46d~mv2.png",
-  "round": "R1",
-  "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
   "question": "Welke sociaal psycholoog voerde in de jaren 60 beroemde experimenten uit naar gehoorzaamheid aan autoriteit aan de Yale University?",
   "correct": "Milgram",
   "image": "https://behavioralscientistorg.b-cdn.net/wp-content/uploads/2018/07/Greenwood_MilgramRevisited_0718.png",
@@ -156,7 +148,7 @@
   "type": "open",
   "question": "Welke brillenontwerper ontwierp het opvallende montuur dat vaak gedragen wordt door de Franse president Emmanuel Macron?",
   "correct": "Henry Julien",
-  "image": "https://ivisiontech.eu/wp-content/uploads/2026/01/macron.jpeg",
+  "image": "https://image.demorgen.be/268933578/width/2480/de-franse-president-met-zijn-zonnebril-van-maison-henry-julien",
   "round": "R1",
   "Thema": "Cultuur"
 },

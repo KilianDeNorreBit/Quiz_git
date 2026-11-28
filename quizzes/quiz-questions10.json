@@ -19,14 +19,6 @@
 },
 {
   "type": "open",
-  "question": "Welke Nederlandse kunstenaar was een belangrijke vertegenwoordiger van de Cobra-beweging?",
-  "correct": "Karel Appel",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Karel_Appel_%281982%29.jpg",
-  "round": "R1",
-  "Thema": "Kunst"
-},
-{
-  "type": "open",
   "question": "Hoe noem je een stijlfiguur waarbij hetzelfde begrip onnodig wordt herhaald met woorden die dezelfde betekenis hebben?",
   "correct": "pleonasme",
   "image": "https://www.braint.nl/taalgids/images/pleonasme.jpg",
@@ -163,14 +155,6 @@
 },
 {
   "type": "open",
-  "question": "Welke uitdrukking gebruik je wanneer iemand hetzelfde terugkrijgt wat hij of zij een ander heeft aangedaan?",
-  "correct": "Koekje van eigen deeg",
-  "image": "https://www.vrouwenpower.nl/wp-content/uploads/2021/11/koekje.jpg",
-  "round": "R1",
-  "Thema": "Taal"
-},
-{
-  "type": "open",
   "question": "Welke Russische componist en pianist staat bekend om zijn emotionele pianoconcerten en symfonieën, waaronder het Tweede Pianoconcert?",
   "correct": "Rachmaninov",
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Sergei_Rachmaninoff_cph.3a40575.jpg",
@@ -221,7 +205,7 @@
   "type": "open",
   "question": "Welke mysterieuze en excentrieke familiegenoot in de Disneyfilm 'Encanto' heeft de gave om de toekomst te zien?",
   "correct": "Bruno",
-  "image": "https://upload.wikimedia.org/wikipedia/en/thumb/0/02/Bruno_Madrigal.png/240px-Bruno_Madrigal.png",
+  "image": "https://static.wikia.nocookie.net/disney/images/3/33/Profile_-_Bruno_Madrigal.png/revision/latest?cb=20230109053845",
   "round": "R1",
   "Thema": "Shows & Films"
 },
@@ -371,14 +355,6 @@
 },
 {
 "type": "open",
-"question": "Welke vroege lentebloem staat bekend om zijn kleurrijke kelkjes en wordt vaak in tuinen en parken geplant om de winter te doorbreken?",
-"correct": "Krokus",
-"image": "https://florastore.com/cdn/shop/collections/Atmosphere_01_SQ_4.png?v=1736857077",
-"round": "R1",
-"Thema": "Natuur"
-},
-{
-"type": "open",
 "question": "Welke Belgische politica was Vlaams minister van Leefmilieu en Landbouw van 1999 tot 2003 en later voorzitter van de groene partij Groen!?",
 "correct": "Vera Dua",
 "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Vera_Dua_at_the_federal_parliament%2C_Brussels%2C_2008.jpg",
@@ -483,14 +459,6 @@
 },
 {
 "type": "open",
-"question": "Welke Engelse darter, bijgenaamd 'The Iceman', won meerdere grote titels in de PDC, waaronder de World Matchplay en World Grand Prix?",
-"correct": "Gerwyn Price",
-"image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fit/watermark:Kieran%20Cleeves%2FPDC/width:3840/height:2560/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnieuws.com/images/2025-11/gerwyn-price-3-6915028c41531.JPG@webp",
-"round": "R1",
-"Thema": "Sport"
-},
-{
-"type": "open",
 "question": "Welke Belgische architect, bekend om zijn Art Nouveau-stijl, ontwierp onder andere het beroemde Hôtel Tassel in Brussel?",
 "correct": "Victor Horta",
 "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Victor_Horta_%28cropped%29.jpg",
@@ -589,7 +557,7 @@
 "type": "open",
 "question": "Welke term uit de biologie beschrijft het vermogen van een organisme om interne omstandigheden, zoals temperatuur en pH, constant te houden ondanks veranderingen in de omgeving?",
 "correct": "Homeostase",
-"image": "https://ecdn.menselijklichaam.nl/storage/Homeostase-300x219.jpg?strip=all&fit=300%2C219",
+"image": "https://jojoschool-cdn.azureedge.net/uploads/798689d0-ad8f-4d09-8cbf-373d2b15d1bb-1920x1010.png",
 "round": "R1",
 "Thema": "Wetenschappen"
 },
@@ -689,7 +657,6 @@
 "round": "R1",
 "Thema": "Boeken & Strips"
 }
-
 
 
 

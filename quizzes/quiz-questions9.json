@@ -116,7 +116,7 @@
   "type": "open",
   "question": "Hoe heet de Duitse ingenieur en oprichter van een automerk die ook verantwoordelijk was voor de ontwikkeling van de originele Volkswagen Kever?",
   "correct": "Porsche",
-  "image": "https://www.gallery-aaldering.com/wp-content/uploads/2025/11/volkswagen-beetle-oval-window-beetle-1955.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Vw_kaefer_ovali_v_sst.jpg/250px-Vw_kaefer_ovali_v_sst.jpg?utm_source=nl.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
   "round": "R1",
   "Thema": "IT & Games"
 },
@@ -258,14 +258,6 @@
 },
 {
   "type": "open",
-  "question": "Welk symbool in het periodiek systeem staat voor het chemisch element kalium?",
-  "correct": "K",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Colour_18-col_PT_with_labels.png",
-  "round": "R1",
-  "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
   "question": "Welke film van Alfonso Cuarón won meerdere Oscars, waaronder Beste Regisseur en Beste Buitenlandse Film, en speelt zich af in Mexico-Stad in de jaren 70?",
   "correct": "Roma",
   "image": "https://static01.nyt.com/images/2018/11/21/arts/21roma-1/21roma-1-videoSixteenByNineJumbo1600.jpg",
@@ -362,14 +354,6 @@
 },
 {
   "type": "open",
-  "question": "Hoe heet het elektrische personenvoertuig van het Chinese automerk XPeng dat een ruime zevenzitter‑minivan is en geavanceerde EV‑technologie biedt?",
-  "correct": "XPeng X9",
-  "image": "https://static.moniteurautomobile.be/imgcontrol/images_tmp/clients/moniteur/c680-d465/content/medias/images/news/42000/500/50/xpengx9-1.jpg",
-  "round": "R1",
-  "Thema": "IT & Games"
-},
-{
-  "type": "open",
   "question": "Hoe heet de Amerikaanse rockband uit Texas, bekend om hun lange baarden, bluesrock en hits als 'Sharp Dressed Man' en 'La Grange'?",
   "correct": "ZZ Top",
   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPRdRUEtkTYNPaWC5EcFKdZksOWbi0-y1K3Q&s",
@@ -404,7 +388,7 @@
   "type": "open",
   "question": "Welke Oostenrijkse kunstenaar en architect stond bekend om zijn kleurrijke, organische gebouwen en zijn afkeer van rechte lijnen?",
   "correct": "Friedensreich Hundertwasser",
-  "image": "https://www.classic-hotelwien.at/fileadmin/_processed_/e/8/csm_hundertwasserhaus_58cda62735.jpg",
+  "image": "https://cdn.sanity.io/images/nz2yk7ti/production/8cb479d6ca55928dbc18b8c07faa3758c28907df-2994x2174.jpg",
   "round": "R1",
   "Thema": "Kunst"
 },
@@ -442,14 +426,6 @@
 },
 {
   "type": "open",
-  "question": "Welke Deens-Ierse natuurkundige ontwikkelde een model voor het atoom dat energiebanen van elektronen beschrijft?",
-  "correct": "Niels Bohr",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Niels_Bohr_Date_Unverified_LOC.jpg/250px-Niels_Bohr_Date_Unverified_LOC.jpg",
-  "round": "R1",
-  "Thema": "Wetenschappen"
-},
-{
-  "type": "open",
   "question": "Welke Amerikaanse tennisster brak door als tiener en staat bekend om haar snelle stijl en indrukwekkende prestaties op Grand Slam-toernooien?",
   "correct": "Coco Gauff",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Gauff_WMQ19_%2824%29.jpg/250px-Gauff_WMQ19_%2824%29.jpg",
@@ -471,14 +447,6 @@
   "image": "https://images.njam.tv/full/c/c6da01/media/1565009279-5d48257f54696-203cf94e32728ab2ed9c3a1ce1a37c3c**jpg.webp",
   "round": "R1",
   "Thema": "Gastronomie"
-},
-{
-  "type": "open",
-  "question": "Welke Spaanse kunstenaar staat bekend om zijn surrealistische schilderijen, gebruik van felle kleuren en droomachtige, vaak abstracte vormen?",
-  "correct": "Joan Miró",
-  "image": "https://www.singulart.com/blog/wp-content/uploads/2023/11/Paintings-by-Joan-Miro-1140x684.jpg",
-  "round": "R1",
-  "Thema": "Kunst"
 },
 {
   "type": "open",
