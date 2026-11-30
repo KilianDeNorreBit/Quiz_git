@@ -779,7 +779,7 @@
 },
 {
   "type": "open",
-  "question": "Welke Belgische klimaatactiviste werd bekend als mede-oprichtster van Youth for Climate en speelde een prominente rol in de klimaatmarsen van 2019?",
+  "question": "Welke Belgische journaliste en singer-songwriter is gekend onder haar artiestennaam Ellie Fey?",
   "correct": ["Aurélie Boffé", "Aurelie Boffe"],
   "image": "https://www.vub.be/sites/default/files/2024-10/20241007_VUB_Aur%C3%A9lie%20Boff%C3%A9_ByThierryGeenen0003.jpg",
   "round": "R3",
@@ -2069,7 +2069,7 @@
 },
 {
   "type": "open",
-  "question": "Bij welke tentoonstelling staat beeldende kunst centraal?",
+  "question": "Welke tentoonstelling voor hedendaagse beeldende kunst vindt elke vijf jaar gedurende honderd dagen plaats in Kassel?",
   "correct": "Documenta",
   "image": "https://ckvlokaal.weebly.com/uploads/5/4/7/3/54734449/7139368_1_orig.jpg",
   "round": "R5 - Alfabet",
@@ -2718,8 +2718,8 @@
 },
 {
   "type": "open",
-  "question": "Welke Belgische ondernemer staat bekend als CEO en leidinggevende van een internationaal bedrijf?",
-  "correct": "Bijnens",
+  "question": "Welke Belgische ondernemer is sinds 1 september 2025 CEO van Proximus?",
+  "correct": "Stijn Bijnens",
   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCKzimpO3owbdsspuSCOTiThSip9tg1gcOlg&s",
   "round": "R9",
   "Thema": "Politiek"
