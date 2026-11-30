@@ -467,3 +467,95 @@ button:focus-visible {
 .upcoming-quizzes-btn:hover {
   background: #11632f;
 }
+
+
+#theme-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    align-items: stretch;
+}
+
+#theme-buttons .theme-choice-row {
+    display: flex;
+    min-width: 0;
+}
+
+#theme-buttons .theme-button {
+    width: 100%;
+    min-height: 77px;
+    height: 100%;
+    box-sizing: border-box;
+    justify-content: flex-start;
+}
+
+@media (max-width: 600px) {
+    #theme-buttons {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+/* Quizmasters Choice: dezelfde stijl als de gewone thema's */
+#quizmasters-choice-section {
+    background: #101010;
+    border: 1px solid #303030;
+    border-radius: 14px;
+    padding: 20px 18px 33px;
+    margin: 20px 0;
+}
+
+#quizmasters-choice-section h2 {
+    color: #8996ff;
+    font-size: 21px;
+    line-height: 1.3;
+    margin: 0 0 17px;
+}
+
+#quizmaster-choice-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    align-items: stretch;
+}
+
+#quizmaster-choice-buttons .theme-choice-row {
+    display: flex;
+    min-width: 0;
+}
+
+#quizmaster-choice-buttons .theme-button {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 13px;
+    width: 100%;
+    min-height: 77px;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 14px 17px;
+    margin: 0;
+    text-align: left;
+    background: #eef0ff;
+    color: #18264f;
+    border: 1px solid #d5d8e9;
+    border-radius: 11px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .15s ease, border-color .15s ease,
+                transform .15s ease;
+}
+
+#quizmaster-choice-buttons .theme-button:hover {
+    background: #dfe4ff;
+    border-color: #8996ff;
+    transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+    #quizmaster-choice-buttons {
+        grid-template-columns: 1fr;
+    }
+}

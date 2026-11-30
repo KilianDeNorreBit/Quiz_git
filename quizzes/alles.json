@@ -1,6 +1,418 @@
 {
   "questions": [
     {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Rigatoni",
+      "image": "https://imgs.search.brave.com/_CCHhxl0OvHYIXBHnqWwYX-JMtA7YVg0g4kiKltj9-A/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnNo/Z2Nkbi5jb20vNzBm/YWY1OTItZmI3NS00/NmY5LWE1MGQtMTk3/MDU0MWQ5OWY1Ly0v/Zm9ybWF0L2F1dG8v/LS9wcmV2aWV3LzMw/MDB4MzAwMC8tL3F1/YWxpdHkvbGlnaHRl/ci8",
+      "Thema": "Pasta"
+    },
+        {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Spaghetti",
+      "image": "https://imgs.search.brave.com/LvJq4GGZIwy0ssYUMRvE9grBO9Z3YMPS9ovOWlB1Aso/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzIxLzgxLzQ5LzMz/LzM2MF9GXzIxODE0/OTMzMjlfazJFdGM2/cklaVEdRclB2NU94/M25sUEVlR2pXNHRq/TFguanBn",
+      "Thema": "Pasta"
+    },
+        {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Pappardelle",
+      "image": "https://imgs.search.brave.com/K8gr9p2JT6YlCeGx3oE4qFEqAEncvR_pJshSsRkRbfU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/YnMuZHJlYW1zdGlt/ZS5jb20vYi9yYXct/eWVsbG93LWl0YWxp/YW4tcGFzdGEtbmVz/dHMtcGFwcGFyZGVs/bGUtZmV0dHVjY2lu/ZS10YWdsaWF0ZWxs/ZS1icm93bi1iYWNr/Z3JvdW5kLWNsb3Nl/LXVwLWVnZy1ob21l/bWFkZS1ub29kbGVz/LWNvb2tpbmctNDc0/MzIxOTY3LmpwZw",
+      "Thema": "Pasta"
+    },
+        {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Linguine",
+      "image": "https://imgs.search.brave.com/c4fY7umDKgC9g1pPHNBqDanboB0mik4X0I-3rtU2Abg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/YnMuZHJlYW1zdGlt/ZS5jb20vYi9saW5n/dWluZS0xMzQyNTgy/Mi5qcGc",
+      "Thema": "Pasta"
+    },
+        {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Fusilli",
+      "image": "https://imgs.search.brave.com/tbQVreRBQbvHrwhjPaF0w2zOIrhZMJYeQrbUbFG2Clc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzEyLzI5LzY5LzQ0/LzM2MF9GXzEyMjk2/OTQ0NDlfMm81TDZ1/QnQ2eE1pMTJuTW9s/TTRXSWpLdjlhV0JL/dVcuanBn",
+      "Thema": "Pasta"
+    },
+        {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Penne",
+      "image": "https://imgs.search.brave.com/a1GMA5H6d1dMsudqn2FaGn4yMfLbOk2Mjzf11Yh8Dn0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dGhlLXBhc3RhLXBy/b2plY3QuY29tL3dw/LWNvbnRlbnQvdXBs/b2Fkcy9QZW5uZS1Q/YXN0YS0xLmpwZw",
+      "Thema": "Pasta"
+    },
+        {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Farfalle",
+      "image": "https://imgs.search.brave.com/Wcr-rr7oa6GOHA1Hdxa-OlD-2RzLQ_YPuiKHizuvOY8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzAxLzgyLzMyLzY2/LzM2MF9GXzE4MjMy/NjY1OF91V2s2OVpC/SzJKV3FwUENlc2RB/eUwzYmRaYzFQVXlk/Ri5qcGc",
+      "Thema": "Pasta"
+    },
+        {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Ravioli",
+      "image": "https://imgs.search.brave.com/JE4lLslcOx70rhLlaB03lxFz9q09znyVbT2de-vGEAo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTgz/MzM3MTgzL3Bob3Rv/L3Jhdy1yYXZpb2xp/LWJhY2tncm91bmQu/anBnP3M9NjEyeDYx/MiZ3PTAmaz0yMCZj/PTl3OXRGMlZERmxL/ejN5SlVZSGJBSGp6/RjZSRXQ1UTNhLXVt/YnBfUEVZcmc9",
+      "Thema": "Pasta"
+    },
+        {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Tortellini",
+      "image": "https://imgs.search.brave.com/XYu9HKumHxcIcAqg50xviET0pORI_vYo2a_fjFQhUnk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdDIu/ZGVwb3NpdHBob3Rv/cy5jb20vMTAwODA3/Ny8xMTk5OS9pLzQ1/MC9kZXBvc2l0cGhv/dG9zXzExOTk5ODY1/Mi1zdG9jay1waG90/by1yYXctdG9ydGVs/bGluaS13aXRoLXdo/aXRlLWJhY2tncm91/bmQuanBn",
+      "Thema": "Pasta"
+    },
+        {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Agnolotti",
+      "image": "https://imgs.search.brave.com/19fSqX2p3Hc0w7hetOE6qEiA03cJd1ZZoJ_IseksbEo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jb29r/aW5nbXlkcmVhbXMu/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDI1LzAxL0Fnbm9s/b3R0aS1kZWwtUGxp/bi0xLmpwZw",
+      "Thema": "Pasta"
+    },
+        {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Cannelloni",
+      "image": "https://imgs.search.brave.com/jyUOi1z6DFiRhB_8ws7I0jGJNEn3EW5XcwuqSt6wCts/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cy4x/MjNyZi5jb20vNDUw/d20va2FyZXBhc3Rv/Y2sva2FyZXBhc3Rv/Y2sxODExL2thcmVw/YXN0b2NrMTgxMTA0/MzQ1LzExMzg3MTE3/Ni1mcmVzaC1yYXct/aG9tZW1hZGUtY29u/bmVsbG9uaS1wYXN0/YS1vbi1kYXJrLXRh/YmxlLmpwZz92ZXI9/Ng",
+      "Thema": "Pasta"
+    },
+        {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Lasagna",
+      "image": "https://imgs.search.brave.com/h-9D2mFrH1CiVqSVuL8Y_EOiWGUBNSUt9G_UA994ZEA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/c2h1dHRlcnN0b2Nr/LmNvbS9pbWFnZS1w/aG90by91bmNvb2tl/ZC1yYXctbGFzYWdu/YS1kcnktc2hlZXRz/LTYwMG53LTI0MjI1/NjQ5NjMuanBn",
+      "Thema": "Pasta"
+    },
+        {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Gnocchi",
+      "image": "https://imgs.search.brave.com/kz5fSL1iBJXVzkRIpKpAGpc4-xEKZ4CWWfk--9qMvwA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTQ1/NzA5MTc3OC9waG90/by9jbG9zZS11cC1z/ZXQtb2YtcmF3LXBv/dGF0by1nbm9jY2hp/LW9uLWEtd29vZGVu/LWJvYXJkLXN0dWRp/by1zaG90LWZyb20t/YS1oaWdoLWFuZ2xl/LmpwZz9zPTYxMng2/MTImdz0wJms9MjAm/Yz1pYmtXQWdVUXJP/UUxuYXRVVjF2SFZM/RzFocm9Xb3dhMktK/T3loT2NQajZZPQ",
+      "Thema": "Pasta"
+    },
+    {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Bucatini",
+      "image": "https://imgs.search.brave.com/m5E8LIhVzbQWIQFbpYKpS1guvmsV5kZqZxd56uzlzzQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdDMu/ZGVwb3NpdHBob3Rv/cy5jb20vMTY5MjM0/My8zMzg0OS9pLzQ1/MC9kZXBvc2l0cGhv/dG9zXzMzODQ5ODk4/OC1zdG9jay1waG90/by1yYXctb3JnYW5p/Yy1idWNhdGluaS1w/YXN0YS5qcGc",
+      "Thema": "Pasta"
+    },
+    {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Capellini",
+      "image": "https://imgs.search.brave.com/wXMJDE4hjs9QHQOeEJpQdd-rFp_UroiSpY59Y5H6DmA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/bWFnbmlmaWMuY29t/L3ByZW1pdW0tcGhv/dG8vcmF3LWNhcGVs/bGluaS1wYXN0YS1u/b29kbGVzLXdpdGgt/c2FsdC1zcGljZXMt/ZGFyay1jb25jcmV0/ZS1iYWNrZ3JvdW5k/XzczOTg5LTU0Mzg2/LmpwZz9zZW10PWFp/c19oeWJyaWQmdz03/NDAmcT04MA",
+      "Thema": "Pasta"
+    },
+    {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Macaroni",
+      "image": "https://imgs.search.brave.com/smqohpShvJi4y78FiyYS_VJa9-2vMYPnTzHvNljR_C8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/bWFnbmlmaWMuY29t/L3ByZW1pdW0tcGhv/dG8vcmF3LW1hY2Fy/b25pLXBhc3RhLWlz/b2xhdGVkLXdoaXRl/LWJhY2tncm91bmRf/MTAzMzEzMS0yMDUy/LmpwZz9zZW10PWFp/c19oeWJyaWQmdz03/NDAmcT04MA",
+      "Thema": "Pasta"
+    },
+    {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Conchiglie",
+      "image": "https://imgs.search.brave.com/y_3_TNb1rtWmKd_SbBBo8pLWH1S-AKq59rXwJqRlrWw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/bWFnbmlmaWMuY29t/L3ByZW1pdW0tcGhv/dG8vaGVhcC11bmNv/b2tlZC1jb25jaGln/bGllLXNoZWxsLXBh/c3RhLWlzb2xhdGVk/LXdoaXRlLWJhY2tn/cm91bmRfNzIwMDEz/LTMwOTU5LmpwZz9z/ZW10PWFpc19oeWJy/aWQmdz03NDAmcT04/MA",
+      "Thema": "Pasta"
+    },
+    {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Tagliatelle",
+      "image": "https://imgs.search.brave.com/Nay6gkZFzNec-tz8rkP3yrJxIv9B1HUj_VPCg_BJtp0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cy4x/MjNyZi5jb20vNDUw/d20vYW5uYXN0YXNp/aWE3L2FubmFzdGFz/aWlhNzIwMDEvYW5u/YXN0YXNpaWE3MjAw/MTAwMDM5LzEzODE0/MzE3OC1wYXN0YS1h/bGwtdW92by10YWds/aWF0ZWxsZS1wYXN0/YS1yb3VuZC1iYWxs/cy1vZi1yYXctcGFz/dGEtb24tYmxhY2st/YmFja2dyb3VuZC1j/bG9zZS11cC1vZi1h/LXJhdy1kcnkuanBn/P3Zlcj02",
+      "Thema": "Pasta"
+    },
+    {
+      "type": "open",
+      "question": "Welke soort pasta is dit?",
+      "correct": "Orzo",
+      "image": "https://imgs.search.brave.com/wfhGhdJnN3ccG2Q7F5uau3XUrZhq8s9w6rqn3WOcwn0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zbmFw/Y2Fsb3JpZS13ZWJm/bG93LXdlYnNpdGUu/czMudXMtZWFzdC0y/LmFtYXpvbmF3cy5j/b20vbWVkaWEvZm9v/ZF9waWNzX3YyL21l/ZGl1bS9yYXdfb3J6/by5qcGc",
+      "Thema": "Pasta"
+    },
+    
+    {
+    "type": "open",
+    "question": "Welke klassieke Italiaanse cocktail bestaat uit gelijke delen gin, Campari en rode vermout, gegarneerd met een sinaasappelschil?",
+    "correct": "Negroni",
+    "image": "https://cocktailmolotov.org/wp-content/uploads/2026/05/negroni-2026.jpg",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke verfrissende Cubaanse cocktail wordt gemaakt met witte rum, verse munt, limoensap, suiker en spuitwater?",
+    "correct": "Mojito",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV4LtawBJhxNbqmZVX9AHUdZi-QkZ96h_THslgBwX66hDGUFgb5lvrA_c&s=10",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke Mexicaanse cocktail op basis van tequila, triple sec en limoensap wordt traditioneel geserveerd in een glas met een zoutrandje?",
+    "correct": "Margarita",
+    "image": "https://cocktailicious.nl/wp-content/uploads/2024/05/Margarita.jpg",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke oppeppende cocktail met wodka, koffielikeur en verse koffie wordt gegarneerd met drie koffieboontjes?",
+    "correct": "Espresso Martini",
+    "image": "https://balsamico.shop/nl/wp-content/uploads/2026/11/espresso-martini-mj-2.jpg",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke klassieke whiskeycocktail wordt bereid met bourbon of rye, een suikerklontje, Angostura bitters en een sinaasappelschil?",
+    "correct": "Old Fashioned",
+    "image": "https://www.liquor.com/thmb/rxbQEXR-CQpExjfS8xtOAWXLovM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/bourbon-old-fashioned-4000x4000-primary-ig-f0ce04bec6754db187ab1e8a16fd45c3.jpg",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke roze cocktail uit de serie Sex and the City bevat wodka, Cointreau, cranberrysap en limoensap?",
+    "correct": "Cosmopolitan",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Cosmopolitan_%285076906532%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke romige, tropische cocktail uit Puerto Rico wordt gemaakt met witte rum, kokosroom en ananassap?",
+    "correct": "Piña Colada",
+    "image": "https://www.cheers.im/media/cocktails/pina-colada/hero.webp",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welk populair Italiaans aperitief combineert prosecco, spuitwater en een feloranje bittere likeur?",
+    "correct": "Aperol Spritz",
+    "image": "https://media.houseandgarden.co.uk/photos/618944d07a5ec7dd3a8b3885/1:1/w_3391,h_3391,c_limit/stockfood_12488413_xxl_classic_italian_aperol_spritz_cocktail.jpg",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke cocktail met wodka, gemberbier en limoensap wordt traditioneel geserveerd in een koperen mok?",
+    "correct": "Moscow Mule",
+    "image": "https://www.giallozafferano.com/images/281-28146/Moscow-Mule_1200x800.jpg",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke friszure Cubaanse cocktail bestaat uit slechts drie ingrediënten: witte rum, limoensap en suikersiroop?",
+    "correct": "Daiquiri",
+    "image": "https://www.liquor.com/thmb/ffYicPLJk00SWKg2shV67TPHV74=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Daiquiri_3000x3000_primary-206eb2330cb04852ab7d780dcf3d55ef.jpg",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke hartige brunchcocktail op basis van wodka en tomatensap wordt op smaak gebracht met tabasco, worcestersaus en selderijzout?",
+    "correct": "Bloody Mary",
+    "image": "https://assets.tmecosys.com/image/upload/t_web_rdp_recipe_584x480_1_5x/img/recipe/ras/Assets/03199EB2-7964-459F-9761-A07946AFED52/Derivates/92C921E0-F405-4CA5-954F-54792D1D91A8.jpg",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke bekende longdrink combineert een jeneverbesdistillaat met bruisend kininewater en vaak een schijfje komkommer of limoen?",
+    "correct": "Gin Tonic",
+    "image": "https://cocktailclub.fra1.digitaloceanspaces.com/66934ec018b44b213232b826d50fa90068b815df98294d6927ebfc35427b0701?",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke cocktail met bourbon, citroensap en suikersiroop krijgt een romige schuimlaag door het toevoegen van eiwit?",
+    "correct": "Whiskey Sour",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQau-6K-jy2CgCxq6L5oEzENxcSEKj2EuSpHl2-De0pJq_5zXWbX814Osk&s=10",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke fruitige cocktail met vanillewodka en passievrucht wordt geserveerd met een half passievruchtje en een shotje prosecco ernaast?",
+    "correct": "Pornstar Martini",
+    "image": "https://static.ah.nl/static/recepten/img_RAM_PRD164766_1224x900_JPG.jpg",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke kleurrijke cocktail van tequila en sinaasappelsap krijgt zijn zonsopgang-effect door een scheutje grenadine?",
+    "correct": "Tequila Sunrise",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdYN1fyKhVRjQAxIo45ELoUjlFWKR6SA7fZ04VXSqjQh8AI1DQa4Ll5MU&s=10",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke iconische cocktail bestellen we volgens James Bond 'shaken, not stirred'?",
+    "correct": "Vesper Martini",
+    "image": "https://www.liquor.com/thmb/JsgnFkX6igp5RqqMbnEEaGbySwg=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/vesper-martini-1500x1500-hero-2d09a7378cd24d4eb97b1536cb604d7d.jpg",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke krachtige cocktail bevat maar liefst vijf verschillende witte sterke dranken (wodka, gin, rum, tequila en triple sec) en lijkt qua kleur op ijsthee?",
+    "correct": "Long Island Iced Tea",
+    "image": "https://www.supergoldenbakes.com/wordpress/wp-content/uploads/2019/07/Long_island_iced_tea-1-4s.jpg",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke romige cocktail met wodka en koffielikeur (Kahlúa) was het favoriete drankje van 'The Dude' in de film The Big Lebowski?",
+    "correct": "White Russian",
+    "image": "https://www.moodymixologist.com/wp-content/uploads/2021/01/IMG_9127-8865170.jpg",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke bekende brunchcocktail bestaat uit gelijke delen champagne en versgeperst sinaasappelsap?",
+    "correct": "Mimosa",
+    "image": "https://images.getrecipekit.com/20240609145515-c-c3-b3ctel-de-mimosa.jpg?width=1200&quality=90",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke felblauwe tropische cocktail dankt zijn opvallende kleur aan Blue Curaçao, gemengd met rum en ananassap?",
+    "correct": "Blue Hawaii",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlxLBzrJePPXDuGw_S9TbwsEqLJ7Pt3c2VCbjUPzaCHsbgt6Rk8CX3EcE&s=10",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke Braziliaanse nationale cocktail wordt gemaakt met cachaça (suikerrietdistillaat), geprakte limoen en rietsuiker?",
+    "correct": "Caipirinha",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYlNM0d8DLorqrBbNZCxPU8tLNV1sqq_31HdalNt7y_g_AfyH_Dq7PJh4&s=10",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke stormachtige cocktail uit Bermuda bestaat uit donkere rum en gemberbier, wat zorgt voor een duidelijk kleurverschil in het glas?",
+    "correct": "Dark 'n' Stormy",
+    "image": "https://vinepair.com/wp-content/uploads/2022/10/dark-n-stormy-google-1000x1000.jpg",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke cocktail op basis van witte rum en cola wordt in Cuba vaak gedronken met een partje limoen?",
+    "correct": "Cuba Libre",
+    "image": "https://www.cocktails-faciles.fr/storage/cocktails/88c58a5748dc33fd882f54d38f4a1536.webp",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke klassieke cocktail uit New York combineert whiskey, zoete rode vermout en bitters, gegarneerd met een maraschinokers?",
+    "correct": "Manhattan",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSkq68gKZ2iUVrH_40-fQ2s4F-fwfB0N6Z-koHnvO3qNJXR8griYul0s-e&s=10",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke beroemde Tiki-cocktail (Tahitiaans voor 'de beste') combineert lichte en donkere rum, sinaasappellikeur, amandelsiroop (orgeat) en limoen?",
+    "correct": "Mai Tai",
+    "image": "https://www.liquor.com/thmb/dxEIgDSkmAAUbWzJ9yi8Ws_J-v8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/mai-tai-720x720-primary-e09e24f1cacd4b3896f5aa32ba51dcdd.jpg",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke zoete, friszure cocktail wordt gemaakt met amaretto (amandellikeur), citroensap en vaak een beetje eiwit voor een schuimkraag?",
+    "correct": "Amaretto Sour",
+    "image": "https://www.liquor.com/thmb/1vw5Exyh10NJRQKQFmhIJmarRf0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/amaretto-sour-4000x4000-primary-ig-a49e20dfa0814f50bdaf3fd41e590a17.jpg",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke frisse aperitiefcocktail uit Zuid-Tirol combineert prosecco, vlierbloesemsiroop, spuitwater en verse munt?",
+    "correct": "Hugo",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb4VjoMDEWpr4CJlNEt6KlgWlzR53FmkPe4HlVqucT-w&s=10",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke klassieke champagnecocktail uit Frankrijk wordt gemaakt door crème de cassis (zwarte bessenlikeur) aan te vullen met mousserende wijn?",
+    "correct": "Kir Royal",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhRFQTzfGLRkJWVMY3uYtdERXTV52TFU3OQAov5yJnn_vGY12aqedkYR-a&s=10",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke cocktail met tequila, grapefruitsap en spuitwater is in Mexico minstens zo populair als de Margarita?",
+    "correct": "Paloma",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIpkXB07MARGjcBqMDGlww1ZJKCrdRKMNudbgAdoOSTb8vqdGCIK05PGtq&s=10",
+    "Thema": "Cocktail"
+  },
+   {
+    "type": "open",
+    "question": "Welke populaire caloriearme cocktail wordt gemaakt met wodka, bruisend water en vers limoensap?",
+    "correct": "Skinny Bitch",
+    "image": "https://cocktailrecepten.com/storage/uploads/images/recipes/skinny-bitch-l_1672137065.webp",
+    "Thema": "Cocktail"
+  },
+  {
+    "type": "open",
+    "question": "Welke klassieke cocktail bestaat uit slechts twee hoofdingrediënten: wodka en sinaasappelsap?",
+    "correct": "Screwdriver",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1BgEY8XYOigHx2J88z2c-3vXxNPDEPxTlEckX2QuLKxsGJ5_kVe4MLQM&s=10",
+    "Thema": "Cocktail"
+  },
+
+
+  {
+    "type": "open",
+    "question": "Welke oudste en meest eenvoudige Griekse zuil heeft geen voetstuk (basement) en een strak, onversierd kapiteel?",
+    "correct": "Dorische zuil",
+    "image": "https://m.media-amazon.com/images/I/71MdKNNN5OL.jpg",
+    "Thema": "Zuilen"
+  },
+  {
+    "type": "open",
+    "question": "Welke slanke Griekse zuil is direct te herkennen aan de twee krullen (voluten) aan het kapiteel?",
+    "correct": "Ionische zuil",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLbPQbuoDlIWdqyVU533UaTUBl_qozWqN1JVNp_kyVdfALdZvcSEtV-8cp&s=10",
+    "Thema": "Zuilen"
+  },
+  {
+    "type": "open",
+    "question": "Welke rijkversierde Griekse zuil heeft een kapiteel dat is gedecoreerd met gebeeldhouwde acanthusbladeren?",
+    "correct": "Korinthische zuil",
+    "image": "https://img.magnific.com/premium-vector/kapitaal-van-een-middeleeuwse-kathedraal-korinthische-zuil_88088-1704.jpg",
+    "Thema": "Zuilen"
+  },
+  {
+    "type": "open",
+    "question": "Welke Romeinse zuil lijkt op de Dorische orde, maar heeft een gladde schacht (zonder groeven) en wel een voetstuk?",
+    "correct": "Toscaanse zuil",
+    "image": "https://shop.biscottini.it/102115-large_default/terracotta-gazebo-pergola-kolom-100-made-in-italy-volledig-handgemaakt-T0797.jpg",
+    "Thema": "Zuilen"
+  },
+  {
+    "type": "open",
+    "question": "Welke Romeinse zuil combineert de krullen van de Ionische orde met de acanthusbladeren van de Korinthische orde?",
+    "correct": "Composiete zuil",
+    "image": "https://www.documentatie.org/B/B----/B---c/Composietkapiteel.jpg",
+    "Thema": "Zuilen"
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    {
       "type": "multiple",
       "question": "Waar staat 'Searching For Utopia' van Jan Fabre?",
       "answers": ["Nieuwpoort", "Middelkerke", "Blankenberge", "oostende"],
