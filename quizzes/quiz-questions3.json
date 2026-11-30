@@ -186,14 +186,6 @@
 },
 {
   "type": "open",
-  "question": "Welk luxe modemerk uit Italië staat bekend om zijn high-end kleding, accessoires en leerwaren?",
-  "correct": "Gucci",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Guccio_Gucci_c.1940.JPG",
-  "round": "R5 - Alfabet",
-  "Thema": "Kunst"
-},
-{
-  "type": "open",
   "question": "Welke titel wordt in België of Nederland toegekend aan een bedrijf dat goederen of diensten levert aan het koninklijk huis?",
   "correct": "Hofleverancier",
   "image": "https://images.vrt.be/orig/2023/11/29/6ba2ab94-8ebd-11ee-b483-02b7b76bf47f.jpg",

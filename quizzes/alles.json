@@ -2093,14 +2093,6 @@
 },
 {
   "type": "open",
-  "question": "Welk luxe modemerk uit Italië staat bekend om zijn high-end kleding, accessoires en leerwaren?",
-  "correct": "Gucci",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Guccio_Gucci_c.1940.JPG",
-  "round": "R5 - Alfabet",
-  "Thema": "Kunst"
-},
-{
-  "type": "open",
   "question": "Welke titel wordt in België of Nederland toegekend aan een bedrijf dat goederen of diensten levert aan het koninklijk huis?",
   "correct": "Hofleverancier",
   "image": "https://images.vrt.be/orig/2023/11/29/6ba2ab94-8ebd-11ee-b483-02b7b76bf47f.jpg",
@@ -5039,7 +5031,7 @@
 },
 {
   "type": "open",
-  "question": "Welke Braziliaanse voetballer, bekend om zijn tijd bij AC Milan en Real Madrid, kreeg de bijnaam Kaka?",
+  "question": "Welke Braziliaanse voetballer, bekend om zijn tijd bij AC Milan en Real Madrid zie je hier?",
   "correct": "Kaka",
   "image": "https://image.parool.nl/130177032/feature-crop/1200/1200/kaka-tijdens-een-trainingssessie-van-het-braziliaanse-team-met",
   "round": "R10",
@@ -5729,7 +5721,7 @@
 },
 {
   "type": "open",
-  "question": "Welke Belgische wielrenner staat bekend om zijn kracht in tijdritten en klassiekers?",
+  "question": "Welke Belgisch wielrenner die sinds 2015 rijdt voor de vanaf 2022 geheten Soudal Quick-Step?",
   "correct": "Yves Lampaert",
   "image": "https://images.vrt.be/width960/2022/07/01/05025f2a-f964-11ec-b07d-02b7b76bf47f.jpg",
   "round": "R1",
