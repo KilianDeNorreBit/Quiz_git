@@ -99,6 +99,11 @@ const QUIZZES = {
     "Kom op tegen kanker quiz (ottoy)": {
         file: "quizzes/quiz-questions20.json",
         year: 2026
+    },
+
+    "MPC Sint-Franciscus Quiz": {
+        file: "quizzes/quiz-questions21.json",
+        year: 2026
     }
 };
 

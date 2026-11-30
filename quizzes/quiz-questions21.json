@@ -1,0 +1,204 @@
+{
+  "questions": [
+{
+  "type": "open",
+  "question": "Welke Belgische atleet, naar wie een jaarlijkse indoormeeting in Gent is vernoemd, won zilver op de 800 meter tijdens de Olympische Spelen van 1976?",
+  "correct": "Ivo Van Damme",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsLkPx_85l26nGu7O8PD4--vI5NkcT-j4jE1PxKQaSiXnZIHtv0nG5YpQ&s=10",
+  "round": "R1",
+  "Thema": "Sport"
+},
+{
+  "type": "open",
+  "question": "Hoe noemt men een deel van een land dat volledig omringd is door het grondgebied van een ander land?",
+  "correct": "Exclave",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Enclave.svg/330px-Enclave.svg.png?utm_source=nl.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "round": "R1",
+  "Thema": "Geografie"
+},
+{
+  "type": "open",
+  "question": "Welke Engelse middeleeuwse schrijver is vooral bekend om een verzameling verhalen over pelgrims die naar Canterbury reizen?",
+  "correct": "Geoffrey Chaucer",
+  "image": "https://cdn.britannica.com/23/150323-050-479EB0DB/Geoffrey-Chaucer.jpg",
+  "round": "R1",
+  "Thema": "Boeken & Strips"
+},
+{
+  "type": "open",
+  "question": "Welke Spaanse architect en ingenieur ontwierp onder meer het station Luik-Guillemins en de Turning Torso in Malmö?",
+  "correct": "Santiago Calatrava",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg3Td--zNi7msBNDW1HYH7_iTc4wbINa09y047-QqmAG6E4lYUS9Vttrw&s=10",
+  "round": "R1",
+  "Thema": "Kunst"
+},
+{
+  "type": "open",
+  "question": "Welke zwart-witte vogel uit de kraaienfamilie staat bekend om zijn lange staart?",
+  "correct": "Ekster",
+  "image": "https://www.natuurpunt.be/sites/default/files/styles/tablet/public/2023-09/Ekster%20-%20Luc%20Meert%202.jpg?itok=6LA7d94T",
+  "round": "R1",
+  "Thema": "Natuur"
+},
+{
+  "type": "open",
+  "question": "Welke Canadese componist schreef de bekroonde filmmuziek voor de trilogie over de ring uit Midden-aarde?",
+  "correct": "Howard Shore",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3uyQLWjrgRDQeC_3SVDZpGd-qLlS8xG_XCcjGav9DFibHdj__1e1RZhBo&s=10",
+  "round": "R1",
+  "Thema": "Muziek"
+},
+{
+  "type": "open",
+  "question": "Welke Franse architect en meubelontwerpster werkte samen met Le Corbusier en ontwierp onder meer de iconische fauteuil LC4?",
+  "correct": "Charlotte Perriand",
+  "image": "https://1abf210e.delivery.rocketcdn.me/wp-content/uploads/2026/10/Chaise-Longue-LC4-Charlotte-Perriand-Pour-Cassina-IMG_9771.jpeg",
+  "round": "R1",
+  "Thema": "Kunst"
+},
+{
+  "type": "open",
+  "question": "Welke Franse benedictijner monnik wordt traditioneel geassocieerd met belangrijke ontwikkelingen in de productie van champagne?",
+  "correct": "Dom Pérignon",
+  "image": "https://www.decantalo.com/es/img/cms/Grandes%20pioneros%20Dom%20Perignon/Don-Perignom.jpg",
+  "round": "R1",
+  "Thema": "Gastronomie"
+},
+{
+  "type": "open",
+  "question": "Welke Franse postimpressionistische schilder staat bekend om werken als 'De kaartspelers' en 'De grote baadsters'?",
+  "correct": "Paul Cézanne",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Les_Joueurs_de_cartes%2C_par_Paul_C%C3%A9zanne.jpg?utm_source=nl.wikipedia.org&utm_campaign=index&utm_content=original",
+  "round": "R1",
+  "Thema": "Kunst"
+},
+{
+  "type": "open",
+  "question": "Welke term beschrijft de aangeboren, deels erfelijke basis die al vroeg in de kindertijd zichtbaar is en bepaalt hoe iemand van nature op prikkels en situaties reageert?",
+  "correct": "Temperament",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQc2JAQ38mSTNNB6_HiT_iE8YxxvqKokHyuWLmiewq_Wacsqmp75SMg_Y&s=10",
+  "round": "R1",
+  "Thema": "Wetenschappen"
+},
+{
+  "type": "open",
+  "question": "Welke groenachtige edelsteenkleur wordt vaak geassocieerd met traditionele Chinese sierobjecten en decoratieve tegels?",
+  "correct": "Jade",
+  "image": "https://littlegrassshack.co.uk/wp-content/uploads/2019/08/CLOSE-UP-1.jpg",
+  "round": "R1",
+  "Thema": "Cultuur"
+},
+{
+  "type": "open",
+  "question": "Hoe heet de Griekse god van de westenwind, die bekendstaat als een zachte en milde bries?",
+  "correct": "Zephyrus",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Sandro_Botticelli._The_Birth_of_Venus._Zephyrus.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+  "round": "R1",
+  "Thema": "Cultuur"
+},
+{
+  "type": "open",
+  "question": "Welke Britse auteur bedacht de geheim agent James Bond en schreef de eerste romans over zijn avonturen?",
+  "correct": "Ian Fleming",
+  "image": "https://static01.nyt.com/images/2014/08/14/upshot/15UP-Archive-slide-B8XA/15UP-Archive-slide-B8XA-articleLarge.jpg?quality=75&auto=avif&disable=upscale",
+  "round": "R1",
+  "Thema": "Boeken & Strips"
+},
+{
+  "type": "open",
+  "question": "Hoe wordt de bloedige veldslag uit 1917 tijdens de Eerste Wereldoorlog genoemd, die plaatsvond in de omgeving van een West-Vlaams dorp en waarbij honderdduizenden slachtoffers vielen?",
+  "correct": "De Slag bij Passendale",
+  "image": "https://images.vrt.be/vrtnws_web/2021/02/19/16598c30-72e0-11eb-b07d-02b7b76bf47f.jpg?width=900&height=506",
+  "round": "R1",
+  "Thema": "Geschiedenis"
+},
+{
+  "type": "open",
+  "question": "Welk historisch graafschap in Noord-Frankrijk kreeg in 1212 Sint-Omaars als een van zijn belangrijkste steden?",
+  "correct": "Artesië",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Locator_County_of_Artois_%281350%29.svg/330px-Locator_County_of_Artois_%281350%29.svg.png?utm_source=nl.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "round": "R1",
+  "Thema": "Geschiedenis"
+},
+{
+  "type": "open",
+  "question": "Welke Amerikaanse filmregisseur maakte onder meer de films 'Scarface', 'The Untouchables' en 'Carrie'?",
+  "correct": "Brian De Palma",
+  "image": "https://m.media-amazon.com/images/M/MV5BMTI2ODQ0NDY3OV5BMl5BanBnXkFtZTYwNjAxNTM0._V1_FMjpg_UX1000_.jpg",
+  "round": "R1",
+  "Thema": "Shows & Films"
+},
+{
+  "type": "open",
+  "question": "Hoe werden de opstandelingen genoemd die tijdens de Boerenkrijg van 1798 in de Zuidelijke Nederlanden in verzet kwamen tegen het Franse bewind?",
+  "correct": "Brigands",
+  "image": "https://historiek.net/wp-content/uploads-phistor1/2010/08/Boerenkrijgers-van-de-Boerenkrijg-Constantin-Meunier.jpeg",
+  "round": "R1",
+  "Thema": "Geschiedenis"
+},
+{
+  "type": "open",
+  "question": "Welke geometrische figuur heeft twee evenwijdige, gelijke veelhoeken als grondvlak en zijvlakken die parallellogrammen zijn?",
+  "correct": "Prisma",
+  "image": "https://wrts-production.s3.eu-west-2.amazonaws.com/next_content_images/1609751865-0456eba2-9ea1-4be5-a24a-c81995d1233c",
+  "round": "R1",
+  "Thema": "Wetenschappen"
+},
+{
+  "type": "open",
+  "question": "Welke Romeinse dichter schreef onder meer de werken Metamorphosen en Ars amatoria?",
+  "correct": "Ovidius",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLaC6QGWEoPNJE8Daz3WxWm36wuecHNpm-kPqjwN3iF181rb1E1PFgs68_&s=10",
+  "round": "R1",
+  "Thema": "Boeken & Strips"
+},
+{
+      "type": "open",
+      "question": "Welke term uit de beeldhouwkunst beschrijft de houding waarbij een menselijke figuur voornamelijk op één been steunt, waardoor de heupen en schouders licht kantelen?",
+      "correct": "Contrapposto",
+      "image": "https://imgs.search.brave.com/ucnhuEcmwqq5sQzDgpzcumn2zbK-U3EcdZlTvRx72gs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc3F1YXJlc3Bh/Y2UtY2RuLmNvbS9j/b250ZW50L3YxLzVl/OGQxNDRkNzVjZmJm/NWRiYjc0NWUxYS8x/NTg2NjM0MTQyMjEz/LURMN0RUQUsyUFE4/OUZPN1A0NlpRL2Fy/dGVkZWNhc3Ryby1j/b250cmFwcG9zdG8t/bWljaGFlbGFuZ2Vs/by1kYXZpZC5qcGc",
+      "round": "R1",
+      "Thema": "Kunst"
+},
+{
+  "type": "open",
+  "question": "Welk Europees conflict, dat begon in 1618 en eindigde met de Vrede van Westfalen, werd uitgevochten tussen verschillende katholieke en protestantse mogendheden?",
+  "correct": "Dertigjarige Oorlog",
+  "image": "https://imgs.search.brave.com/VkHQPe2leBqcu8wLygWp8-KOEC1LOqvaOwq9iC8UPRk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9oaXN0/b3JpZWsubmV0L3dw/LWNvbnRlbnQvdXBs/b2Fkcy1waGlzdG9y/MS8yMDE4LzA1L0Rl/cnRpZ2phcmlnZS1P/b3Jsb2cuanBlZw",
+  "round": "R1",
+  "Thema": "Geschiedenis"
+},
+{
+  "type": "open",
+  "question": "Welke Belgische modeontwerper werd in 2024 benoemd tot creatief directeur van het modehuis Saint Laurent?",
+  "correct": "Anthony Vaccarello",
+  "image": "https://imgs.search.brave.com/qurABNLoFA7HrQutwId41gIm0r2VAd5saXqEGd-f9Dc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWdp/eC5idXN0bGUuY29t/L3VwbG9hZHMvaW1h/Z2UvMjAyNS8zLzYv/ZjBkNzExMmYvMDIy/NWNvbGxlY3Rpb25z/c2VsZWN0aW9uc2Fp/bnRsYXVyZW50bG9f/NDA0NDEzMy1yZXZv/a2VkLmpwZz93PTM5/MCZoPTUwOSZmaXQ9/Y3JvcCZjcm9wPWZh/Y2VzJmRwcj0y",
+  "round": "R1",
+  "Thema": "Kunst"
+},
+{
+  "type": "open",
+  "question": "Hoe noemt men een verhoogde serveerschaal met meerdere verdiepingen waarop hapjes, gebakjes of kleine desserts worden gepresenteerd?",
+  "correct": "Étagère",
+  "image": "https://imgs.search.brave.com/N8WWjm9FISftGohF_XEHDsCZGks-exUeyoZmxS8HfqQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/aW50cmF0dWluLm5s/L21lZGlhL2NhdGFs/b2cvcHJvZHVjdC84/LzcvODcxMjQ0Mjgz/MTg2MF8wLmpwZz9x/dWFsaXR5PTg1JmZp/dD1ib3VuZHMmaGVp/Z2h0PTM0MCZ3aWR0/aD0yOTM",
+  "round": "R1",
+  "Thema": "Gastronomie"
+},
+{
+  "type": "open",
+  "question": "Welke Belgische dj en tranceproducer scoorde in 1997 een internationale clubhit met het nummer 'The Rebel'?",
+  "correct": "Yves Deruyter",
+  "image": "https://imgs.search.brave.com/4IFXuZ3ZOc_GDSYJLFZ8HLGWJBSjWx_FaqwF4Ia8WTM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/YW1zdGVyZGFtLWRh/bmNlLWV2ZW50Lm5s/L2ltYWdlcy9pbWFn/ZXMvdHJhbnNmb3Jt/cy9hcnRpc3RzLXNw/ZWFrZXJzL180ODF4/QVVUT19jcm9wX2Nl/bnRlci1jZW50ZXJf/bm9uZS9ZdmVzX0Rl/cnV5dGVyXzk5OTQz/LmpwZw",
+  "round": "R1",
+  "Thema": "Muziek"
+},
+{
+  "type": "open",
+  "question": "Hoe heet het Zweedse oorlogsschip dat in 1628 zonk tijdens zijn eerste reis en eeuwen later vrijwel intact werd geborgen?",
+  "correct": "Vasa",
+  "image": "https://imgs.search.brave.com/-Fj5trsnMCN2YBpr07mRqluY3h4GfiJLP2T1Acsui5E/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMtYm9ubmllci5p/bWdpeC5uZXQvZmls/ZXMvaGlzL3Byb2R1/Y3Rpb24vMjAyNS8w/Ni8xMjE1MDAwNi9z/aHV0dGVyc3RvY2tf/MjUwMzgyMTk0NS1z/Y2FsZWQuanBnP2F1/dG89Zm9ybWF0LGNv/bXByZXNzJmNyb3A9/Zm9jYWxwb2ludCZm/cC14PTAuNSZmcC15/PTAuNSZhcj0xLjQ5/OTcwNzA4ODQ1OTI4/NTQ6MSZ3PTkyMiZx/PTgwJmZpdD1jcm9w",
+  "round": "R1",
+  "Thema": "Geschiedenis"
+}
+  ]
+}
