@@ -24,7 +24,7 @@ const QUIZZES = {
 };
 
 // Thema's die in Quizmasters Choice moeten verschijnen.
-const QUIZMASTERS_CHOICE = ["Pasta","Cocktail","Zuilen"];
+const QUIZMASTERS_CHOICE = ["Pasta","Cocktail","Zuilen","James Bond","Belgische teams"];
 
 let questions = [];
 let allQuestions = [];
@@ -76,6 +76,8 @@ function getThemeIcon(theme) {
     if (name.includes("pasta")) return "🍝";
     if (name.includes("cocktail")) return "🍹";
     if (name.includes("zuilen")) return "🏛️";
+    if (name.includes("james bond")) return "🤵";
+    if (name.includes("belgische teams")) return "foto/belgie.png";
     return "📖";
 }
 
@@ -97,9 +99,23 @@ function makeThemeRow(theme) {
     button.className = "theme-button";
 
     const icon = document.createElement("span");
-    icon.className = "theme-icon";
-    icon.textContent = getThemeIcon(theme);
-    icon.setAttribute("aria-hidden", "true");
+    
+icon.className = "theme-icon";
+
+const iconValue = getThemeIcon(theme);
+
+if (iconValue.endsWith(".png")) {
+    const img = document.createElement("img");
+    img.src = iconValue;
+    img.alt = "";
+    img.className = "theme-icon-image";
+    icon.appendChild(img);
+} else {
+    icon.textContent = iconValue;
+}
+
+icon.setAttribute("aria-hidden", "true");
+
 
     const label = document.createElement("span");
     label.className = "theme-label";

@@ -390,6 +390,551 @@
   },
 
 
+  {
+    "type": "open",
+    "question": "Welke Schotse acteur vertolkte James Bond voor het eerst in de film Dr. No uit 1962?",
+    "correct": "Sean Connery",
+    "image": "https://static.wikia.nocookie.net/jamesbond/images/b/b2/James_Bond_%28Sean_Connery%29_-_Profile.jpg/revision/latest?cb=20220103094711",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Welke Australische acteur speelde James Bond in On Her Majesty's Secret Service uit 1969?",
+    "correct": "George Lazenby",
+    "image": "https://www.007.info/wp-content/uploads/2012/05/OHMSS-James-Bond.jpg",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Welke Britse acteur vertolkte James Bond in zeven films, waaronder Moonraker en Octopussy?",
+    "correct": "Roger Moore",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNSdemNdiZ7dsmoyTnSiaGVvNQ3MWExsv-rnYYFM5pV6_ZXgQVjwH-dJJ0&s=10",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Welke Welshe acteur speelde James Bond in The Living Daylights en Licence to Kill?",
+    "correct": "Timothy Dalton",
+    "image": "https://static.wikia.nocookie.net/jamesbond/images/5/59/James_Bond_%28Timothy_Dalton%29_-_Profile.jpg/revision/latest?cb=20220103101017",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Welke Ierse acteur speelde James Bond in GoldenEye en Die Another Day?",
+    "correct": "Pierce Brosnan",
+    "image": "https://static.wikia.nocookie.net/jamesbond/images/d/dc/James_Bond_%28Pierce_Brosnan%29_-_Profile.jpg/revision/latest?cb=20220207082851",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Welke Britse acteur gaf James Bond een nieuwe, ruigere interpretatie in Casino Royale uit 2006?",
+    "correct": "Daniel Craig",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAOBn2ayyngfrS30CZKWOMxkTaqHzc_xhKVs9pTFk6-A&s=10",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Welke Amerikaanse acteur speelde geheim agent Jimmy Bond in de eerste televisieadaptatie van Casino Royale uit 1954?",
+    "correct": "Barry Nelson",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/BarryNelsonBondCR1954.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Welke Britse acteur vertolkte Sir James Bond in de satirische film Casino Royale uit 1967?",
+    "correct": "David Niven",
+    "image": "https://m.media-amazon.com/images/M/MV5BNTU3NzU3NjIyNF5BMl5BanBnXkFtZTcwNDUxMTMyNA@@._V1_.jpg",
+    "Thema": "James Bond"
+  },
+    {
+    "type": "open",
+    "question": "Wat is de titel van de eerste officiële James Bond-film (Sean Connery - 1962 - #1)?",
+    "correct": "Dr. No",
+    "image": "foto/bond1.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "In welke James Bond-film maakt de schurk Auric Goldfinger plannen om de goudvoorraad van Fort Knox onbruikbaar te maken (Sean Connery - 1964)?",
+    "correct": "Goldfinger",
+    "image": "foto/bond2.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Welke James Bond-film speelt zich gedeeltelijk af in het fictieve onderwatercomplex Atlantis van Karl Stromberg (Roger Moore - 1977)?",
+    "correct": "The Spy Who Loved Me",
+    "image": "foto/bond3.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "In welke film moet James Bond het opnemen tegen de huurmoordenaar Francisco Scaramanga (Roger Moore - 1974)?",
+    "correct": "The Man with the Golden Gun",
+    "image": "foto/bond4.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Welke James Bond-film uit 1985 bevat de schurk Max Zorin, die een aardbeving wil veroorzaken in Silicon Valley (Roger Moore - 1985)?",
+    "correct": "A View to a Kill",
+    "image": "foto/bond5.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "In welke James Bond-film uit 1987 werkt Bond samen met de Sovjetagent Georgi Koskov (Timothy Dalton - 1987)?",
+    "correct": "The Living Daylights",
+    "image": "foto/bond6.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Welke James Bond-film introduceert de virtuele wereld van de media-tycoon Elliot Carver (Pierce Brosnan - 1997)?",
+    "correct": "Tomorrow Never Dies",
+    "image": "foto/bond7.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "In welke James Bond-film uit 1999 probeert Bond de plannen van de olierijke erfgename Elektra King te dwarsbomen (Pierce Brosnan - 1999)?",
+    "correct": "The World Is Not Enough",
+    "image": "foto/bond8.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Welke James Bond-film uit 2002 speelt zich gedeeltelijk af in IJsland en bevat een paleis van ijs (Pierce Brosnan - 2002)?",
+    "correct": "Die Another Day",
+    "image": "foto/bond9.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "In welke film uit 2006 speelt Bond voor het eerst in de officiële filmreeks een pokertoernooi met hoge inzetten tegen Le Chiffre (Daniel Craig - 2006)?",
+    "correct": "Casino Royale",
+    "image": "foto/bond10.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Welke James Bond-film uit 2008 draait om de organisatie Quantum en de schurk Dominic Greene (Daniel Craig - 2008)?",
+    "correct": "Quantum of Solace",
+    "image": "foto/bond11.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "In welke James Bond-film ontdekt Bond het verleden van Raoul Silva, een voormalige MI6-agent (Daniel Craig - 2012)?",
+    "correct": "Skyfall",
+    "image": "foto/bond12.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Welke James Bond-film uit 2015 introduceert de organisatie SPECTRE opnieuw als centrale tegenstander (Daniel Craig - 2015)?",
+    "correct": "Spectre",
+    "image": "foto/bond13.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Wat is de titel van de James Bond-film uit 2021 waarin Bond het opneemt tegen de schurk Lyutsifer Safin (Daniel Craig - 2021)?",
+    "correct": "No Time to Die",
+    "image": "foto/bond14.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "In welke James Bond-film probeert Bond een nucleaire dreiging van de organisatie SPECTRE te stoppen (Sean Connery - 1965)?",
+    "correct": "Thunderball",
+    "image": "foto/bond15.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Welke James Bond-film uit 1969 speelt zich grotendeels af in de Zwitserse Alpen, waar Bond de plannen van Ernst Stavro Blofeld probeert te verhinderen (George lazenby - 1969)?",
+    "correct": "On Her Majesty's Secret Service",
+    "image": "foto/bond16.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Welke James Bond-film uit 1971 markeert de terugkeer van Sean Connery in de officiële filmreeks na On Her Majesty's Secret Service (Sean Connery - 1971)?",
+    "correct": "Diamonds Are Forever",
+    "image": "foto/bond17.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "In welke James Bond-film uit 1979 probeert Bond de plannen van Hugo Drax in de ruimte te stoppen (Roger Moore - 1979)?",
+    "correct": "Moonraker",
+    "image": "foto/bond18.png",
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Welke James Bond-film uit 1981 bevat een zoektocht naar de verloren Britse decodeermachine ATAC (Roger Moore - 1981)?",
+    "correct": "For Your Eyes Only",
+    "image": "foto/bond19.png",    
+    "Thema": "James Bond"
+  },
+  {
+    "type": "open",
+    "question": "Welke James Bond-film uit 1995 introduceert de schurk Alec Trevelyan, een voormalige agent met codenaam 006 (Pierce Brosnan - 1995)?",
+    "correct": "GoldenEye",
+    "image": "foto/bond20.png",
+    "Thema": "James Bond"
+  },
+
+   {
+    "type": "open",
+    "question": "Welke bijnaam draagt de Belgische gemengde estafetteploeg op de 4 x 400 meter?",
+    "correct": "Belgian Waffles",
+    "image": "https://images.vrt.be/width1280/2024/08/01/81932f49-5005-11ef-92ff-02b7b76bf47f.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Welke bijnaam draagt de Belgische mannenploeg op de 4 x 400 meter atletiek?",
+    "correct": "Belgian Tornados",
+    "image": "https://images.vrt.be/width960/2022/07/25/60743113-0bca-11ed-b07d-02b7b76bf47f.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe heet de Belgische vrouwenploeg die uitkomt op de 4 x 400 meter atletiek?",
+    "correct": "Belgian Cheetahs",
+    "image": "https://images.sporza.be/width1280/2021/05/02/f007475f-ab89-11eb-b07d-02b7b76bf47f.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Welke bijnaam heeft de Belgische mannenploeg op de 4 x 100 meter atletiek?",
+    "correct": "Belgian Falcons",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR5hPmxhaJNGoZ6a6DT23wJR-MPMrFmVNXmKPUj5zNVNQJy5IDjs7D88c&s=10",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe wordt de Belgische vrouwenploeg op de 4 x 100 meter atletiek genoemd?",
+    "correct": "Belgian Rockets",
+    "image": "https://images.vrt.be/orig/2024/07/01/77df2831-37b0-11ef-92ff-02b7b76bf47f.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Welke bijnaam draagt de Belgische nationale mannenploeg in het basketbal?",
+    "correct": "Belgian Lions",
+    "image": "https://www.basketballbelgium.be/wp-content/uploads/2026/02/BB_LionsVsFinland_AllPictures_20260227-1-1200x705.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe heet de Belgische nationale vrouwenploeg in het basketbal?",
+    "correct": "Belgian Cats",
+    "image": "https://images.vrt.be/width960/2025/06/29/55c80ded-0fad-44a8-a398-3e9d6fccf700.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Welke bijnaam draagt de Belgische nationale mannenploeg in het hockey?",
+    "correct": "Red Lions",
+    "image": "https://images.vrt.be/orig/2026/08/21/b61a8f6d-6b19-475d-8d17-87b4ccbcf440.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe wordt de Belgische nationale vrouwenploeg in het hockey genoemd?",
+    "correct": "Red Panthers",
+    "image": "https://images.vrt.be/orig/2026/08/29/9cdc60ab-3cbb-48fb-932b-af457b897f94.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Welke bijnaam draagt de Belgische nationale mannenploeg in het volleybal?",
+    "correct": "Red Dragons",
+    "image": "https://images.vrt.be/width1280/2024/07/04/3cfe962e-3a10-11ef-92ff-02b7b76bf47f.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe heet de Belgische nationale vrouwenploeg in het volleybal?",
+    "correct": "Yellow Tigers",
+    "image": "https://images.vrt.be/orig/2026/08/07/43791220-71a9-4fcd-a147-4a1b17e9343f.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Welke bijnaam draagt de Belgische nationale mannenploeg in het handbal?",
+    "correct": "Red Wolves",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDqxzBv8UaOn_N-3AIC1WjWxp4OeY52yA0xAJjaUssShtDwp3iutANnyuZ&s=10",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe wordt de Belgische nationale vrouwenploeg in het handbal genoemd?",
+    "correct": "Black Arrows",
+    "image": "https://www.handbal.be/assets/images/pictures/article/c_c/800x600/ploegfoto-20220930_1677613166.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Welke bijnaam draagt de Belgische nationale vrouwenploeg in het voetbal?",
+    "correct": "Red Flames",
+    "image": "https://images.vrt.be/width1280/2023/10/31/9a51bc2e-783d-11ee-91d7-02b7b76bf47f.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe heet de Belgische nationale mannenploeg in het voetbal, die haar bijnaam kreeg na sterke prestaties tegen Nederland in het begin van de twintigste eeuw?",
+    "correct": "Rode Duivels",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ1j0YWd_YnI4knZdUEqs4NZF46djP4ChVbJI98qGepMDvHLmfifV5SnE&s=10",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Welke bijnaam draagt de Belgische nationale mannenploeg in het rugby?",
+    "correct": "Black Devils",
+    "image": "https://images.vrt.be/width960/2025/11/18/3582e328-3dfe-4df0-ad68-41e4bb99037d.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe wordt de Belgische nationale vrouwenploeg in het rugby genoemd?",
+    "correct": "Lionesses",
+    "image": "https://images.vrt.be/orig/2021/02/17/22de80dc-710e-11eb-b07d-02b7b76bf47f.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Welke bijnaam draagt de Belgische nationale vrouwenploeg in het bobsleeën?",
+    "correct": "Belgian Bullets",
+    "image": "https://prod-img.nieuwsblad.be/public/nieuws/35f2px-07d4206c-cdea-4256-a30b-df226495f78c.png/alternates/BASE_WIDTH/07d4206c-cdea-4256-a30b-df226495f78c.png",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe heet de Belgische nationale ploeg in het korfbal, een sport waarin mannen en vrouwen samen spelen?",
+    "correct": "Belgian Diamonds",
+    "image": "https://images.vrt.be/width960/2019/07/31/d49053b1-b373-11e9-abcc-02b7b76bf47f.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Welke bijnaam draagt de Belgische nationale ploeg in het honkbal?",
+    "correct": "Red Hawks",
+    "image": "https://images.vrt.be/orig/2025/09/20/9c7b9c64-4fce-4d5e-b13d-2a3f4af7e78a.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Welke bijnaam draagt de Belgische nationale ploeg in het roeien?",
+    "correct": "Belgian Sharks",
+    "image": "https://vlaamse-roeiliga.be/wp-content/uploads/2026/05/Belgian-Sharks-2026.png",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe wordt de Belgische nationale ploeg in het triatlon genoemd?",
+    "correct": "Belgian Hammers",
+    "image": "https://images.vrt.be/width1280/2022/08/14/cda56013-1bf8-11ed-b07d-02b7b76bf47f.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe heet de Belgische nationale ploeg in het shorttrack?",
+    "correct": "Belgian Ice Bears",
+    "image": "https://prod-img.nieuwsblad.be/public/nieuws/kj40l3-file84ikknuyabc2cgojm5w/alternates/THREE_TWO_1620/file84ikknuyabc2cgojm5w",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Welke bijnaam draagt de Belgische nationale ploeg in het darts?",
+    "correct": "Belgian Arrows",
+    "image": "https://images.vrt.be/width960/2021/09/10/41e7afb7-1227-11ec-b07d-02b7b76bf47f.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe heet de Belgische nationale ploeg in het biatlon, een wintersport die langlaufen en schieten combineert?",
+    "correct": "Belgian Lynxes",
+    "image": "https://images.sporza.be/width1280/2026/02/03/60eb16fb-4eee-42e8-8a63-b8ae7dfdfd3f.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Welke bijnaam draagt de Belgische nationale mannenploeg in het waterpolo?",
+    "correct": "Red Sharks",
+    "image": "https://www.belswim.be/_media/articles/image/1755981155/fit/660/600/381/de-red-sharks-naar-de-finale-van-het-ejk-div-i.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe wordt de Belgische nationale vrouwenploeg in het waterpolo genoemd?",
+    "correct": "Black Waves",
+    "image": "https://21bis.be/wp-content/uploads/2021/11/Waterpolo-scaled.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe heet de Belgische nationale ploeg in het kajakken, waarvan de naam verwijst naar projectielen die snel door het water bewegen?",
+    "correct": "Red Torpedoes",
+    "image": "https://www.peddelsport.vlaanderen/uploads/media/large/08/1088-Gabriel-De-Coster.jpg?v=1-0",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Welke bijnaam draagt de Belgische nationale ploeg in het goalbal, een balsport voor mensen met een visuele beperking?",
+    "correct": "Belgian Bulls",
+    "image": "https://images.vrt.be/width960/2021/08/31/ca481dd9-0a39-11ec-b07d-02b7b76bf47f.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe wordt de Belgische nationale ploeg in het curling voor mannen genoemd?",
+    "correct": "Red Rocks",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOUH_9PIuclWdRwjZcPUjrmAGDi9-rKQ6xnBzkDiRqpDoaFn8AuYDQ8HQo&s=10",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe heet de Belgische nationale gemengde ploeg in het curling?",
+    "correct": "Belgian Penguins",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv5GICJeX0Pfq03kqvSjcFHW_fbc1lPkfzc22kD-Dmp3ipq69-xYK32Mo&s=10",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Welke bijnaam draagt de Belgische nationale ploeg in het ijshockey voor vrouwen?",
+    "correct": "Belgian Blades",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd0r-qPBmYPE3wrAUyXqqOZ9BsB_IQDy6V3UStZdAurR793x_UHENBNVE&s=10",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe heet de Belgische nationale ploeg in het wielrennen die bekendstaat onder een naam die verwijst naar vogels?",
+    "correct": "Blue Birds",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiM5AqDwngf3zBtPdF9lqeifM8KiqiVxv_hg0pngq4V97V9TWnwQX9ps01&s=10",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Welke bijnaam draagt de Belgische nationale ploeg in het amputatievoetbal voor mannen?",
+    "correct": "Red Flamingos",
+    "image": "https://images.vrt.be/width960/2021/09/20/76be5234-19fc-11ec-b07d-02b7b76bf47f.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Hoe wordt de Belgische nationale ploeg in het synchroonschaatsen genoemd?",
+    "correct": "Team Temptation",
+    "image": "https://prod-img.nieuwsblad.be/public/nieuws/nl5ici-ada2b8fd2abb7302fbb712e6e479b094048f2fd656ec82e33f98e5f55cbccaf4.jpg/alternates/BASE_WIDTH/ada2b8fd2abb7302fbb712e6e479b094048f2fd656ec82e33f98e5f55cbccaf4.jpg",
+    "Thema": "Belgische teams"
+  },
+  {
+    "type": "open",
+    "question": "Welke bijnaam draagt de Belgische nationale ploeg in het touwtrekken?",
+    "correct": "The Pull Bulls",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWIDbpfU43UCuVBz4mvAxeBpb_PDL7obqA8UimrffcIkpbGHGVW6sdguBk&s=10",
+    "Thema": "Belgische teams"
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

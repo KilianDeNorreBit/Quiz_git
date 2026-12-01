@@ -559,3 +559,10 @@ button:focus-visible {
         grid-template-columns: 1fr;
     }
 }
+
+.theme-icon-image {
+    width: 28px;
+    height: 20px;
+    object-fit: cover;
+    display: block;
+}
