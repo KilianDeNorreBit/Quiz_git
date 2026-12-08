@@ -1,0 +1,180 @@
+{
+  "questions": [
+{
+      "type": "open",
+      "question": "Welke Vlaamse podcastreeks van Bart Van Nuffelen en Lucas Derycke werd bekroond?",
+      "correct": "De Kunst van het Verdwijnen",
+      "image": "https://static.wixstatic.com/media/b38549_ee68d3130cba4677bbb06cc8c4873470~mv2.jpg/v1/fit/w_437,h_256,q_90,enc_avif,quality_auto/b38549_ee68d3130cba4677bbb06cc8c4873470~mv2.jpg",
+      "round": "R1",
+      "Thema": "Shows & Films"
+},
+{
+  "type": "open",
+  "question": "Welke Vlaamse politica maakte een opmerking over snuiven tegen Annick De Ridder?",
+  "correct": "Gwendolyn Rutten",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5YyvxyD0C7ENOCmU9TQM0_FThywOO-vyIV7DrbhG8wqfRNBjOmx5klpqo&s=10",
+  "round": "R1",
+  "Thema": "Politiek"
+},
+{
+  "type": "open",
+  "question": "Hoe noemt men een gebouw of terrein waar paardenrennen worden gehouden?",
+  "correct": "Hippodroom",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXeTmIAqch-CsdEbkKGidyUcx0qprHXpx-7s03SbCGGzWkKW66_HaxagYm&s=10",
+  "round": "R1",
+  "Thema": "Sport"
+},
+{
+  "type": "open",
+  "question": "Welke Canadese dichteres en essayiste won in 2026 de Nobelprijs voor Literatuur?",
+  "correct": "Anne Carson",
+  "image": "https://image.volkskrant.nl/278656583/width/2480/afbeelding",
+  "round": "R1",
+  "Thema": "Boeken & Strips"
+},
+{
+  "type": "open",
+  "question": "Welke Italiaans-Franse zangeres scoorde internationale hits met nummers als Gigi l'amoroso en Paroles, paroles?",
+  "correct": "Dalida",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Dalida19673_%28cropped_1%29.jpg?utm_source=nl.wikipedia.org&utm_campaign=index&utm_content=original",
+  "round": "R1",
+  "Thema": "Muziek"
+},
+{
+  "type": "open",
+  "question": "Hoe noemt men het verschijnsel waarbij een brand plotseling hevig oplaait wanneer zuurstof wordt toegevoerd aan een zuurstofarme brand?",
+  "correct": "Backdraft",
+  "image": "foto/backdraft.png",
+  "round": "R1",
+  "Thema": "Wetenschappen"
+},
+{
+  "type": "open",
+  "question": "Wie regisseerde de Vlaamse film Radioman?",
+  "correct": "Frank Van Passel",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfRIlfirJazqlaOi9kQmSRvrnQGopB9_jzhjbGPG7HNUHjFACQg1z3-cPE&s=10",
+  "round": "R1",
+  "Thema": "Shows & Films"
+},
+{
+  "type": "open",
+  "question": "Hoe heet het traditionele Belgische bier dat wordt gebrouwen met lambiek en kandijsuiker?",
+  "correct": "Parbo",
+  "image": "foto/parbo.png",
+  "round": "R1",
+  "Thema": "Gastronomie"
+},
+{
+  "type": "open",
+  "question": "Hoe heet het kasteel in Meise dat verbonden is met de voormalige prinses Charlotte van België?",
+  "correct": "Bouchout",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgwlNEx2KHmUafoaO7m0RX8aRkA9pc1jYaQNzvHu6Usw&s=10",
+  "round": "R1",
+  "Thema": "Geschiedenis"
+},
+{
+  "type": "open",
+  "question": "In welke Zuid-Franse stad woonde Vincent van Gogh van 1888 tot 1889 en maakte hij talrijke schilderijen?",
+  "correct": "Arles",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuE6ZHkvQfliFrVSuLAPWUVFwVwEL7vrqKK5sX_iawMIsZoH7LG_x24yJA&s=10",
+  "round": "R1",
+  "Thema": "Kunst"
+},
+{
+  "type": "open",
+  "question": "Waarvoor staat de afkorting ISBN in de boekenwereld?",
+  "correct": "International Standard Book Number",
+  "image": "https://smartpresssupport.imgix.net/support/wp-content/uploads/2024/06/0001_SP-2021-06-Jason-Heaton-scaled.jpg?auto=format%2Ccompress&ixlib=php-3.3.1&s=174a97b2cebaa760599313daaa408275",
+  "round": "R1",
+  "Thema": "Boeken & Strips"
+},
+{
+  "type": "open",
+  "question": "Welk Duits softwarebedrijf nam het Belgische AI-bedrijf TechWolf in 2026 over?",
+  "correct": "SAP",
+  "image": "https://www.pmv.eu/wp-content/uploads/2022/08/TechWolf-Founders-scaled.jpg",
+  "round": "R1",
+  "Thema": "IT & Games"
+},
+{
+  "type": "open",
+  "question": "Welke Italiaanse econoom bedacht het principe dat bekendstaat als de 80/20-regel?",
+  "correct": "Vilfredo Pareto",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfgx1gjgt6KTYujRnvUmoyXv__mXuc7PLNKkxPj3ghzQ&s=10",
+  "round": "R1",
+  "Thema": "Wetenschappen"
+},
+{
+  "type": "open",
+  "question": "Hoe noemt men de stijlfiguur waarbij een abstract begrip, een voorwerp of een dier menselijke eigenschappen krijgt (bijvoorbeeld: huilende wind)?",
+  "correct": "Personificatie",
+  "image": "https://i0.wp.com/www.schrijfvis.nl/wp-content/uploads/2019/11/Webp.net-resizeimage-5-kopie-4.jpg?fit=1296%2C864&ssl=1",
+  "round": "R1",
+  "Thema": "Taal"
+},
+{
+  "type": "open",
+  "question": "Wat is de volledige naam van de professor uit de Belgische stripreeks Jommeke?",
+  "correct": "Jeremias Gobelijn",
+  "image": "https://prod-img.standaard.be/public/nieuws/ixdcnz-0d868cee0727e64602fdf41b1e1fb6c1e90b88bae1af694e251e050195b3cc01.jpg/alternates/BASE_WIDTH/0d868cee0727e64602fdf41b1e1fb6c1e90b88bae1af694e251e050195b3cc01.jpg",
+  "round": "R1",
+  "Thema": "Boeken & Strips"
+},
+{
+  "type": "open",
+  "question": "Wie is deze belgian Cat?",
+  "correct": "Antonia Delaere",
+  "image": "https://prod-img.nieuwsblad.be/public/nieuws/d1oj26-basket-2024-olympics-qualif-belgium-vs-nigeria/alternates/THREE_TWO_1620/BASKET%202024%20OLYMPICS%20QUALIF%20BELGIUM%20VS%20NIGERIA",
+  "round": "R1",
+  "Thema": "Sport"
+},
+{
+  "type": "open",
+  "question": "Hoe noemt men de ophoping van grote hoeveelheden plastic afval in de oceanen?",
+  "correct": "Plastic Soup",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5jsWR7XSjg2dIv6aheLGPtujURnHkEn8DPj9xAUooopt0WAc74pRsTeg&s=10",
+  "round": "R1",
+  "Thema": "Natuur"
+},
+{
+  "type": "open",
+  "question": "Welke Belgische kunstenaar richtte de galerie Office Baroque op in Brussel?",
+  "correct": "Jan De Cock",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsiQ_is6VOs1-tvabnNXaW-D1-PuJsoq6hAZq1V6lhhhssvr6G5hdo4xc&s=10",
+  "round": "R1",
+  "Thema": "Kunst"
+},
+{
+  "type": "open",
+  "question": "Hoe heet het Amerikaanse peer-to-peerplatform waarop gebruikers rechtstreeks sportvoorspellingen tegen elkaar verhandelen, zonder traditionele bookmaker?",
+  "correct": "Novig",
+  "image": "foto/novig.png",
+  "round": "R1",
+  "Thema": "IT & Games"
+},
+{
+  "type": "open",
+  "question": "Op welke datum wordt de feestdag van de Franse Gemeenschap in België gevierd?",
+  "correct": "27 september",
+  "image": "https://wmimages.bruzz.be/styles/1f8c29ed4efcaed916a7e270e4064aaa5d961eac/2025-09/7e2efd41-brusselsmajorevents.jpg?style=W3sianBlZyI6eyJxdWFsaXR5Ijo3MH19LHsicmVzaXplIjp7ImZpdCI6Imluc2lkZSIsIndpZHRoIjoxMjk2LCJoZWlnaHQiOjg2NCwid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlfX1d&sign=8986d7630c23141654dc965b67688b4c47e8afd0c2354fbee4a208e90e4e18f5",
+  "round": "R1",
+  "Thema": "Cultuur"
+},
+{
+  "type": "open",
+  "question": "Welke Belgische voetballer speelde als verdediger onder meer voor RSC Anderlecht en Club Brugge?",
+  "correct": "Gille Van Binst",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwpg1oPX9tSRlz_-tM9r5uFRtN1WNh9Yri1G69ZHHlmyjsVYw4hPnbu_g&s=10",
+  "round": "R1",
+  "Thema": "Sport"
+},
+{
+  "type": "open",
+  "question": "Hoe heet de laatste theatershow van de Vlaamse komiek Urbanus?",
+  "correct": "Non Stop",
+  "image": "https://www.comedyshows.be/wp-content/uploads/2026/10/Urbanus_NonStop_02-03-2000x1414.jpg",
+  "round": "R1",
+  "Thema": "Shows & Films"
+}
+  ]
+}

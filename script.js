@@ -20,7 +20,8 @@ const QUIZZES = {
     "De slimste mens van Eeregem": { file: "quizzes/quiz-questions18.json", year: 2026 },
     "After Work Ninof": { file: "quizzes/quiz-questions19.json", year: 2026 },
     "Kom op tegen kanker quiz (ottoy)": { file: "quizzes/quiz-questions20.json", year: 2026 },
-    "MPC Sint-Franciscus Quiz": { file: "quizzes/quiz-questions21.json", year: 2026 }
+    "MPC Sint-Franciscus Quiz": { file: "quizzes/quiz-questions21.json", year: 2026 },
+    "Ring Tv Quiz": { file: "quizzes/quiz-questions22.json", year: 2026 }
 };
 
 // Thema's die in Quizmasters Choice moeten verschijnen.
